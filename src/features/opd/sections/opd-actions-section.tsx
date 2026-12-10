@@ -288,6 +288,30 @@ export function OpdActionsSection({
 
       {/* Follow-up Booking */}
       <SectionCard icon="calendar-outline" title="Book Follow-up Appointment">
+        <View style={sec.chipsRow}>
+          {[
+            { label: "+3 Days", days: 3 },
+            { label: "+7 Days", days: 7 },
+            { label: "+15 Days", days: 15 },
+            { label: "+30 Days", days: 30 },
+          ].map((preset) => {
+            const target = new Date();
+            target.setDate(target.getDate() + preset.days);
+            const iso = `${target.getFullYear()}-${String(target.getMonth() + 1).padStart(2, "0")}-${String(
+              target.getDate(),
+            ).padStart(2, "0")}`;
+            const active = followUpDate === iso;
+            return (
+              <Pressable
+                key={preset.days}
+                onPress={() => onChangeFollowUpDate(iso)}
+                style={[sec.chip, active && sec.chipActive]}
+              >
+                <Text style={[sec.chipText, active && sec.chipTextActive]}>{preset.label}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
         <DateField
           label="Follow-up Date"
           value={followUpDate}

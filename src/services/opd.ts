@@ -1397,6 +1397,9 @@ export async function loadOpdDiaryDetails(params: { practitionerId: string | num
 
 export async function saveOpdFollowUp(input: OpdFollowUpInput) {
   validIsoDate(input.followUpDate, "follow-up date");
+  const [yyyy, mm, dd] = input.followUpDate.split("-");
+  const webFollowUpDate = `${dd}/${mm}/${yyyy}`; // 1:1 Web OpdDashboard.js line 17973 (dd/mm/yyyy)
+  const session = getSession();
   return opdWrite("BOOKFOLLOWUPAPPOINTMENT", input.patientId, {
     clientid: opdNumber(input.patientId, "patient"),
     practid: opdNumber(input.practitionerId, "practitioner"),
@@ -1405,9 +1408,9 @@ export async function saveOpdFollowUp(input: OpdFollowUpInput) {
     clientname: input.patientName,
     practname: input.practitionerName,
     payee: input.payee === "Third Party" ? "Third Party" : "Client",
-    userid: getSession()?.userId || "",
-    specialization: "",
-    newfollowsupdate: input.followUpDate,
+    userid: session?.userId || "",
+    specialization: input.specialization || "",
+    newfollowsupdate: webFollowUpDate,
     tpid: Number(input.thirdPartyId || 0),
   }, true);
 }

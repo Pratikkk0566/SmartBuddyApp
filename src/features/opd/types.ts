@@ -196,6 +196,7 @@ export interface OpdFollowUpInput {
   practitionerId: string | number;
   appointmentId?: string | number;
   specializationId?: string | number;
+  specialization?: string;
   patientName: string;
   practitionerName: string;
   payee?: string;

@@ -45,7 +45,7 @@ export default function Login() {
   return (
     <AuthShell>
       <View style={s.intro}>
-        <IconBadge name="hand-left-outline" size={48} />
+        {/* <IconBadge name="hand-left-outline" size={48} /> */}
         <Text style={s.eyebrow}>WELCOME BACK</Text>
         <Text accessibilityRole="header" style={s.title}>
           Login to SmartBuddy
@@ -139,7 +139,7 @@ const s = StyleSheet.create({
   eyebrow: {
     color: c.accent,
     letterSpacing: 1.8,
-    fontSize: 9,
+    fontSize: 12,
     fontFamily: fonts.semibold,
     marginTop: 22,
     marginBottom: 8,

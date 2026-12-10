@@ -107,5 +107,3 @@ Tap **Open IPD assistant** on a patient to speak/type commands, inspect a propos
 Install the rebuilt development APK for document/file/print/share modules; the old task APK is insufficient. Run **npm run start:device** from this folder. Expo Go cannot supply speech recognition. Physical Android/iPhone acceptance, live hospital API verification and a signed iOS build remain pending.
 
 Current assistant simplification, Expo Go guard and IPD recheck: [assistant fixes](docs/ASSISTANT_FIXES.md).
-#   S m a r t B u d d y A p p  
- 
