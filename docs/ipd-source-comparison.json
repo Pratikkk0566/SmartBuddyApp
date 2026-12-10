@@ -1,0 +1,903 @@
+{
+  "date": "2026-10-22",
+  "reference": "E:/SMARTCARE_UI_16102026/smartcare2-ui",
+  "note": "Static route and active-menu comparison only. Matching URLs do not prove payload, permissions, full feature parity or live server behavior.",
+  "routeCount": 117,
+  "matches": 117,
+  "mismatches": [],
+  "unresolved": [],
+  "comparisons": [
+    {
+      "key": "DISCHARGEDASHBOARD",
+      "expo": "/ipd/discharge/dischargeDashboard",
+      "reference": "/ipd/discharge/dischargeDashboard",
+      "status": "match"
+    },
+    {
+      "key": "SAVEPATIENTDETAILS",
+      "expo": "/smartcaremain/patient/register",
+      "reference": "/smartcaremain/patient/register",
+      "status": "match"
+    },
+    {
+      "key": "COUNTRYSTATECITYLIST",
+      "expo": "/smartcaremain/clinic/cityStateCountryList",
+      "reference": "/smartcaremain/clinic/cityStateCountryList",
+      "status": "match"
+    },
+    {
+      "key": "INITIALLIST",
+      "expo": "/smartcaremain/clinic/initiallist",
+      "reference": "/smartcaremain/clinic/initiallist",
+      "status": "match"
+    },
+    {
+      "key": "CHECKPATIENTBYMOBILE",
+      "expo": "/smartcaremain/patient/findbymobile/",
+      "reference": "/smartcaremain/patient/findbymobile/",
+      "status": "match"
+    },
+    {
+      "key": "RATEWARDLIST",
+      "expo": "/ipd/patient/update/ratecard/",
+      "reference": "/ipd/patient/update/ratecard/",
+      "status": "match"
+    },
+    {
+      "key": "FINDDISCGRPPERCENT",
+      "expo": "/smartcaremain/patient/finddiscountgrouppercent/",
+      "reference": "/smartcaremain/patient/finddiscountgrouppercent/",
+      "status": "match"
+    },
+    {
+      "key": "DISCOUNTTEAMUSERLIST",
+      "expo": "/smartcaremain/clinic/discountteams/userlist/",
+      "reference": "/smartcaremain/clinic/discountteams/userlist/",
+      "status": "match"
+    },
+    {
+      "key": "DISCOUNTTEAMLIST",
+      "expo": "/smartcaremain/clinic/discountteams/list",
+      "reference": "/smartcaremain/clinic/discountteams/list",
+      "status": "match"
+    },
+    {
+      "key": "IPDREADDMISSION",
+      "expo": "/ipd/discharge/readmit",
+      "reference": "/ipd/discharge/readmit",
+      "status": "match"
+    },
+    {
+      "key": "RETURNMEDICINELIST",
+      "expo": "/ipd/common/returnmedicinelist/",
+      "reference": "/ipd/common/returnmedicinelist/",
+      "status": "match"
+    },
+    {
+      "key": "RETURNMEDICINE",
+      "expo": "/ipd/common/returnmedicine",
+      "reference": "/ipd/common/returnmedicine",
+      "status": "match"
+    },
+    {
+      "key": "WAREHOUSELIST",
+      "expo": "/inventory/getWarehouseList",
+      "reference": "/inventory/getWarehouseList",
+      "status": "match"
+    },
+    {
+      "key": "NEWRETURNMEDICINELIST",
+      "expo": "/pharmacy/productreturnrequest/getreturnproductlist",
+      "reference": "/pharmacy/productreturnrequest/getreturnproductlist",
+      "status": "match"
+    },
+    {
+      "key": "NEWRETURNMEDICINE",
+      "expo": "/pharmacy/productreturnrequest/save",
+      "reference": "/pharmacy/productreturnrequest/save",
+      "status": "match"
+    },
+    {
+      "key": "CLINICDETAILS",
+      "expo": "/smartcaremain/clinic/details/clinicid/",
+      "reference": "/smartcaremain/clinic/details/clinicid/",
+      "status": "match"
+    },
+    {
+      "key": "MAINPATIENTLIST",
+      "expo": "/smartcaremain/patient/fetchlist",
+      "reference": "/smartcaremain/patient/fetchlist",
+      "status": "match"
+    },
+    {
+      "key": "ANESTHISIALOGIESTLIST",
+      "expo": "/smartcaremain/otbooking/anesthesiaList",
+      "reference": "/smartcaremain/otbooking/anesthesiaList",
+      "status": "match"
+    },
+    {
+      "key": "ASSISTINGSURGEONLIST",
+      "expo": "/smartcaremain/otbooking/assistingsurgeonList",
+      "reference": "/smartcaremain/otbooking/assistingsurgeonList",
+      "status": "match"
+    },
+    {
+      "key": "SURGEONNAMELIST",
+      "expo": "/smartcaremain/otbooking/surgeonlist",
+      "reference": "/smartcaremain/otbooking/surgeonlist",
+      "status": "match"
+    },
+    {
+      "key": "PROCEDURENAMELIST",
+      "expo": "/smartcaremain/otbooking/procedurelist/",
+      "reference": "/smartcaremain/otbooking/procedurelist/",
+      "status": "match"
+    },
+    {
+      "key": "DEPARTMENTNAMELIST",
+      "expo": "/smartcaremain/otbooking/departmentList",
+      "reference": "/smartcaremain/otbooking/departmentList",
+      "status": "match"
+    },
+    {
+      "key": "SAVEOTRECORD",
+      "expo": "/smartcaremain/otbooking/bookot",
+      "reference": "/smartcaremain/otbooking/bookot",
+      "status": "match"
+    },
+    {
+      "key": "OTAVAILABLESLOT",
+      "expo": "/smartcaremain/otbooking/otavailableslots",
+      "reference": "/smartcaremain/otbooking/otavailableslots",
+      "status": "match"
+    },
+    {
+      "key": "CHECKOTSLOT",
+      "expo": "/smartcaremain/otbooking/checkotslot",
+      "reference": "/smartcaremain/otbooking/checkotslot",
+      "status": "match"
+    },
+    {
+      "key": "UPLOADPATIENTDOCUMENT",
+      "expo": "/smartcaremain/patient/uploadDocuments",
+      "reference": "/smartcaremain/patient/uploadDocuments",
+      "status": "match"
+    },
+    {
+      "key": "SEARCHFINALDIAGNOSIS",
+      "expo": "/ipd/patient/diagonsis/find",
+      "reference": "/ipd/patient/diagonsis/find",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGETEMPLATE",
+      "expo": "/ipd/common/template/fetch/",
+      "reference": "/ipd/common/template/fetch/",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGECARDPRINT",
+      "expo": "/ipd/discharge/print/",
+      "reference": "/ipd/discharge/print/",
+      "status": "match"
+    },
+    {
+      "key": "ADMISSIONFORMUPDATE",
+      "expo": "/ipd/patient/updateAdmissionForm",
+      "reference": "/ipd/patient/updateAdmissionForm",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGEFORMTEMPLATE",
+      "expo": "/ipd/discharge/previousDischargeData/",
+      "reference": "/ipd/discharge/previousDischargeData/",
+      "status": "match"
+    },
+    {
+      "key": "SAVEFINALDIAGNOSIS",
+      "expo": "/ipd/discharge/save/diagnosis",
+      "reference": "/ipd/discharge/save/diagnosis",
+      "status": "match"
+    },
+    {
+      "key": "INHOUSEREMARK",
+      "expo": "/ipd/common/inhousepatient/save/remark",
+      "reference": "/ipd/common/inhousepatient/save/remark",
+      "status": "match"
+    },
+    {
+      "key": "CREATENEWMRD",
+      "expo": "/ipd/mrd/create",
+      "reference": "/ipd/mrd/create",
+      "status": "match"
+    },
+    {
+      "key": "GETMRDDETAIL",
+      "expo": "/ipd/mrd/getdetails",
+      "reference": "/ipd/mrd/getdetails",
+      "status": "match"
+    },
+    {
+      "key": "OTROOMLIST",
+      "expo": "/master/otroom/list",
+      "reference": "/master/otroom/list",
+      "status": "match"
+    },
+    {
+      "key": "REQUESTPRISCRIPTIONDATA",
+      "expo": "/smartcaremain/priscriptionmaster/template/medicine/",
+      "reference": "/smartcaremain/priscriptionmaster/template/medicine/",
+      "status": "match"
+    },
+    {
+      "key": "NEWSAVEINVESTIGATION",
+      "expo": "/smartcaremain/investigation/savetestrequest",
+      "reference": "/smartcaremain/investigation/savetestrequest",
+      "status": "match"
+    },
+    {
+      "key": "THIRDPARTYLIST",
+      "expo": "/smartcaremain/clinic/thirdpartylist",
+      "reference": "/smartcaremain/clinic/thirdpartylist",
+      "status": "match"
+    },
+    {
+      "key": "PRACTITIONERLIST",
+      "expo": "/smartcaremain/practitionerlist",
+      "reference": "/smartcaremain/practitionerlist",
+      "status": "match"
+    },
+    {
+      "key": "PATIENTINFO",
+      "expo": "/smartcaremain/patient/information/",
+      "reference": "/smartcaremain/patient/information/",
+      "status": "match"
+    },
+    {
+      "key": "REFERRALLIST",
+      "expo": "/smartcaremain/refrencelist",
+      "reference": "/smartcaremain/refrencelist",
+      "status": "match"
+    },
+    {
+      "key": "PRESCRIPTIONMASTERLIST",
+      "expo": "/smartcaremain/priscriptionmaster/datalist",
+      "reference": "/smartcaremain/priscriptionmaster/datalist",
+      "status": "match"
+    },
+    {
+      "key": "MEDICINENAMELIST",
+      "expo": "/smartcaremain/priscriptionmaster/medicinelist",
+      "reference": "/smartcaremain/priscriptionmaster/medicinelist",
+      "status": "match"
+    },
+    {
+      "key": "SAVEPRESCRIPTIONRECORD",
+      "expo": "/smartcaremain/priscription/save",
+      "reference": "/smartcaremain/priscription/save",
+      "status": "match"
+    },
+    {
+      "key": "WARDLIST",
+      "expo": "/smartcaremain/clinic/branchwisewardlist/",
+      "reference": "/smartcaremain/clinic/branchwisewardlist/",
+      "status": "match"
+    },
+    {
+      "key": "INVESTIGATIONTYPELIST",
+      "expo": "/smartcaremain/investigation/master/testtypelist/",
+      "reference": "/smartcaremain/investigation/master/testtypelist/",
+      "status": "match"
+    },
+    {
+      "key": "INVESTIGATIONNEWPARAMETERLIST",
+      "expo": "/smartcaremain/investigation/master/parameterlist",
+      "reference": "/smartcaremain/investigation/master/parameterlist",
+      "status": "match"
+    },
+    {
+      "key": "SPECIALIZATIONLIST",
+      "expo": "/smartcaremain/clinic/specializationlist",
+      "reference": "/smartcaremain/clinic/specializationlist",
+      "status": "match"
+    },
+    {
+      "key": "BEDINFOWARDWISE",
+      "expo": "/smartcaremain/clinic/availablebedinward/",
+      "reference": "/smartcaremain/clinic/availablebedinward/",
+      "status": "match"
+    },
+    {
+      "key": "REPEATPRESCRIPTIONLIST",
+      "expo": "/smartcaremain/priscription/repeatpriscriptionList",
+      "reference": "/smartcaremain/priscription/repeatpriscriptionList",
+      "status": "match"
+    },
+    {
+      "key": "REPEATPRESCRIPTIONDATA",
+      "expo": "/smartcaremain/priscription/fetchrepeatpriscrition/",
+      "reference": "/smartcaremain/priscription/fetchrepeatpriscrition/",
+      "status": "match"
+    },
+    {
+      "key": "VISITINGCONSULTANT",
+      "expo": "/smartcaremain/clinic/visitingconsultantlist",
+      "reference": "/smartcaremain/clinic/visitingconsultantlist",
+      "status": "match"
+    },
+    {
+      "key": "UPDATEREFFRAL",
+      "expo": "/smartcaremain/patient/updateRefernce/",
+      "reference": "/smartcaremain/patient/updateRefernce/",
+      "status": "match"
+    },
+    {
+      "key": "SAVEALLERGIES",
+      "expo": "/smartcaremain/emr/allergy/save",
+      "reference": "/smartcaremain/emr/allergy/save",
+      "status": "match"
+    },
+    {
+      "key": "ALLERGIESLIST",
+      "expo": "/smartcaremain/emr/allergyMaster/getAll",
+      "reference": "/smartcaremain/emr/allergyMaster/getAll",
+      "status": "match"
+    },
+    {
+      "key": "PATIENTALLERGIESLIST",
+      "expo": "/smartcaremain/emr/allergy/getAll/",
+      "reference": "/smartcaremain/emr/allergy/getAll/",
+      "status": "match"
+    },
+    {
+      "key": "DEPARTMENTLOCATION",
+      "expo": "/billing/charges/location/list",
+      "reference": "/billing/charges/location/list",
+      "status": "match"
+    },
+    {
+      "key": "NEWCREATECHARGE",
+      "expo": "/billing/charges/createnew",
+      "reference": "/billing/charges/createnew",
+      "status": "match"
+    },
+    {
+      "key": "CHARGETYPELIST",
+      "expo": "/billing/charges/chargetype/list",
+      "reference": "/billing/charges/chargetype/list",
+      "status": "match"
+    },
+    {
+      "key": "DETAILEDCHARGENAMELIST",
+      "expo": "/billing/charges/master-detail-list",
+      "reference": "/billing/charges/master-detail-list",
+      "status": "match"
+    },
+    {
+      "key": "PACKAGELISTIPD",
+      "expo": "/billing/packagemaster/parentlist/",
+      "reference": "/billing/packagemaster/parentlist/",
+      "status": "match"
+    },
+    {
+      "key": "PACKAGECHILDLIST",
+      "expo": "/billing/packagemaster/childlist/",
+      "reference": "/billing/packagemaster/childlist/",
+      "status": "match"
+    },
+    {
+      "key": "APPLYPACKAGE",
+      "expo": "/billing/patientpackage/apply",
+      "reference": "/billing/patientpackage/apply",
+      "status": "match"
+    },
+    {
+      "key": "PACKAGEEXIST",
+      "expo": "/billing/patientpackage/getPackageIfExists",
+      "reference": "/billing/patientpackage/getPackageIfExists",
+      "status": "match"
+    },
+    {
+      "key": "CHECKINVOICECREATED",
+      "expo": "/billing/invoice/checkbyidpid/",
+      "reference": "/billing/invoice/checkbyidpid/",
+      "status": "match"
+    },
+    {
+      "key": "IPDHISTORICDATA",
+      "expo": "/billing/statement/patientipdidwiseHistoricData/",
+      "reference": "/billing/statement/patientipdidwiseHistoricData/",
+      "status": "match"
+    },
+    {
+      "key": "PATIENTIPDDATA",
+      "expo": "/billing/statement/patientinfoandlastipddetails/",
+      "reference": "/billing/statement/patientinfoandlastipddetails/",
+      "status": "match"
+    },
+    {
+      "key": "GETALLCHARGES",
+      "expo": "/billing/charges/getallcharges",
+      "reference": "/billing/charges/getallcharges",
+      "status": "match"
+    },
+    {
+      "key": "PHARMACYLOCATION",
+      "expo": "/ipd/prisc/location/get",
+      "reference": "/ipd/prisc/location/get",
+      "status": "match"
+    },
+    {
+      "key": "IPDWARDBED",
+      "expo": "/ipd/patient/all",
+      "reference": "/ipd/patient/all",
+      "status": "match"
+    },
+    {
+      "key": "SAVEDISCHARGEFORM",
+      "expo": "/ipd/discharge/save",
+      "reference": "/ipd/discharge/save",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGESTARTSTOP",
+      "expo": "/ipd/discharge/startstop",
+      "reference": "/ipd/discharge/startstop",
+      "status": "match"
+    },
+    {
+      "key": "MASTERDATA",
+      "expo": "/ipd/discharge/masterdata",
+      "reference": "/ipd/discharge/masterdata",
+      "status": "match"
+    },
+    {
+      "key": "IPDPATIENTDATA",
+      "expo": "/ipd/discharge/patientdata",
+      "reference": "/ipd/discharge/patientdata",
+      "status": "match"
+    },
+    {
+      "key": "IPDFORMACCESS",
+      "expo": "/ipd/common/fieldaccess/",
+      "reference": "/ipd/common/fieldaccess/",
+      "status": "match"
+    },
+    {
+      "key": "SAVEADMISSIONFORM",
+      "expo": "/ipd/patient/admit",
+      "reference": "/ipd/patient/admit",
+      "status": "match"
+    },
+    {
+      "key": "IPDPATIENTADMITCHECK",
+      "expo": "/ipd/patient/isallreadyadmited/",
+      "reference": "/ipd/patient/isallreadyadmited/",
+      "status": "match"
+    },
+    {
+      "key": "SHIFTIPDBED",
+      "expo": "/ipd/common/shiftbed",
+      "reference": "/ipd/common/shiftbed",
+      "status": "match"
+    },
+    {
+      "key": "SHIFTIPDBEDCHARGES",
+      "expo": "/ipd/patient/addstdcharges",
+      "reference": "/ipd/patient/addstdcharges",
+      "status": "match"
+    },
+    {
+      "key": "CANCELADDMISSION",
+      "expo": "/ipd/patient/cancleadmission",
+      "reference": "/ipd/patient/cancleadmission",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGEPROCESSLIST",
+      "expo": "/ipd/discharge/patientchecklist/",
+      "reference": "/ipd/discharge/patientchecklist/",
+      "status": "match"
+    },
+    {
+      "key": "UPDATECHECKLIST",
+      "expo": "/ipd/discharge/update/checklist",
+      "reference": "/ipd/discharge/update/checklist",
+      "status": "match"
+    },
+    {
+      "key": "UPDATESTEPDISCHARGEPROCESS",
+      "expo": "/ipd/discharge/update/step/process",
+      "reference": "/ipd/discharge/update/step/process",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGEPATIENT",
+      "expo": "/ipd/discharge/complete",
+      "reference": "/ipd/discharge/complete",
+      "status": "match"
+    },
+    {
+      "key": "NURSEDIAGNOSISLIST",
+      "expo": "/ipd/nursingplan/diagnosislist",
+      "reference": "/ipd/nursingplan/diagnosislist",
+      "status": "match"
+    },
+    {
+      "key": "NURSEPLANNINGLIST",
+      "expo": "/ipd/nursingplan/planlist/",
+      "reference": "/ipd/nursingplan/planlist/",
+      "status": "match"
+    },
+    {
+      "key": "NURSEINTERVATIONLIST",
+      "expo": "/ipd/nursingplan/interventionlist/",
+      "reference": "/ipd/nursingplan/interventionlist/",
+      "status": "match"
+    },
+    {
+      "key": "SAVENURSEPLANDATA",
+      "expo": "/ipd/nursingplan/save",
+      "reference": "/ipd/nursingplan/save",
+      "status": "match"
+    },
+    {
+      "key": "INHOUSEPATIENTLIST",
+      "expo": "/ipd/common/fetch/inhousepatient/list",
+      "reference": "/ipd/common/fetch/inhousepatient/list",
+      "status": "match"
+    },
+    {
+      "key": "NURSINGPLANCATEGOARY",
+      "expo": "/ipd/nursingplan/categorylist",
+      "reference": "/ipd/nursingplan/categorylist",
+      "status": "match"
+    },
+    {
+      "key": "NURSINGPLANTASK",
+      "expo": "/ipd/nursingplan/detailslist/",
+      "reference": "/ipd/nursingplan/detailslist/",
+      "status": "match"
+    },
+    {
+      "key": "SAVENURSINGCAREPLAN",
+      "expo": "/ipd/nursingplan/save/carerequest",
+      "reference": "/ipd/nursingplan/save/carerequest",
+      "status": "match"
+    },
+    {
+      "key": "FETCHNURSINGCARE",
+      "expo": "/ipd/nursingplan/fetch/nursingrequest/bypatientid/",
+      "reference": "/ipd/nursingplan/fetch/nursingrequest/bypatientid/",
+      "status": "match"
+    },
+    {
+      "key": "FETCHNURSINGCAREDATA",
+      "expo": "/ipd/nursingplan/fetch/nursingrequest/childlist/",
+      "reference": "/ipd/nursingplan/fetch/nursingrequest/childlist/",
+      "status": "match"
+    },
+    {
+      "key": "VISITINGCONSULTANTDASHBOARDLIST",
+      "expo": "/ipd/visitingconsultant/fetchrequestedconsultantlist",
+      "reference": "/ipd/visitingconsultant/fetchrequestedconsultantlist",
+      "status": "match"
+    },
+    {
+      "key": "REQUESTVISITINGCONSULTANT",
+      "expo": "/ipd/visitingconsultant/saverequest",
+      "reference": "/ipd/visitingconsultant/saverequest",
+      "status": "match"
+    },
+    {
+      "key": "UPDATECONSULTANTREQUEST",
+      "expo": "/ipd/visitingconsultant/update/status/visited/",
+      "reference": "/ipd/visitingconsultant/update/status/visited/",
+      "status": "match"
+    },
+    {
+      "key": "UPDATECONSULTANTCANCELSTATUS",
+      "expo": "/ipd/visitingconsultant/cancle/",
+      "reference": "/ipd/visitingconsultant/cancle/",
+      "status": "match"
+    },
+    {
+      "key": "GETIPDPATIENTNOTIFICATONDATA",
+      "expo": "/ipd/patient/getNotification/priscription/",
+      "reference": "/ipd/patient/getNotification/priscription/",
+      "status": "match"
+    },
+    {
+      "key": "UPDATEIPDPATIENTPRESCRIPTIONTIME",
+      "expo": "/ipd/patient/updateNotification/priscription",
+      "reference": "/ipd/patient/updateNotification/priscription",
+      "status": "match"
+    },
+    {
+      "key": "STOPPRESCRIPTION",
+      "expo": "/ipd/patient/stop/priscription",
+      "reference": "/ipd/patient/stop/priscription",
+      "status": "match"
+    },
+    {
+      "key": "GETIPDPATIENTNURSINGDATA",
+      "expo": "/ipd/nursingplan/getNotification/nursing/",
+      "reference": "/ipd/nursingplan/getNotification/nursing/",
+      "status": "match"
+    },
+    {
+      "key": "UPDATEIPDPATIENTNURSINGFREQUENCYTIME",
+      "expo": "/ipd/nursingplan/updateNotification/nursing",
+      "reference": "/ipd/nursingplan/updateNotification/nursing",
+      "status": "match"
+    },
+    {
+      "key": "GETIPDPATIENTINVESTIGATIONDATA",
+      "expo": "/ipd/patient/getNotification/investigation/",
+      "reference": "/ipd/patient/getNotification/investigation/",
+      "status": "match"
+    },
+    {
+      "key": "GETTREATMENTRECORD",
+      "expo": "/ipd/patient/get/treatmentGivenSheet",
+      "reference": "/ipd/patient/get/treatmentGivenSheet",
+      "status": "match"
+    },
+    {
+      "key": "UNDERCLEANINGSTATUSUPDATE",
+      "expo": "/ipd/patient/updateBed/",
+      "reference": "/ipd/patient/updateBed/",
+      "status": "match"
+    },
+    {
+      "key": "IPDASSESSMENTSLOG",
+      "expo": "/ipd/patient/treatmentlog",
+      "reference": "/ipd/patient/treatmentlog",
+      "status": "match"
+    },
+    {
+      "key": "GETPATIENTRELATIONS",
+      "expo": "/master/patientrelation/getAll",
+      "reference": "/master/patientrelation/getAll",
+      "status": "match"
+    },
+    {
+      "key": "GETINVESTIGATIONCHARGE",
+      "expo": "/master/charge/investigationcharge",
+      "reference": "/master/charge/investigationcharge",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGEOUTCOMEMASTERGETALL",
+      "expo": "/master/dischargemaster/outcome",
+      "reference": "/master/dischargemaster/outcome",
+      "status": "match"
+    },
+    {
+      "key": "DISCHARGESTATUSMASTERGETALL",
+      "expo": "/master/dischargemaster/status",
+      "reference": "/master/dischargemaster/status",
+      "status": "match"
+    },
+    {
+      "key": "AUTOCAREDIAGNOSISLIST",
+      "expo": "/ipd/autocare/diagnosisids/",
+      "reference": "/ipd/autocare/diagnosisids/",
+      "status": "match"
+    },
+    {
+      "key": "DIAGNOSISPROBLEMLIST",
+      "expo": "/ipd/autocare/problemnamelist/bydiagnosisids/",
+      "reference": "/ipd/autocare/problemnamelist/bydiagnosisids/",
+      "status": "match"
+    },
+    {
+      "key": "PROBLEMDETAILS",
+      "expo": "/ipd/autocare/details/byproblemnameid/",
+      "reference": "/ipd/autocare/details/byproblemnameid/",
+      "status": "match"
+    },
+    {
+      "key": "AUTOCAREEMRINSERT",
+      "expo": "/ipd/autocare/details/save",
+      "reference": "/ipd/autocare/details/save",
+      "status": "match"
+    },
+    {
+      "key": "IPDNOTESSAVE",
+      "expo": "/master/ipd/notes/save",
+      "reference": "/master/ipd/notes/save",
+      "status": "match"
+    }
+  ],
+  "activePatientMenu": [
+    {
+      "label": "Declaration Form",
+      "line": 17651
+    },
+    {
+      "label": "Discharge",
+      "line": 17664
+    },
+    {
+      "label": "Packages",
+      "line": 17675
+    },
+    {
+      "label": "Packages",
+      "line": 17690
+    },
+    {
+      "label": "Shift Patient",
+      "line": 17706
+    },
+    {
+      "label": "Show Investigation",
+      "line": 17718
+    },
+    {
+      "label": "Cancel Admission",
+      "line": 17733
+    },
+    {
+      "label": "Nursing Care Plan",
+      "line": 17746
+    },
+    {
+      "label": "Rate Category",
+      "line": 17761
+    },
+    {
+      "label": "Auto Care",
+      "line": 17777
+    },
+    {
+      "label": "Request Nursing Care",
+      "line": 17790
+    },
+    {
+      "label": "Request Consultant",
+      "line": 17802
+    },
+    {
+      "label": "EMR",
+      "line": 17814
+    },
+    {
+      "label": "Treatment Records",
+      "line": 17824
+    },
+    {
+      "label": "Vital Statistics",
+      "line": 17836
+    },
+    {
+      "label": "Return Medicine",
+      "line": 17850
+    },
+    {
+      "label": "Return Medicine",
+      "line": 17861
+    },
+    {
+      "label": "View Account",
+      "line": 17878
+    },
+    {
+      "label": "View Account",
+      "line": 17893
+    },
+    {
+      "label": "Advance & Refund",
+      "line": 17911
+    },
+    {
+      "label": "Day to Day Notes",
+      "line": 17926
+    },
+    {
+      "label": "Upload Docs",
+      "line": 17938
+    },
+    {
+      "label": "Book OT",
+      "line": 17953
+    },
+    {
+      "label": "Book Panchakarma",
+      "line": 17971
+    },
+    {
+      "label": "Ophthal mology",
+      "line": 17999
+    },
+    {
+      "label": "Treatment Log",
+      "line": 18016
+    }
+  ],
+  "registrationOptions": {
+    "AddPatientGender": [
+      {
+        "value": "\"0\"",
+        "label": "Select Gender"
+      },
+      {
+        "value": "\"Male\"",
+        "label": "Male"
+      },
+      {
+        "value": "\"Female\"",
+        "label": "Female"
+      },
+      {
+        "value": "\"Other\"",
+        "label": "Other"
+      }
+    ],
+    "maritalStatus": [
+      {
+        "value": "\"0\"",
+        "label": "Select"
+      },
+      {
+        "value": "\"Single\"",
+        "label": "Single"
+      },
+      {
+        "value": "\"Married\"",
+        "label": "Married"
+      },
+      {
+        "value": "\"Divorced\"",
+        "label": "Divorced"
+      },
+      {
+        "value": "\"Separated\"",
+        "label": "Separated"
+      }
+    ],
+    "reference": [
+      {
+        "value": "\"\"",
+        "label": "Select"
+      },
+      {
+        "value": "{0}",
+        "label": "Others"
+      },
+      {
+        "value": "{1}",
+        "label": "Lab"
+      },
+      {
+        "value": "{2}",
+        "label": "Agent"
+      },
+      {
+        "value": "{3}",
+        "label": "Ambulance"
+      },
+      {
+        "value": "{4}",
+        "label": "Doctor"
+      },
+      {
+        "value": "{6}",
+        "label": "Google"
+      },
+      {
+        "value": "{7}",
+        "label": "Relatives"
+      },
+      {
+        "value": "{8}",
+        "label": "Friends"
+      },
+      {
+        "value": "{9}",
+        "label": "Social Media"
+      }
+    ]
+  }
+}

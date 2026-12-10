@@ -1,0 +1,547 @@
+{
+  "name": "SmartBuddy",
+  "slug": "smartbuddy-staff",
+  "version": "1.2.1",
+  "orientation": "portrait",
+  "icon": "./assets/images/app-icon.png",
+  "userInterfaceStyle": "light",
+  "ios": {
+    "supportsTablet": true,
+    "bundleIdentifier": "com.pranam.smartbuddy.expo",
+    "infoPlist": {
+      "CFBundleDevelopmentRegion": "$(DEVELOPMENT_LANGUAGE)",
+      "CFBundleExecutable": "$(EXECUTABLE_NAME)",
+      "CFBundleIdentifier": "$(PRODUCT_BUNDLE_IDENTIFIER)",
+      "CFBundleName": "$(PRODUCT_NAME)",
+      "CFBundlePackageType": "$(PRODUCT_BUNDLE_PACKAGE_TYPE)",
+      "CFBundleInfoDictionaryVersion": "6.0",
+      "CFBundleSignature": "????",
+      "LSMinimumSystemVersion": "12.0",
+      "LSRequiresIPhoneOS": true,
+      "NSAppTransportSecurity": {
+        "NSAllowsArbitraryLoads": false,
+        "NSExceptionDomains": {
+          "localhost": {
+            "NSExceptionAllowsInsecureHTTPLoads": true
+          },
+          "103.159.239.222": {
+            "NSExceptionAllowsInsecureHTTPLoads": true,
+            "NSIncludesSubdomains": false
+          },
+          "103.177.84.241": {
+            "NSExceptionAllowsInsecureHTTPLoads": true,
+            "NSIncludesSubdomains": false
+          }
+        }
+      },
+      "UILaunchStoryboardName": "SplashScreen",
+      "UIRequiredDeviceCapabilities": [
+        "armv7"
+      ],
+      "UIViewControllerBasedStatusBarAppearance": false,
+      "UIStatusBarStyle": "UIStatusBarStyleDefault",
+      "CADisableMinimumFrameDurationOnPhone": true,
+      "CFBundleShortVersionString": "1.2.1",
+      "CFBundleVersion": "1",
+      "RCTMetroPort": "$(RCT_METRO_PORT)",
+      "CFBundleURLTypes": [
+        {
+          "CFBundleURLSchemes": [
+            "smartbuddy",
+            "com.pranam.smartbuddy.expo"
+          ]
+        }
+      ],
+      "UISupportedInterfaceOrientations~ipad": [
+        "UIInterfaceOrientationPortrait",
+        "UIInterfaceOrientationPortraitUpsideDown",
+        "UIInterfaceOrientationLandscapeLeft",
+        "UIInterfaceOrientationLandscapeRight"
+      ],
+      "UIRequiresFullScreen": false,
+      "UISupportedInterfaceOrientations": [
+        "UIInterfaceOrientationPortrait",
+        "UIInterfaceOrientationPortraitUpsideDown"
+      ],
+      "CFBundleDisplayName": "SmartBuddy",
+      "UIUserInterfaceStyle": "Light",
+      "NSFaceIDUsageDescription": "Allow SmartBuddy to verify your identity.",
+      "NSCameraUsageDescription": "Allow SmartBuddy to scan patient barcodes.",
+      "NSMicrophoneUsageDescription": "Allow $(PRODUCT_NAME) to access your microphone",
+      "NSUserActivityTypes": [
+        "$(PRODUCT_BUNDLE_IDENTIFIER).expo.index_route"
+      ]
+    },
+    "entitlements": {}
+  },
+  "android": {
+    "package": "com.pranam.smartbuddy.expo",
+    "adaptiveIcon": {
+      "backgroundColor": "#FFFFFF",
+      "foregroundImage": "./assets/images/app-icon.png"
+    },
+    "predictiveBackGestureEnabled": true,
+    "permissions": [
+      "android.permission.CAMERA",
+      "android.permission.USE_BIOMETRIC",
+      "android.permission.USE_FINGERPRINT"
+    ]
+  },
+  "web": {
+    "favicon": "./assets/images/welcomesm.png",
+    "bundler": "metro",
+    "output": "single"
+  },
+  "plugins": [
+    "expo-router",
+    "expo-secure-store",
+    "expo-font",
+    [
+      "expo-camera",
+      {
+        "cameraPermission": "Allow SmartBuddy to scan patient barcodes.",
+        "recordAudioAndroid": false
+      }
+    ],
+    [
+      "expo-local-authentication",
+      {
+        "faceIDPermission": "Allow SmartBuddy to verify your identity."
+      }
+    ],
+    "./plugins/with-api-http"
+  ],
+  "scheme": "smartbuddy",
+  "_internal": {
+    "isDebug": false,
+    "projectRoot": "E:\\STAFF MATE 72026\\SmartBuddyApp",
+    "dynamicConfigPath": {},
+    "staticConfigPath": "E:\\STAFF MATE 72026\\SmartBuddyApp\\app.json",
+    "packageJsonPath": "E:\\STAFF MATE 72026\\SmartBuddyApp\\package.json",
+    "pluginHistory": {
+      "expo-secure-store": {
+        "name": "expo-secure-store",
+        "version": "58.0.2"
+      },
+      "expo-font": {
+        "name": "expo-font",
+        "version": "58.0.8"
+      },
+      "expo-camera": {
+        "name": "expo-camera",
+        "version": "58.0.10"
+      },
+      "expo-local-authentication": {
+        "name": "expo-local-authentication",
+        "version": "58.0.2"
+      },
+      "react-native-maps": {
+        "name": "react-native-maps",
+        "version": "UNVERSIONED"
+      },
+      "expo-apple-authentication": {
+        "name": "expo-apple-authentication",
+        "version": "UNVERSIONED"
+      },
+      "expo-contacts": {
+        "name": "expo-contacts",
+        "version": "UNVERSIONED"
+      },
+      "expo-notifications": {
+        "name": "expo-notifications",
+        "version": "UNVERSIONED"
+      },
+      "expo-updates": {
+        "name": "expo-updates",
+        "version": "UNVERSIONED"
+      },
+      "expo-document-picker": {
+        "name": "expo-document-picker",
+        "version": "UNVERSIONED"
+      },
+      "expo-system-ui": {
+        "name": "expo-system-ui",
+        "version": "UNVERSIONED"
+      }
+    },
+    "autolinkedModules": [
+      "@expo/dom-webview",
+      "@expo/log-box",
+      "expo",
+      "expo-asset",
+      "expo-camera",
+      "expo-constants",
+      "expo-crypto",
+      "expo-file-system",
+      "expo-font",
+      "expo-glass-effect",
+      "expo-keep-awake",
+      "expo-linking",
+      "expo-local-authentication",
+      "expo-modules-core",
+      "expo-modules-jsi",
+      "expo-router",
+      "expo-secure-store",
+      "expo-status-bar"
+    ],
+    "modResults": {
+      "ios": {
+        "infoPlist": {
+          "CFBundleDevelopmentRegion": "$(DEVELOPMENT_LANGUAGE)",
+          "CFBundleExecutable": "$(EXECUTABLE_NAME)",
+          "CFBundleIdentifier": "$(PRODUCT_BUNDLE_IDENTIFIER)",
+          "CFBundleName": "$(PRODUCT_NAME)",
+          "CFBundlePackageType": "$(PRODUCT_BUNDLE_PACKAGE_TYPE)",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleSignature": "????",
+          "LSMinimumSystemVersion": "12.0",
+          "LSRequiresIPhoneOS": true,
+          "NSAppTransportSecurity": {
+            "NSAllowsArbitraryLoads": false,
+            "NSExceptionDomains": {
+              "localhost": {
+                "NSExceptionAllowsInsecureHTTPLoads": true
+              },
+              "103.159.239.222": {
+                "NSExceptionAllowsInsecureHTTPLoads": true,
+                "NSIncludesSubdomains": false
+              },
+              "103.177.84.241": {
+                "NSExceptionAllowsInsecureHTTPLoads": true,
+                "NSIncludesSubdomains": false
+              }
+            }
+          },
+          "UILaunchStoryboardName": "SplashScreen",
+          "UIRequiredDeviceCapabilities": [
+            "armv7"
+          ],
+          "UIViewControllerBasedStatusBarAppearance": false,
+          "UIStatusBarStyle": "UIStatusBarStyleDefault",
+          "CADisableMinimumFrameDurationOnPhone": true,
+          "CFBundleShortVersionString": "1.2.1",
+          "CFBundleVersion": "1",
+          "RCTMetroPort": "$(RCT_METRO_PORT)",
+          "CFBundleURLTypes": [
+            {
+              "CFBundleURLSchemes": [
+                "smartbuddy",
+                "com.pranam.smartbuddy.expo"
+              ]
+            }
+          ],
+          "UISupportedInterfaceOrientations~ipad": [
+            "UIInterfaceOrientationPortrait",
+            "UIInterfaceOrientationPortraitUpsideDown",
+            "UIInterfaceOrientationLandscapeLeft",
+            "UIInterfaceOrientationLandscapeRight"
+          ],
+          "UIRequiresFullScreen": false,
+          "UISupportedInterfaceOrientations": [
+            "UIInterfaceOrientationPortrait",
+            "UIInterfaceOrientationPortraitUpsideDown"
+          ],
+          "CFBundleDisplayName": "SmartBuddy",
+          "UIUserInterfaceStyle": "Light",
+          "NSFaceIDUsageDescription": "Allow SmartBuddy to verify your identity.",
+          "NSCameraUsageDescription": "Allow SmartBuddy to scan patient barcodes.",
+          "NSMicrophoneUsageDescription": "Allow $(PRODUCT_NAME) to access your microphone",
+          "NSUserActivityTypes": [
+            "$(PRODUCT_BUNDLE_IDENTIFIER).expo.index_route"
+          ]
+        },
+        "podfileProperties": {
+          "expo.inlineModules.watchedDirectories": "[]",
+          "expo.inlineModules.xcodeProjectTargets": "{\"mainTarget\":\"SmartBuddy\",\"targets\":[]}"
+        },
+        "entitlements": {},
+        "expoPlist": {
+          "EXUpdatesEnabled": false,
+          "EXUpdatesCheckOnLaunch": "ALWAYS",
+          "EXUpdatesLaunchWaitMs": 0,
+          "EXUpdatesEnableBsdiffPatchSupport": true
+        }
+      },
+      "android": {
+        "manifest": {
+          "manifest": {
+            "$": {
+              "xmlns:android": "http://schemas.android.com/apk/res/android",
+              "xmlns:tools": "http://schemas.android.com/tools",
+              "package": "com.pranam.smartbuddy.expo"
+            },
+            "uses-permission": [
+              {
+                "$": {
+                  "android:name": "android.permission.INTERNET"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.SYSTEM_ALERT_WINDOW"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.VIBRATE"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.READ_EXTERNAL_STORAGE",
+                  "android:maxSdkVersion": "32",
+                  "tools:replace": "android:maxSdkVersion"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                  "android:maxSdkVersion": "32",
+                  "tools:replace": "android:maxSdkVersion"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.CAMERA"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.USE_BIOMETRIC"
+                }
+              },
+              {
+                "$": {
+                  "android:name": "android.permission.USE_FINGERPRINT"
+                }
+              }
+            ],
+            "queries": [
+              {
+                "intent": [
+                  {
+                    "action": [
+                      {
+                        "$": {
+                          "android:name": "android.intent.action.VIEW"
+                        }
+                      }
+                    ],
+                    "category": [
+                      {
+                        "$": {
+                          "android:name": "android.intent.category.BROWSABLE"
+                        }
+                      }
+                    ],
+                    "data": [
+                      {
+                        "$": {
+                          "android:scheme": "https"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "application": [
+              {
+                "$": {
+                  "android:name": ".MainApplication",
+                  "android:label": "@string/app_name",
+                  "android:icon": "@mipmap/ic_launcher",
+                  "android:roundIcon": "@mipmap/ic_launcher_round",
+                  "android:allowBackup": "true",
+                  "android:theme": "@style/AppTheme",
+                  "android:supportsRtl": "true",
+                  "android:enableOnBackInvokedCallback": "true",
+                  "android:networkSecurityConfig": "@xml/smartbuddy_network_security",
+                  "android:fullBackupContent": "@xml/secure_store_backup_rules",
+                  "android:dataExtractionRules": "@xml/secure_store_data_extraction_rules"
+                },
+                "activity": [
+                  {
+                    "$": {
+                      "android:name": ".MainActivity",
+                      "android:configChanges": "keyboard|keyboardHidden|orientation|screenSize|screenLayout|uiMode|smallestScreenSize",
+                      "android:launchMode": "singleTask",
+                      "android:windowSoftInputMode": "adjustResize",
+                      "android:theme": "@style/Theme.App.SplashScreen",
+                      "android:exported": "true",
+                      "android:screenOrientation": "portrait"
+                    },
+                    "intent-filter": [
+                      {
+                        "action": [
+                          {
+                            "$": {
+                              "android:name": "android.intent.action.MAIN"
+                            }
+                          }
+                        ],
+                        "category": [
+                          {
+                            "$": {
+                              "android:name": "android.intent.category.LAUNCHER"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "action": [
+                          {
+                            "$": {
+                              "android:name": "android.intent.action.VIEW"
+                            }
+                          }
+                        ],
+                        "category": [
+                          {
+                            "$": {
+                              "android:name": "android.intent.category.DEFAULT"
+                            }
+                          },
+                          {
+                            "$": {
+                              "android:name": "android.intent.category.BROWSABLE"
+                            }
+                          }
+                        ],
+                        "data": [
+                          {
+                            "$": {
+                              "android:scheme": "smartbuddy"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "meta-data": [
+                  {
+                    "$": {
+                      "android:name": "expo.modules.updates.ENABLED",
+                      "android:value": "false"
+                    }
+                  },
+                  {
+                    "$": {
+                      "android:name": "expo.modules.updates.EXPO_UPDATES_CHECK_ON_LAUNCH",
+                      "android:value": "ALWAYS"
+                    }
+                  },
+                  {
+                    "$": {
+                      "android:name": "expo.modules.updates.EXPO_UPDATES_LAUNCH_WAIT_MS",
+                      "android:value": "0"
+                    }
+                  },
+                  {
+                    "$": {
+                      "android:name": "expo.modules.updates.ENABLE_BSDIFF_PATCH_SUPPORT",
+                      "android:value": "true"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "gradleProperties": [
+          {
+            "type": "property",
+            "key": "expo.inlineModules.watchedDirectories",
+            "value": "[]"
+          }
+        ],
+        "strings": {
+          "resources": {
+            "string": [
+              {
+                "$": {
+                  "name": "app_name"
+                },
+                "_": "SmartBuddy"
+              }
+            ]
+          }
+        },
+        "colors": {
+          "resources": {
+            "color": [
+              {
+                "$": {
+                  "name": "iconBackground"
+                },
+                "_": "#FFFFFF"
+              },
+              {
+                "$": {
+                  "name": "colorPrimary"
+                },
+                "_": "#023c69"
+              }
+            ]
+          }
+        },
+        "styles": {
+          "resources": {
+            "$": {
+              "xmlns:tools": "http://schemas.android.com/tools"
+            },
+            "style": [
+              {
+                "$": {
+                  "name": "AppTheme",
+                  "parent": "Theme.AppCompat.Light.NoActionBar"
+                },
+                "item": [
+                  {
+                    "$": {
+                      "name": "colorPrimary"
+                    },
+                    "_": "@color/colorPrimary"
+                  },
+                  {
+                    "$": {
+                      "name": "android:statusBarColor"
+                    },
+                    "_": "@android:color/transparent"
+                  },
+                  {
+                    "$": {
+                      "name": "android:navigationBarColor"
+                    },
+                    "_": "@android:color/transparent"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "colorsNight": {
+          "resources": {}
+        }
+      }
+    }
+  },
+  "sdkVersion": "58.0.0",
+  "platforms": [
+    "ios",
+    "android",
+    "web"
+  ],
+  "mods": {
+    "ios": {},
+    "android": {}
+  },
+  "extra": {
+    "router": {
+      "asyncRoutes": {
+        "web": true
+      }
+    }
+  }
+}

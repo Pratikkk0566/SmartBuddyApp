@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-22",
+  "scope": "Current IPD/registration source; unrelated in-progress OPD excluded; scanner/Home use their Git HEAD baseline.",
+  "stage": "E:\\STAFF MATE 72026\\SmartBuddyApp\\.expo\\ipd-check-mY0lCC",
+  "files": [
+    {
+      "file": "src/app/(tabs)/ipd.tsx",
+      "current": "36816392b3c653f4ce3976cdb281168960351632d7c8810793ffbbff47a6c611",
+      "staged": "36816392b3c653f4ce3976cdb281168960351632d7c8810793ffbbff47a6c611"
+    },
+    {
+      "file": "src/app/ipd/admit.tsx",
+      "current": "13e4f017c1c1bda9ee51169a0171d4b4e8fd3bbffe7323f5d3ec615167833a95",
+      "staged": "13e4f017c1c1bda9ee51169a0171d4b4e8fd3bbffe7323f5d3ec615167833a95"
+    },
+    {
+      "file": "src/app/ipd/discharged.tsx",
+      "current": "af8310df714cb8151c1a3cd4a08c48dd621d81f1310c4922cb856601874d0bac",
+      "staged": "af8310df714cb8151c1a3cd4a08c48dd621d81f1310c4922cb856601874d0bac"
+    },
+    {
+      "file": "src/app/patient/[id].tsx",
+      "current": "8e062c8710751fa9052b0c968bb63b80c3c5ef4da3b56d5c6c853f4dec92bedd",
+      "staged": "8e062c8710751fa9052b0c968bb63b80c3c5ef4da3b56d5c6c853f4dec92bedd"
+    },
+    {
+      "file": "src/config/ipd-api.ts",
+      "current": "6a6e84297dc946525a8a4a26b6ddab3b306e298be61e39720ac84aa5153b0bbe",
+      "staged": "6a6e84297dc946525a8a4a26b6ddab3b306e298be61e39720ac84aa5153b0bbe"
+    },
+    {
+      "file": "src/services/ipd.ts",
+      "current": "222fe3deb8c5f8f9c4280161d2b960d47eb0a7d8d01aaa21dd1f74e818121825",
+      "staged": "222fe3deb8c5f8f9c4280161d2b960d47eb0a7d8d01aaa21dd1f74e818121825"
+    },
+    {
+      "file": "src/services/ipd-admission.ts",
+      "current": "ba5af035d519cb23c49c61f14862c4102adf73b9f4e069c1c1222a99c427b58a",
+      "staged": "ba5af035d519cb23c49c61f14862c4102adf73b9f4e069c1c1222a99c427b58a"
+    },
+    {
+      "file": "src/services/ipd-orders.ts",
+      "current": "aa55eed86701f654e803a351dfa00696f14222a7cb663d7f8d49f676866cb722",
+      "staged": "aa55eed86701f654e803a351dfa00696f14222a7cb663d7f8d49f676866cb722"
+    },
+    {
+      "file": "src/services/ipd-workflows.ts",
+      "current": "cbe4b0706099b5b110f895cf8641363c01eb1c8d039a4f62a9f18566fcbe38b8",
+      "staged": "cbe4b0706099b5b110f895cf8641363c01eb1c8d039a4f62a9f18566fcbe38b8"
+    },
+    {
+      "file": "src/services/patient-registration.ts",
+      "current": "b36340093894eec531376bf35ce3fdedc8e6d15d0f107c15bd9a0c7e7c82984e",
+      "staged": "b36340093894eec531376bf35ce3fdedc8e6d15d0f107c15bd9a0c7e7c82984e"
+    },
+    {
+      "file": "src/features/ipd/admission.tsx",
+      "current": "d00b93dc0ca6ece686ebc39b8fbe9dcc3ad96d968bdb7870e8daacd2fd558e69",
+      "staged": "d00b93dc0ca6ece686ebc39b8fbe9dcc3ad96d968bdb7870e8daacd2fd558e69"
+    },
+    {
+      "file": "src/features/ipd/assistant-intent.ts",
+      "current": "b0dd845ce29cdcfd912eed94a7ab82f305ff6fb157d8ebd4a151ee663e7114ee",
+      "staged": "b0dd845ce29cdcfd912eed94a7ab82f305ff6fb157d8ebd4a151ee663e7114ee"
+    },
+    {
+      "file": "src/features/ipd/assistant-model.ts",
+      "current": "d15d8c2f0e2c1a54e292a8bfed9c59b52a704947ef665acb6dbbe7b033a3f5ac",
+      "staged": "d15d8c2f0e2c1a54e292a8bfed9c59b52a704947ef665acb6dbbe7b033a3f5ac"
+    },
+    {
+      "file": "src/features/ipd/assistant.tsx",
+      "current": "bc34e86688ab3257826c77fdcb5bd0498f48cb018c391f5e94f061546964e9b0",
+      "staged": "bc34e86688ab3257826c77fdcb5bd0498f48cb018c391f5e94f061546964e9b0"
+    },
+    {
+      "file": "src/features/ipd/discharge-fields.ts",
+      "current": "6e7c06771c88f00a5708daf0292d117bc1516f8f3291fcfb1d123dd5fc13a072",
+      "staged": "6e7c06771c88f00a5708daf0292d117bc1516f8f3291fcfb1d123dd5fc13a072"
+    },
+    {
+      "file": "src/features/ipd/discharge.tsx",
+      "current": "1a0c37e10a7c9b634a215910d77f30b896b5c16d6ed286d0e06050fe3cb49d41",
+      "staged": "1a0c37e10a7c9b634a215910d77f30b896b5c16d6ed286d0e06050fe3cb49d41"
+    },
+    {
+      "file": "src/features/ipd/extended-panels.tsx",
+      "current": "e7213aefc0eab45acef59a1e3106c7e7fc3d3ecde83673bf162449e1d5c2fbe8",
+      "staged": "e7213aefc0eab45acef59a1e3106c7e7fc3d3ecde83673bf162449e1d5c2fbe8"
+    },
+    {
+      "file": "src/features/ipd/form.tsx",
+      "current": "7ca8ee44d0595949381625c8d2689f7d267d805c2ea75393f8abb333d721802b",
+      "staged": "7ca8ee44d0595949381625c8d2689f7d267d805c2ea75393f8abb333d721802b"
+    },
+    {
+      "file": "src/features/ipd/notes.tsx",
+      "current": "2581c5fd858b3c30ba3992880d07371f1dbb2b486a3c909babaecfd349aaa29b",
+      "staged": "2581c5fd858b3c30ba3992880d07371f1dbb2b486a3c909babaecfd349aaa29b"
+    },
+    {
+      "file": "src/features/ipd/orders.tsx",
+      "current": "1e7fcc2877b285f5c81afd2ad38425f973ab4d011dfb4dde129a501a6db7992a",
+      "staged": "1e7fcc2877b285f5c81afd2ad38425f973ab4d011dfb4dde129a501a6db7992a"
+    },
+    {
+      "file": "src/features/ipd/panel-kit.tsx",
+      "current": "43d95267140e3e2a3790fb6051951f62488662a0a253f1219e023582628e1c44",
+      "staged": "43d95267140e3e2a3790fb6051951f62488662a0a253f1219e023582628e1c44"
+    },
+    {
+      "file": "src/features/ipd/panels.tsx",
+      "current": "f8d6061dad040f97b8083dde4dd58ca0004b46e0d1ad960e0130bbf6d2ad12eb",
+      "staged": "f8d6061dad040f97b8083dde4dd58ca0004b46e0d1ad960e0130bbf6d2ad12eb"
+    },
+    {
+      "file": "src/features/ipd/patient-registration.tsx",
+      "current": "75a9f3e53d75f4b3419683cc48fcb3e0ea8f924e6f2e06b790b6ca36bde80812",
+      "staged": "75a9f3e53d75f4b3419683cc48fcb3e0ea8f924e6f2e06b790b6ca36bde80812"
+    },
+    {
+      "file": "src/features/ipd/report-model.ts",
+      "current": "f4afa3cd7f5f684f3ccba7595a8c6b270180455f954e6e3d589898584c567653",
+      "staged": "f4afa3cd7f5f684f3ccba7595a8c6b270180455f954e6e3d589898584c567653"
+    },
+    {
+      "file": "src/features/ipd/reports.ts",
+      "current": "09acae595993f462eb74e8c426c45d27739d3b4c0f5482b3ecbfe0ec95e44a6e",
+      "staged": "09acae595993f462eb74e8c426c45d27739d3b4c0f5482b3ecbfe0ec95e44a6e"
+    },
+    {
+      "file": "src/features/ipd/workflow-panels.tsx",
+      "current": "250e694dcec6f22b329b5df8ae9d6dea39e1c4407ece249ac7ec8254f3ebaa6d",
+      "staged": "250e694dcec6f22b329b5df8ae9d6dea39e1c4407ece249ac7ec8254f3ebaa6d"
+    }
+  ],
+  "mismatches": []
+}

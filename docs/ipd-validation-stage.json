@@ -1,0 +1,19 @@
+{
+  "stage": "E:\\STAFF MATE 72026\\SmartBuddyApp\\.expo\\ipd-check-mY0lCC",
+  "source": "E:\\STAFF MATE 72026\\SmartBuddyApp",
+  "scope": "Current patient-care IPD including registration and Auto Care; billing/discharge removed per user request; concurrent OPD excluded; Home/scanner use baseline.",
+  "excluded": [
+    "src/app/opd",
+    "src/features/opd",
+    "src/services/opd.ts",
+    "src/config/opd-api.ts"
+  ],
+  "baselineCommit": "5c802c3a61d8f701a9fc9ff8fcc94d7611775e44",
+  "removedOpdRoutes": 0,
+  "previousStage": "C:\\Users\\User\\AppData\\Local\\Temp\\smartbuddy-ipd-check-It5xQM",
+  "stagingNote": "Same-volume copy so Windows export asset paths remain relative; dependencies shared read-only.",
+  "userExcludedFeatures": [
+    "billing",
+    "discharge"
+  ]
+}

@@ -1,0 +1,1 @@
+Browser smoke passed: mobile layout, login validation, password reset, protected routes, mocked encrypted login/OTP/logout, mocked task lifecycle/category/calendar/dictation/location, and vital/intake voice/API/history checks.

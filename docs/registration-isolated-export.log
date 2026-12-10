@@ -1,0 +1,97 @@
+Using src/app as the root directory for Expo Router.
+Starting Metro Bundler
+
+| (node:9736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:9736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+| (node:9736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+| (Use `node --trace-warnings ...` to show where the warning was created)
+Web Bundled 12878ms index.ts (986 modules)
+iOS Bundled 21647ms index.ts (1351 modules)
+Android Bundled 28905ms index.ts (1344 modules)
+
+› Assets (63):
+..\..\node_modules\@expo-google-fonts\poppins\400Regular\Poppins_400Regular.093ee89be9ede30383f39a899c485a82.ttf (158KB)
+..\..\node_modules\@expo-google-fonts\poppins\400Regular\Poppins_400Regular.ttf (158KB)
+..\..\node_modules\@expo-google-fonts\poppins\500Medium\Poppins_500Medium.bf59c687bc6d3a70204d3944082c5cc0.ttf (157KB)
+..\..\node_modules\@expo-google-fonts\poppins\500Medium\Poppins_500Medium.ttf (157KB)
+..\..\node_modules\@expo-google-fonts\poppins\600SemiBold\Poppins_600SemiBold.6f1520d107205975713ba09df778f93f.ttf (155KB)
+..\..\node_modules\@expo-google-fonts\poppins\600SemiBold\Poppins_600SemiBold.ttf (155KB)
+..\..\node_modules\@expo-google-fonts\poppins\700Bold\Poppins_700Bold.08c20a487911694291bd8c5de41315ad.ttf (154KB)
+..\..\node_modules\@expo-google-fonts\poppins\700Bold\Poppins_700Bold.ttf (154KB)
+..\..\node_modules\@expo\vector-icons\build\vendor\react-native-vector-icons\Fonts\Ionicons.b4eb097d35f44ed943676fd56f6bdc51.ttf (390KB)
+..\..\node_modules\@expo\vector-icons\build\vendor\react-native-vector-icons\Fonts\Ionicons.ttf (390KB)
+..\..\node_modules\expo-router\assets\arrow_down.017bc6ba3fc25503e5eb5e53826d48a8.png (9.5KB)
+..\..\node_modules\expo-router\assets\arrow_down.png (9.5KB)
+..\..\node_modules\expo-router\assets\arrow_right.xml (307B)
+..\..\node_modules\expo-router\assets\checkmark.xml (312B)
+..\..\node_modules\expo-router\assets\error.d1ea1496f9057eb392d5bbf3732a61b7.png (469B)
+..\..\node_modules\expo-router\assets\error.png (469B)
+..\..\node_modules\expo-router\assets\file.19eeb73b9593a38f8e9f418337fc7d10.png (138B)
+..\..\node_modules\expo-router\assets\file.png (138B)
+..\..\node_modules\expo-router\assets\forward.d8b800c443b8972542883e0b9de2bdc6.png (188B)
+..\..\node_modules\expo-router\assets\forward.png (188B)
+..\..\node_modules\expo-router\assets\pkg.ab19f4cbc543357183a20571f68380a3.png (364B)
+..\..\node_modules\expo-router\assets\pkg.png (364B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\back-icon-mask.0a328cd9c1afd0afe8e3b1ec5165b1b4.png (653B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\back-icon-mask.png (653B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\back-icon.35ba0eaec5a4f5ed12ca16fabeae451d.png (207B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\back-icon.png (8 variations | 359B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\clear-icon.c94f6478e7ae0cdd9f15de1fcb9e5e55.png (4 variations | 425B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\clear-icon.png (4 variations | 425B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\close-icon.808e1b1b9b53114ec2838071a7e6daa7.png (4 variations | 235B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\close-icon.png (4 variations | 235B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png (928B)
+..\..\node_modules\expo-router\assets\react-navigation\elements\search-icon.png (7 variations | 592B)
+..\..\node_modules\expo-router\assets\sitemap.412dd9275b6b48ad28f5e3d81bb1f626.png (465B)
+..\..\node_modules\expo-router\assets\sitemap.png (465B)
+..\..\node_modules\expo-router\assets\unmatched.20e71bdf79e3a97bf55fd9e164041578.png (4.8KB)
+..\..\node_modules\expo-router\assets\unmatched.png (4.8KB)
+assets\images\welcomesm.1b6529bcf25c0b6564ef692f333593c3.png (117KB)
+assets\images\welcomesm.png (117KB)
+
+› web bundles (30):
+_expo/static/js/web/__common-4815cfc27f80f85b529dc2579f94dd57.js (338KB)
+_expo/static/js/web/__expo-metro-runtime-97703ae02682710149335928b974f18d.js (10KB)
+_expo/static/js/web/_layout-e741069677eb6549d65de4ea3ea61605.js (2.8KB)
+_expo/static/js/web/_layout-f7704890517c32c1b0da70b2ff6b2575.js (7.2KB)
+_expo/static/js/web/[id]-158a9cb1a84556119ccf908c3297a92b.js (7.2KB)
+_expo/static/js/web/[id]-fdab369f589a93056fd9a2df503d5d85.js (83KB)
+_expo/static/js/web/[section]-c12a857bc01453b8557856e99a00f68c.js (3KB)
+_expo/static/js/web/admit-b786d1d6fdcbf0d1811b714f06ae7c28.js (26KB)
+_expo/static/js/web/create-b94bf335f11bf1cad06fd949f51bc41e.js (203B)
+_expo/static/js/web/discharged-026b8a10bec85b36ce44e3eb732d1324.js (4.1KB)
+_expo/static/js/web/edit-85d87a307ed1d3e78c55c9f49a8ab4d8.js (208B)
+_expo/static/js/web/events-baa8125af8845eacb20e3f67d729ee9c.js (658B)
+_expo/static/js/web/forgot-password-78a9cafe6e1efd5a79b77311b52871fc.js (2.4KB)
+_expo/static/js/web/hr-d0c34792a815767ff6b25bedf40aa745.js (2.6KB)
+_expo/static/js/web/index-02475b8aefd3b8ef0443b154032a813a.js (1.1MB)
+_expo/static/js/web/index-23fca5b0cdd23993b7914be51ef931b2.js (10KB)
+_expo/static/js/web/index-821f78715f0c19ab2cf644774b8c2185.js (6.9KB)
+_expo/static/js/web/index-a66292e7f4fe1083e7eead770885ba8b.js (13KB)
+_expo/static/js/web/index-c20808c0bb6dbaa7e54d9542767565de.js (2.7KB)
+_expo/static/js/web/index-ccb9776f3a887a54b0f80493fef859c1.js (45KB)
+_expo/static/js/web/index-da21016999f5ccab7cc998ce790ac785.js (2.1KB)
+_expo/static/js/web/index-dbb86e280de136f3320a6a7892981afd.js (3.1KB)
+_expo/static/js/web/ipd-26d03288d383be6ba40413a86a97a933.js (8.7KB)
+_expo/static/js/web/login-d642b0b268d0fafa67bc6517ef1b3b20.js (4KB)
+_expo/static/js/web/otp-d53b78bee8f3ff51ca2a998bc6eb6f9c.js (7.4KB)
+_expo/static/js/web/Print-0589ed24c8b1a8e1688774c4852e06c2.js (943B)
+_expo/static/js/web/profile-544d9cbb87ec80d89564597a199c1b8e.js (2.1KB)
+_expo/static/js/web/scanner-839d3bf912b3ab73ea80484bd8f73e43.js (25KB)
+_expo/static/js/web/settings-603be5e2034c02c093ec08adbcd9d439.js (4.7KB)
+_expo/static/js/web/tasks-a06abe07406a56229a02ef37191ef2eb.js (8.6KB)
+
+› ios bundles (1):
+_expo/static/js/ios/index-b87bb924e8d6e364a18fc73f19d34655.hbc (3.4MB)
+
+› android bundles (1):
+_expo/static/js/android/index-8e876ad62895332f9738a975c4599a14.hbc (3.4MB)
+
+› Files (3):
+favicon.ico (15KB)
+index.html (1.4KB)
+metadata.json (4.1KB)
+
+Exported: dist/verified

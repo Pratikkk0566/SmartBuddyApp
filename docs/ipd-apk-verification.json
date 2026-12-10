@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-22",
+  "artifact": "dist/builds/SmartBuddy-development-arm64.apk",
+  "bytes": 96064576,
+  "sha256": "e3cf3bd909d96e41e17c6d13d1b01ac8419cf0d5637917872373ac8f5d23c204",
+  "checks": [
+    {
+      "name": "apksigner",
+      "exitCode": 0
+    },
+    {
+      "name": "zipalign",
+      "exitCode": 0
+    },
+    {
+      "name": "aapt",
+      "exitCode": 0
+    },
+    {
+      "name": "http-hosts",
+      "exitCode": 0
+    }
+  ],
+  "kind": "ARM64 Android development client; Metro required",
+  "physicalDeviceTested": false,
+  "signedIosBuilt": false,
+  "nativeModules": {
+    "documentpicker/DocumentPickerModule": true,
+    "sharing/SharingModule": true,
+    "filesystem/FileSystemModule": true,
+    "speechrecognition/ExpoSpeechRecognitionModule": true,
+    "print/PrintModule": true,
+    "location/LocationModule": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "date": "2026-10-19",
+  "network": "All fetch calls mocked; no live backend requests",
+  "findings": [
+    {
+      "id": "A01",
+      "name": "Late OTP verification restores a superseded account",
+      "reproduced": true,
+      "expectedUser": "account-b",
+      "observedUser": "account-a",
+      "observedVerified": true
+    },
+    {
+      "id": "A02",
+      "name": "Late 401 replays an old account request with the new account",
+      "reproduced": true,
+      "requestUserSequence": [
+        "account-a",
+        "account-b"
+      ],
+      "expected": "Old account request should be cancelled/rejected after account switch"
+    },
+    {
+      "id": "A03",
+      "name": "Contact OTP 403 retry drops tenant context",
+      "reproduced": true,
+      "firstHeaderKeys": [
+        "Content-Type",
+        "Accept",
+        "Authorization",
+        "clinicid",
+        "userid",
+        "zoneid",
+        "branchId"
+      ],
+      "retryHeaderKeys": [
+        "Content-Type",
+        "Accept"
+      ]
+    },
+    {
+      "id": "A04",
+      "name": "Known HR employee ID is blocked by roster failure",
+      "reproduced": true,
+      "knownEmployeeId": "employee-1",
+      "error": "Roster access denied",
+      "employeeProfileCalls": 0
+    },
+    {
+      "id": "A05",
+      "name": "Roster always submits admin job title",
+      "reproduced": true,
+      "suppliedAccountRole": "nurse",
+      "submittedJobTitle": "admin"
+    },
+    {
+      "id": "A06",
+      "name": "Refresh preserves an expired timestamp when expiresIn is supplied",
+      "reproduced": true,
+      "stillExpiredAfterSuccessfulRefresh": true,
+      "refreshCallsForRefreshAndOneRead": 2
+    },
+    {
+      "id": "A07",
+      "name": "HTTP 200 error envelopes are accepted as success",
+      "reproduced": true,
+      "expectedRejected": true,
+      "observedRejected": false,
+      "scope": "Synthetic HTTP-200 failure envelope; actual endpoint responses require live verification"
+    },
+    {
+      "id": "A08",
+      "name": "Unknown list envelope is silently converted to empty data",
+      "reproduced": true,
+      "observedRowCount": 0,
+      "expected": "Explicit response-format error instead of a false empty state"
+    },
+    {
+      "id": "A09",
+      "name": "Offline startup deletes an expired session's refresh credentials",
+      "reproduced": true,
+      "sessionRemoved": true,
+      "persistedCredentialsRemoved": true
+    }
+  ],
+  "phase": "Historical baseline before fixes",
+  "currentStatus": "A01-A09 corrected with regression coverage; see FIX_REPORT.md for current verification and remaining work."
+}

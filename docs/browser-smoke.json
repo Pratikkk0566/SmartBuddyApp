@@ -1,0 +1,67 @@
+{
+  "viewport": {
+    "width": 430,
+    "scrollWidth": 430
+  },
+  "loginValidation": true,
+  "passwordResetPage": true,
+  "mockPasswordResetAllSteps": true,
+  "mockClinicalSaveAndReadback": true,
+  "clinicalInvalidCommaBlocked": true,
+  "unauthenticatedPatientRouteBlocked": true,
+  "mockLoginOtpAndLogout": true,
+  "selectedEmailAndMobileLogin": true,
+  "noAutomaticBothChannelSend": true,
+  "otpInvalidInputAndWrongCodeBlocked": true,
+  "otpResendAndChannelReset": true,
+  "otpResendCooldownSeconds": 300,
+  "responsiveLoginWidths": [
+    360,
+    430,
+    1280
+  ],
+  "reducedMotion": true,
+  "hrProfileAndDateFilterValidation": true,
+  "exportedDirectory": "dist/verified",
+  "namedClinicalVoiceReviewAndApply": true,
+  "clinicalSpokenDateTime": true,
+  "clinicalWrongFieldAndPermissionFallback": true,
+  "clinicalVoiceTabSwitchCancellation": true,
+  "intakeRealMasterPayloadAndHistory": true,
+  "commonIpdAssistantAndZeroReading": true,
+  "conversationalHinglishAutomaticTargeting": true,
+  "mixedSectionsAskForClarification": true,
+  "nursingPlanAutomaticFormTarget": true,
+  "assistantApplyReturnsToForm": true,
+  "assistantTypedRecoveryAfterSpeechDenial": true,
+  "assistantSaveHasOneExplicitConfirmation": true,
+  "assistantHasNoMandatoryTargetDropdowns": true,
+  "bedAssessmentAdmissionDetailsOtMrdMedicineReturn": true,
+  "dischargeUntouchedHistoryAndCheckboxPreservation": true,
+  "syntheticDocumentPickerAndUpload": true,
+  "registeredPatientAdmissionAndNamedRateCategory": true,
+  "noPerFieldClinicalMicrophones": true,
+  "nursingConsultantAllergyOrdersChargesPackagesDischarge": true,
+  "clinicalPatientScopeAndDateValidation": true,
+  "responsiveClinicalWidths": [
+    360,
+    430,
+    1280
+  ],
+  "taskCreateEditCommentCompleteReopen": true,
+  "taskCategoryAndSubcategoryCreation": true,
+  "taskAssignedStarredSearchAndCalendar": true,
+  "taskFailedSavePreservesDraft": true,
+  "taskMockDictationAndLocation": true,
+  "responsiveTaskWidths": [
+    360,
+    430,
+    1280
+  ],
+  "redesignedWorkspaceRoutes": [
+    "home",
+    "patients",
+    "hr",
+    "tasks"
+  ]
+}

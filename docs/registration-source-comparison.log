@@ -1,0 +1,196 @@
+{
+  "routes": 113,
+  "matches": 113,
+  "mismatches": [],
+  "unresolved": [],
+  "activePatientMenu": [
+    {
+      "label": "Declaration Form",
+      "line": 17651
+    },
+    {
+      "label": "Discharge",
+      "line": 17664
+    },
+    {
+      "label": "Packages",
+      "line": 17675
+    },
+    {
+      "label": "Packages",
+      "line": 17690
+    },
+    {
+      "label": "Shift Patient",
+      "line": 17706
+    },
+    {
+      "label": "Show Investigation",
+      "line": 17718
+    },
+    {
+      "label": "Cancel Admission",
+      "line": 17733
+    },
+    {
+      "label": "Nursing Care Plan",
+      "line": 17746
+    },
+    {
+      "label": "Rate Category",
+      "line": 17761
+    },
+    {
+      "label": "Auto Care",
+      "line": 17777
+    },
+    {
+      "label": "Request Nursing Care",
+      "line": 17790
+    },
+    {
+      "label": "Request Consultant",
+      "line": 17802
+    },
+    {
+      "label": "EMR",
+      "line": 17814
+    },
+    {
+      "label": "Treatment Records",
+      "line": 17824
+    },
+    {
+      "label": "Vital Statistics",
+      "line": 17836
+    },
+    {
+      "label": "Return Medicine",
+      "line": 17850
+    },
+    {
+      "label": "Return Medicine",
+      "line": 17861
+    },
+    {
+      "label": "View Account",
+      "line": 17878
+    },
+    {
+      "label": "View Account",
+      "line": 17893
+    },
+    {
+      "label": "Advance & Refund",
+      "line": 17911
+    },
+    {
+      "label": "Day to Day Notes",
+      "line": 17926
+    },
+    {
+      "label": "Upload Docs",
+      "line": 17938
+    },
+    {
+      "label": "Book OT",
+      "line": 17953
+    },
+    {
+      "label": "Book Panchakarma",
+      "line": 17971
+    },
+    {
+      "label": "Ophthal mology",
+      "line": 17999
+    },
+    {
+      "label": "Treatment Log",
+      "line": 18016
+    }
+  ],
+  "registrationOptions": {
+    "AddPatientGender": [
+      {
+        "value": "\"0\"",
+        "label": "Select Gender"
+      },
+      {
+        "value": "\"Male\"",
+        "label": "Male"
+      },
+      {
+        "value": "\"Female\"",
+        "label": "Female"
+      },
+      {
+        "value": "\"Other\"",
+        "label": "Other"
+      }
+    ],
+    "maritalStatus": [
+      {
+        "value": "\"0\"",
+        "label": "Select"
+      },
+      {
+        "value": "\"Single\"",
+        "label": "Single"
+      },
+      {
+        "value": "\"Married\"",
+        "label": "Married"
+      },
+      {
+        "value": "\"Divorced\"",
+        "label": "Divorced"
+      },
+      {
+        "value": "\"Separated\"",
+        "label": "Separated"
+      }
+    ],
+    "reference": [
+      {
+        "value": "\"\"",
+        "label": "Select"
+      },
+      {
+        "value": "{0}",
+        "label": "Others"
+      },
+      {
+        "value": "{1}",
+        "label": "Lab"
+      },
+      {
+        "value": "{2}",
+        "label": "Agent"
+      },
+      {
+        "value": "{3}",
+        "label": "Ambulance"
+      },
+      {
+        "value": "{4}",
+        "label": "Doctor"
+      },
+      {
+        "value": "{6}",
+        "label": "Google"
+      },
+      {
+        "value": "{7}",
+        "label": "Relatives"
+      },
+      {
+        "value": "{8}",
+        "label": "Friends"
+      },
+      {
+        "value": "{9}",
+        "label": "Social Media"
+      }
+    ]
+  }
+}

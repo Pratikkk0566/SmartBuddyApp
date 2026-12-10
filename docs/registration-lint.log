@@ -1,0 +1,77 @@
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\app\(tabs)\ipd.tsx
+  24:1  warning  Import in body of module; reorder to top  import/first
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\app\opd\index.tsx
+  45:10  warning  'patientLoading' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+  71:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\app\opd\index.tsx:71:5
+  69 |
+  70 |   useEffect(() => {
+> 71 |     setLoading(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  72 |     fetchSlots();
+  73 |   }, [fetchSlots]);
+  74 |  react-hooks/set-state-in-effect
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\app\scanner.tsx
+  17:30  warning  'radius' is defined but never used  @typescript-eslint/no-unused-vars
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\features\opd\opd-barcode-card.tsx
+  3:28  error  Unable to resolve path to module 'expo-clipboard'  import/no-unresolved
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\features\opd\opd-patient-sheet.tsx
+   3:3   warning  'ActivityIndicator' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+   5:3   warning  'Platform' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  14:30  warning  'radius' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+  40:7   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\features\opd\opd-patient-sheet.tsx:40:7
+  38 |   useEffect(() => {
+  39 |     if (!visible || !patient?.patientId) {
+> 40 |       setVisitCount(null);
+     |       ^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  41 |       return;
+  42 |     }
+  43 |     loadOpdPatientVisitCount(patient.patientId).then(setVisitCount);  react-hooks/set-state-in-effect
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\features\opd\opd-vitals-modal.tsx
+   5:3   warning  'Platform' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @typescript-eslint/no-unused-vars
+  14:30  warning  'radius' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+  53:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\features\opd\opd-vitals-modal.tsx:53:5
+  51 |     if (!visible || !patientId) return;
+  52 |     let active = true;
+> 53 |     setLoading(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  54 |     setError("");
+  55 |     setSuccess(false);
+  56 |  react-hooks/set-state-in-effect
+
+E:\STAFF MATE 72026\SmartBuddyApp\src\services\opd.ts
+  167:9   warning  'session' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  346:11  warning  'session' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 14 problems (4 errors, 10 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+

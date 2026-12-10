@@ -1,0 +1,79 @@
+{
+  "viewport": {
+    "width": 430,
+    "scrollWidth": 430
+  },
+  "loginValidation": true,
+  "passwordResetPage": true,
+  "mockPasswordResetAllSteps": true,
+  "mockClinicalSaveAndReadback": true,
+  "clinicalInvalidCommaBlocked": true,
+  "unauthenticatedPatientRouteBlocked": true,
+  "mockLoginOtpAndLogout": true,
+  "selectedEmailAndMobileLogin": true,
+  "noAutomaticBothChannelSend": true,
+  "otpInvalidInputAndWrongCodeBlocked": true,
+  "otpResendAndChannelReset": true,
+  "otpResendCooldownSeconds": 300,
+  "responsiveLoginWidths": [
+    360,
+    430,
+    1280
+  ],
+  "reducedMotion": true,
+  "hrProfileAndDateFilterValidation": true,
+  "exportedDirectory": "dist/care-verified",
+  "namedClinicalVoiceReviewAndApply": true,
+  "clinicalSpokenDateTime": true,
+  "clinicalWrongFieldAndPermissionFallback": true,
+  "clinicalVoiceTabSwitchCancellation": true,
+  "intakeRealMasterPayloadAndHistory": true,
+  "commonIpdAssistantAndZeroReading": true,
+  "conversationalHinglishAutomaticTargeting": true,
+  "mixedSectionsAskForClarification": true,
+  "nursingPlanAutomaticFormTarget": true,
+  "assistantApplyReturnsToForm": true,
+  "assistantTypedRecoveryAfterSpeechDenial": true,
+  "assistantSaveHasOneExplicitConfirmation": true,
+  "assistantHasNoMandatoryTargetDropdowns": true,
+  "bedAssessmentAdmissionDetailsOtMrdMedicineReturn": true,
+  "syntheticDocumentPickerAndUpload": true,
+  "registeredPatientAdmissionWithWardDefault": true,
+  "billingAndDischargeExcluded": true,
+  "excludedCommandsHandledWithoutSaving": true,
+  "sourceNursingTemplatesAndAutoCare": true,
+  "searchOnlyIpdAndRegistrationLists": true,
+  "newPatientRegistrationFailureRecoveryAndAdmission": true,
+  "noInitialPatientFetchOnSearchScreens": true,
+  "responsiveRegistrationWidths": [
+    360,
+    430,
+    1280
+  ],
+  "noPerFieldClinicalMicrophones": true,
+  "clinicalPatientScopeAndDateValidation": true,
+  "responsiveClinicalWidths": [
+    360,
+    430,
+    1280
+  ],
+  "taskCreateEditCommentCompleteReopen": true,
+  "taskCategoryAndSubcategoryCreation": true,
+  "taskAssignedStarredSearchAndCalendar": true,
+  "taskFailedSavePreservesDraft": true,
+  "taskMockDictationAndLocation": true,
+  "responsiveTaskWidths": [
+    360,
+    430,
+    1280
+  ],
+  "redesignedWorkspaceRoutes": [
+    "home",
+    "patients",
+    "hr",
+    "tasks"
+  ],
+  "scope": "Current patient-care IPD including registration and Auto Care; billing/discharge removed per user request; concurrent OPD excluded; Home/scanner use baseline.",
+  "date": "2026-10-22",
+  "synthetic": true
+}

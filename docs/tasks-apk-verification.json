@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-21",
+  "apk": "E:\\STAFF MATE 72026\\SmartBuddyApp\\dist\\builds\\SmartBuddy-development-tasks-arm64.apk",
+  "size": 95981644,
+  "sha256": "c972afd39a1ad99a666db17555126cc8277fec37db9f340b0c459bfbfc721f0c",
+  "androidBuild": "passed",
+  "speechModulePackaged": true,
+  "locationModulePackaged": true,
+  "microphone": "user-initiated task dictation",
+  "location": "foreground only",
+  "apkSignature": "v2 verified",
+  "zipPageAlignment": "16 KB verified",
+  "scopedHttpBase": "cleartext denied by default",
+  "physicalDeviceTesting": "pending",
+  "signedIosCompilation": "pending"
+}

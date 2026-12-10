@@ -1,0 +1,10 @@
+src/app/patient/[id].tsx 294ms
+scripts/browser-smoke.cjs 215ms
+tsconfig.json 3ms
+README.md 785ms
+MIGRATION_STATUS.md 25ms
+docs/IPD_WORKFLOWS.md 42ms
+docs/CLINICAL_VOICE.md 12ms
+docs/NATIVE_RUN_GUIDE.md 27ms
+docs/FIX_REPORT.md 34ms
+docs/TASK_MANAGEMENT.md 16ms (unchanged)

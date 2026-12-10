@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-22",
+  "node": "v22.23.3",
+  "results": [
+    {
+      "name": "typecheck",
+      "code": 0
+    },
+    {
+      "name": "lint",
+      "code": 0
+    },
+    {
+      "name": "regression",
+      "code": 0
+    },
+    {
+      "name": "native",
+      "code": 0
+    },
+    {
+      "name": "export",
+      "code": 0
+    },
+    {
+      "name": "browser",
+      "code": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+src/features/ipd/assistant.tsx 366ms
+src/features/ipd/assistant-intent.ts 46ms
+src/features/ipd/admission.tsx 40ms (unchanged)
+src/features/voice/runtime.ts 8ms (unchanged)
+src/features/voice/session.ts 24ms (unchanged)
+src/features/voice/use-dictation.ts 10ms (unchanged)
+src/features/clinical/observation-form.tsx 22ms (unchanged)
+src/features/clinical/voice-parser.ts 122ms
+src/services/ipd-admission.ts 42ms
+src/services/ipd-extended.ts 29ms
+tests/assistant.test.cjs 176ms
+tests/ipd.test.cjs 102ms
+scripts/browser-smoke.cjs 75ms
+package.json 3ms (unchanged)

@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-22",
+  "node": "v22.23.3",
+  "command": "expo export --platform all --output-dir dist/verified --max-workers 1 --clear",
+  "exitCode": 0,
+  "error": null,
+  "metadata": true
+}

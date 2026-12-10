@@ -1,0 +1,44 @@
+{
+  "cli": {
+    "version": ">=16.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "node": "22.22.0",
+      "env": {
+        "SMARTBUDDY_NATIVE_DEVELOPMENT": "1"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "credentialsSource": "local",
+      "android": {
+        "buildType": "apk"
+      },
+      "node": "22.22.0",
+      "env": {
+        "SMARTBUDDY_NATIVE_DEVELOPMENT": "0"
+      }
+    },
+    "production": {
+      "autoIncrement": false,
+      "credentialsSource": "local",
+      "node": "22.22.0",
+      "env": {
+        "SMARTBUDDY_NATIVE_DEVELOPMENT": "0"
+      }
+    },
+    "ios-simulator": {
+      "extends": "development",
+      "ios": {
+        "simulator": true
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

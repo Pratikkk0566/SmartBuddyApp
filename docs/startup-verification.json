@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-19T13:04:55.798Z",
+  "node": "22.23.3",
+  "provider": "ngrok",
+  "autoPort": 8082,
+  "occupiedPortPreserved": 8081,
+  "publicHealth": 200,
+  "publicManifest": 200,
+  "appId": "com.pranam.smartbuddy.expo",
+  "developmentScheme": "exp+smartbuddy-staff",
+  "tunnelUrl": "https://tcsa0w0-anonymous-8082.exp.direct",
+  "launchAssetProtocol": "https:",
+  "expoLoginError": false,
+  "node20Warning": false,
+  "typescript": "passed",
+  "lint": "passed",
+  "temporaryTunnel": "stopped after successful public HTTPS health and manifest verification",
+  "physicalPhoneTest": "pending"
+}

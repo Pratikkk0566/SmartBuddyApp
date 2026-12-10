@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-22",
+  "scope": "Current patient-care IPD including registration and Auto Care; billing/discharge removed per user request; concurrent OPD excluded; Home/scanner use baseline.",
+  "results": [
+    {
+      "name": "typecheck",
+      "code": 0
+    },
+    {
+      "name": "lint",
+      "code": 0
+    },
+    {
+      "name": "export",
+      "code": 0
+    }
+  ]
+}

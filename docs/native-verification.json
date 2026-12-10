@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-22",
+  "checks": [
+    {
+      "mode": "release",
+      "androidCamera": true,
+      "microphone": "task and clinical dictation, user initiated",
+      "taskLocation": "foreground only, user initiated",
+      "iosCameraAndFaceIDDescriptions": true,
+      "iosHttpExceptions": [
+        "103.159.239.222",
+        "103.177.84.241"
+      ],
+      "unrestrictedHttp": false
+    },
+    {
+      "mode": "development",
+      "androidCamera": true,
+      "microphone": "task and clinical dictation, user initiated",
+      "taskLocation": "foreground only, user initiated",
+      "iosCameraAndFaceIDDescriptions": true,
+      "iosHttpExceptions": [
+        "103.159.239.222",
+        "103.177.84.241",
+        "localhost",
+        "127.0.0.1",
+        "10.0.2.2",
+        "192.168.1.77"
+      ],
+      "unrestrictedHttp": false
+    },
+    {
+      "generatedAndroidResourceOverlays": "passed"
+    }
+  ],
+  "physicalDeviceTesting": "pending",
+  "nativeIosCompilation": "pending"
+}

@@ -1,0 +1,20 @@
+E: network-security-config (line=2)
+  E: base-config (line=3)
+    A: cleartextTrafficPermitted=(type 0x12)0x0
+  E: domain-config (line=4)
+    A: cleartextTrafficPermitted=(type 0x12)0xffffffff
+    E: domain (line=5)
+      A: includeSubdomains=(type 0x12)0x0
+      C: "103.159.239.222"
+    E: domain (line=6)
+      A: includeSubdomains=(type 0x12)0x0
+      C: "103.177.84.241"
+    E: domain (line=7)
+      A: includeSubdomains=(type 0x12)0x0
+      C: "localhost"
+    E: domain (line=8)
+      A: includeSubdomains=(type 0x12)0x0
+      C: "127.0.0.1"
+    E: domain (line=9)
+      A: includeSubdomains=(type 0x12)0x0
+      C: "10.0.2.2"

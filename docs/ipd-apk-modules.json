@@ -1,0 +1,8 @@
+{
+    "documentpicker/DocumentPickerModule":  true,
+    "sharing/SharingModule":  true,
+    "filesystem/FileSystemModule":  true,
+    "speechrecognition/ExpoSpeechRecognitionModule":  true,
+    "print/PrintModule":  true,
+    "location/LocationModule":  true
+}

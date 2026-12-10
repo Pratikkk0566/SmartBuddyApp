@@ -1,0 +1,7 @@
+src/features/ipd/admission.tsx 135ms
+src/features/ipd/patient-registration.tsx 67ms
+src/services/ipd-admission.ts 86ms
+src/services/patient-registration.ts 85ms
+src/services/ipd.ts 86ms
+src/config/ipd-api.ts 10ms (unchanged)
+scripts/compare-ipd-source.cjs 41ms

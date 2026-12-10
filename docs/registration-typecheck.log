@@ -1,0 +1,5 @@
+src/app/scanner.tsx(211,35): error TS2551: Property 'absoluteFillObject' does not exist on type 'typeof import("E:/STAFF MATE 72026/SmartBuddyApp/node_modules/react-native/types_generated/Libraries/StyleSheet/StyleSheetExports")'. Did you mean 'absoluteFill'?
+src/app/scanner.tsx(344,13): error TS2322: Type 'Element | null' is not assignable to type 'Element | ComponentType<any> | undefined'.
+  Type 'null' is not assignable to type 'Element | ComponentType<any> | undefined'.
+src/app/scanner.tsx(347,29): error TS2820: Type '"person-search-outline"' is not assignable to type '"language" | "settings" | "push" | "map" | "filter" | "at" | "open" | "close" | "home" | "key" | "link" | "search" | "image" | "text" | "alert" | "checkbox" | "menu" | "radio" | "timer" | ... 1338 more ... | undefined'. Did you mean '"person-add-outline"'?
+src/features/opd/opd-barcode-card.tsx(3,28): error TS2307: Cannot find module 'expo-clipboard' or its corresponding type declarations.

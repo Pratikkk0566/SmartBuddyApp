@@ -1,0 +1,33 @@
+src/app/ipd/admit.tsx 285ms (unchanged)
+src/config/ipd-api.ts 22ms (unchanged)
+src/features/ipd/admission.tsx 57ms
+src/features/ipd/assistant-model.ts 59ms
+src/features/ipd/assistant.tsx 78ms
+src/features/ipd/discharge-fields.ts 66ms
+src/features/ipd/discharge.tsx 47ms
+src/features/ipd/extended-panels.tsx 77ms
+src/features/ipd/form.tsx 11ms (unchanged)
+src/features/ipd/notes.tsx 14ms
+src/features/ipd/orders.tsx 71ms
+src/features/ipd/panel-kit.tsx 15ms
+src/features/ipd/panels.tsx 63ms
+src/features/ipd/report-model.ts 6ms (unchanged)
+src/features/ipd/reports.ts 3ms (unchanged)
+src/services/ipd-admission.ts 30ms
+src/services/ipd-extended.ts 44ms (unchanged)
+src/services/ipd-orders.ts 52ms
+src/services/ipd.ts 41ms
+tests/ipd.test.cjs 190ms
+scripts/browser-smoke.cjs 85ms (unchanged)
+src/app/(tabs)/ipd.tsx 38ms (unchanged)
+src/app/_layout.tsx 7ms
+src/app/patient/[id].tsx 14ms (unchanged)
+src/core/client.ts 22ms (unchanged)
+src/features/clinical/model.ts 25ms (unchanged)
+src/features/clinical/observation-form.tsx 67ms (unchanged)
+src/features/clinical/observation-history.tsx 15ms (unchanged)
+src/features/clinical/voice-parser.ts 55ms (unchanged)
+src/features/voice/session.ts 15ms (unchanged)
+src/features/voice/use-dictation.ts 6ms (unchanged)
+src/services/data.ts 29ms (unchanged)
+src/services/observations.ts 7ms (unchanged)

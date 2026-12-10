@@ -1,0 +1,51 @@
+Using src/app as the root directory for Expo Router.
+Starting Metro Bundler
+
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Web Bundling failed 72137ms index.ts (993 modules)
+Unable to resolve "expo-clipboard" from "src\features\opd\opd-barcode-card.tsx"
+[0m [90m 1 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m"react"[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mView[39m[33m,[39m [33mPressable[39m[33m,[39m [33mShare[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m"react-native"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mClipboard[39m [36mfrom[39m [32m"expo-clipboard"[39m[33m;[39m
+ [90m   |[39m                             [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m [33mIonicons[39m [36mfrom[39m [32m"@expo/vector-icons/Ionicons"[39m[33m;[39m
+ [90m 5 |[39m [36mimport[39m { colors [36mas[39m c[33m,[39m fonts[33m,[39m radius } [36mfrom[39m [32m"../../theme"[39m[33m;[39m
+ [90m 6 |[39m [36mimport[39m type { [33mOpdPatientInfo[39m } [36mfrom[39m [32m"./types"[39m[33m;[39m[0m
+
+Import stack:
+
+ src\features\opd\opd-barcode-card.tsx
+ | import "expo-clipboard"
+
+ src\features\opd\opd-patient-sheet.tsx
+ | import "./opd-barcode-card"
+
+ src\app\scanner.tsx
+ | import "../features/opd/opd-patient-sheet"
+
+ src\app (require.context)
+
+
+Error: Unable to resolve module expo-clipboard from E:\STAFF MATE 72026\SmartBuddyApp\src\features\opd\opd-barcode-card.tsx: expo-clipboard could not be found within the project or in these directories:
+  node_modules
+[0m [90m 1 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m"react"[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mView[39m[33m,[39m [33mPressable[39m[33m,[39m [33mShare[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m"react-native"[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mClipboard[39m [36mfrom[39m [32m"expo-clipboard"[39m[33m;[39m
+ [90m   |[39m                             [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m [33mIonicons[39m [36mfrom[39m [32m"@expo/vector-icons/Ionicons"[39m[33m;[39m
+ [90m 5 |[39m [36mimport[39m { colors [36mas[39m c[33m,[39m fonts[33m,[39m radius } [36mfrom[39m [32m"../../theme"[39m[33m;[39m
+ [90m 6 |[39m [36mimport[39m type { [33mOpdPatientInfo[39m } [36mfrom[39m [32m"./types"[39m[33m;[39m[0m
+
+Import stack:
+
+ src\features\opd\opd-barcode-card.tsx
+ | import "expo-clipboard"
+
+ src\features\opd\opd-patient-sheet.tsx
+ | import "./opd-barcode-card"
+
+ src\app\scanner.tsx
+ | import "../features/opd/opd-patient-sheet"
+
+ src\app (require.context)
+

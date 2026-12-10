@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-22",
+  "scope": "Current patient-care IPD including registration and Auto Care; billing/discharge removed per user request; concurrent OPD excluded; Home/scanner use baseline.",
+  "stage": "E:\\STAFF MATE 72026\\SmartBuddyApp\\.expo\\ipd-check-mY0lCC",
+  "files": [
+    {
+      "file": "src/app/(tabs)/ipd.tsx",
+      "current": "ded8f8f091cace9e768be6c40a1c2e3919d703720a7c2f44a3f58843b95ce265",
+      "staged": "ded8f8f091cace9e768be6c40a1c2e3919d703720a7c2f44a3f58843b95ce265"
+    },
+    {
+      "file": "src/app/ipd/admit.tsx",
+      "current": "13e4f017c1c1bda9ee51169a0171d4b4e8fd3bbffe7323f5d3ec615167833a95",
+      "staged": "13e4f017c1c1bda9ee51169a0171d4b4e8fd3bbffe7323f5d3ec615167833a95"
+    },
+    {
+      "file": "src/app/patient/[id].tsx",
+      "current": "cd8c95816351b96d13e1a3e65115a54806b555c1d5339f5e96477d2f92459303",
+      "staged": "cd8c95816351b96d13e1a3e65115a54806b555c1d5339f5e96477d2f92459303"
+    },
+    {
+      "file": "src/config/ipd-api.ts",
+      "current": "daf35187f3d2350a6fca7998c61e4b9e48e49f86be326c8e7ab75c1859484133",
+      "staged": "daf35187f3d2350a6fca7998c61e4b9e48e49f86be326c8e7ab75c1859484133"
+    },
+    {
+      "file": "src/services/ipd.ts",
+      "current": "9b30d7bd0087aaf07bf3cbf51b3710cb1bb0b0b3f786887306f5574671cf3ced",
+      "staged": "9b30d7bd0087aaf07bf3cbf51b3710cb1bb0b0b3f786887306f5574671cf3ced"
+    },
+    {
+      "file": "src/services/ipd-admission.ts",
+      "current": "ba5af035d519cb23c49c61f14862c4102adf73b9f4e069c1c1222a99c427b58a",
+      "staged": "ba5af035d519cb23c49c61f14862c4102adf73b9f4e069c1c1222a99c427b58a"
+    },
+    {
+      "file": "src/services/ipd-orders.ts",
+      "current": "aa55eed86701f654e803a351dfa00696f14222a7cb663d7f8d49f676866cb722",
+      "staged": "aa55eed86701f654e803a351dfa00696f14222a7cb663d7f8d49f676866cb722"
+    },
+    {
+      "file": "src/services/ipd-extended.ts",
+      "current": "4ff463a55a25f2758e16380b17172ddc5e3bd8df7014f18fa45c6b876b7f0142",
+      "staged": "4ff463a55a25f2758e16380b17172ddc5e3bd8df7014f18fa45c6b876b7f0142"
+    },
+    {
+      "file": "src/services/ipd-autocare.ts",
+      "current": "3371a5f9de5aed6b32dee5c5924a1dfccdbb2aa68e5c00227eef22e318851905",
+      "staged": "3371a5f9de5aed6b32dee5c5924a1dfccdbb2aa68e5c00227eef22e318851905"
+    },
+    {
+      "file": "src/services/patient-registration.ts",
+      "current": "b36340093894eec531376bf35ce3fdedc8e6d15d0f107c15bd9a0c7e7c82984e",
+      "staged": "b36340093894eec531376bf35ce3fdedc8e6d15d0f107c15bd9a0c7e7c82984e"
+    },
+    {
+      "file": "src/features/ipd/admission.tsx",
+      "current": "842e2537583a9e6a99b1e69ebbeb384305eaf832268100b7c7392d73a9c6ec5a",
+      "staged": "842e2537583a9e6a99b1e69ebbeb384305eaf832268100b7c7392d73a9c6ec5a"
+    },
+    {
+      "file": "src/features/ipd/assistant-intent.ts",
+      "current": "f48035fd4f2333fd8c39bf1cf90ff9b3859bc3bc99e05690013acea4dcb53aae",
+      "staged": "f48035fd4f2333fd8c39bf1cf90ff9b3859bc3bc99e05690013acea4dcb53aae"
+    },
+    {
+      "file": "src/features/ipd/assistant-model.ts",
+      "current": "c7528f4b705cc574b7f20fefcc300a17a29bc4e6860513330aa5750f2c4637ba",
+      "staged": "c7528f4b705cc574b7f20fefcc300a17a29bc4e6860513330aa5750f2c4637ba"
+    },
+    {
+      "file": "src/features/ipd/assistant.tsx",
+      "current": "bc34e86688ab3257826c77fdcb5bd0498f48cb018c391f5e94f061546964e9b0",
+      "staged": "bc34e86688ab3257826c77fdcb5bd0498f48cb018c391f5e94f061546964e9b0"
+    },
+    {
+      "file": "src/features/ipd/autocare.tsx",
+      "current": "0f543945127a8f896a8431e2a7c19140590538cfb1c6f9ddee3ac3cdbbebbea8",
+      "staged": "0f543945127a8f896a8431e2a7c19140590538cfb1c6f9ddee3ac3cdbbebbea8"
+    },
+    {
+      "file": "src/features/ipd/cancellation.tsx",
+      "current": "cacf99f682b5e08aac057ae64a029cb62485251b1a6d9e379c590cc0b805fec0",
+      "staged": "cacf99f682b5e08aac057ae64a029cb62485251b1a6d9e379c590cc0b805fec0"
+    },
+    {
+      "file": "src/features/ipd/discharge-fields.ts",
+      "current": "6e7c06771c88f00a5708daf0292d117bc1516f8f3291fcfb1d123dd5fc13a072",
+      "staged": "6e7c06771c88f00a5708daf0292d117bc1516f8f3291fcfb1d123dd5fc13a072"
+    },
+    {
+      "file": "src/features/ipd/extended-panels.tsx",
+      "current": "c85a6737e23851cacfa04e98128238e6c96c32147aa90b5a59f4487d728bc92c",
+      "staged": "c85a6737e23851cacfa04e98128238e6c96c32147aa90b5a59f4487d728bc92c"
+    },
+    {
+      "file": "src/features/ipd/form.tsx",
+      "current": "7ca8ee44d0595949381625c8d2689f7d267d805c2ea75393f8abb333d721802b",
+      "staged": "7ca8ee44d0595949381625c8d2689f7d267d805c2ea75393f8abb333d721802b"
+    },
+    {
+      "file": "src/features/ipd/notes.tsx",
+      "current": "2581c5fd858b3c30ba3992880d07371f1dbb2b486a3c909babaecfd349aaa29b",
+      "staged": "2581c5fd858b3c30ba3992880d07371f1dbb2b486a3c909babaecfd349aaa29b"
+    },
+    {
+      "file": "src/features/ipd/orders.tsx",
+      "current": "2e613e7d59b1e83f5b95eba1878fc8a5184978adf98d943608d3187c4bce3bbf",
+      "staged": "2e613e7d59b1e83f5b95eba1878fc8a5184978adf98d943608d3187c4bce3bbf"
+    },
+    {
+      "file": "src/features/ipd/panel-kit.tsx",
+      "current": "43d95267140e3e2a3790fb6051951f62488662a0a253f1219e023582628e1c44",
+      "staged": "43d95267140e3e2a3790fb6051951f62488662a0a253f1219e023582628e1c44"
+    },
+    {
+      "file": "src/features/ipd/panels.tsx",
+      "current": "d323e1dc983f6208e74e190a41ad5124dbcbdaebefcab31e3e8114931f6e398d",
+      "staged": "d323e1dc983f6208e74e190a41ad5124dbcbdaebefcab31e3e8114931f6e398d"
+    },
+    {
+      "file": "src/features/ipd/patient-registration.tsx",
+      "current": "75a9f3e53d75f4b3419683cc48fcb3e0ea8f924e6f2e06b790b6ca36bde80812",
+      "staged": "75a9f3e53d75f4b3419683cc48fcb3e0ea8f924e6f2e06b790b6ca36bde80812"
+    },
+    {
+      "file": "src/features/ipd/report-model.ts",
+      "current": "f4afa3cd7f5f684f3ccba7595a8c6b270180455f954e6e3d589898584c567653",
+      "staged": "f4afa3cd7f5f684f3ccba7595a8c6b270180455f954e6e3d589898584c567653"
+    },
+    {
+      "file": "src/features/ipd/reports.ts",
+      "current": "09acae595993f462eb74e8c426c45d27739d3b4c0f5482b3ecbfe0ec95e44a6e",
+      "staged": "09acae595993f462eb74e8c426c45d27739d3b4c0f5482b3ecbfe0ec95e44a6e"
+    },
+    {
+      "file": "src/features/ipd/workflow-panels.tsx",
+      "current": "72b6c171a4b7bd30a3cebced56282eafcb6921fd9bee48d43c6faca4f217f19a",
+      "staged": "72b6c171a4b7bd30a3cebced56282eafcb6921fd9bee48d43c6faca4f217f19a"
+    }
+  ],
+  "mismatches": [],
+  "excluded": [
+    {
+      "file": "src/app/ipd/discharged.tsx",
+      "currentExists": false,
+      "stagedExists": false
+    },
+    {
+      "file": "src/features/ipd/discharge.tsx",
+      "currentExists": false,
+      "stagedExists": false
+    },
+    {
+      "file": "src/features/ipd/finance.tsx",
+      "currentExists": false,
+      "stagedExists": false
+    },
+    {
+      "file": "src/services/ipd-finance.ts",
+      "currentExists": false,
+      "stagedExists": false
+    }
+  ]
+}

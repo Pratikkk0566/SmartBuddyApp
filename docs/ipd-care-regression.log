@@ -1,0 +1,1258 @@
+TAP version 13
+# Subtest: Expo Go speech preflight never imports an unavailable native library
+ok 1 - Expo Go speech preflight never imports an unavailable native library
+  ---
+  duration_ms: 4.4856
+  type: 'test'
+  ...
+# Subtest: older development clients get a usable fallback without importing missing speech code
+ok 2 - older development clients get a usable fallback without importing missing speech code
+  ---
+  duration_ms: 0.653
+  type: 'test'
+  ...
+# Subtest: updated native clients load the recognizer when the native module is present
+ok 3 - updated native clients load the recognizer when the native module is present
+  ---
+  duration_ms: 0.6343
+  type: 'test'
+  ...
+# Subtest: unsupported browsers preserve typed commands and supported browsers allow speech
+ok 4 - unsupported browsers preserve typed commands and supported browsers allow speech
+  ---
+  duration_ms: 0.3936
+  type: 'test'
+  ...
+# Subtest: natural readings select vitals without a form dropdown: patient ka BP 120/80 aur pulse 72 bhar do
+ok 5 - natural readings select vitals without a form dropdown: patient ka BP 120/80 aur pulse 72 bhar do
+  ---
+  duration_ms: 30.9754
+  type: 'test'
+  ...
+# Subtest: natural readings select vitals without a form dropdown: please fill BP 120 over 80 and pulse 72
+ok 6 - natural readings select vitals without a form dropdown: please fill BP 120 over 80 and pulse 72
+  ---
+  duration_ms: 22.2017
+  type: 'test'
+  ...
+# Subtest: natural readings select vitals without a form dropdown: BP ko 120/80 aur pulse ko 72 set kar do
+ok 7 - natural readings select vitals without a form dropdown: BP ko 120/80 aur pulse ko 72 set kar do
+  ---
+  duration_ms: 1.2987
+  type: 'test'
+  ...
+# Subtest: Hindi BP readings handle Devanagari digits and a spoken separator
+ok 8 - Hindi BP readings handle Devanagari digits and a spoken separator
+  ---
+  duration_ms: 44.3368
+  type: 'test'
+  ...
+# Subtest: navigation accepts natural wording: nursing care kholo
+ok 9 - navigation accepts natural wording: nursing care kholo
+  ---
+  duration_ms: 0.9147
+  type: 'test'
+  ...
+# Subtest: navigation accepts natural wording: mujhe nursing care dikhao
+ok 10 - navigation accepts natural wording: mujhe nursing care dikhao
+  ---
+  duration_ms: 0.6374
+  type: 'test'
+  ...
+# Subtest: navigation accepts natural wording: please open nursing care
+ok 11 - navigation accepts natural wording: please open nursing care
+  ---
+  duration_ms: 0.2896
+  type: 'test'
+  ...
+# Subtest: navigation accepts natural wording: नर्सिंग खोलो
+ok 12 - navigation accepts natural wording: नर्सिंग खोलो
+  ---
+  duration_ms: 0.2567
+  type: 'test'
+  ...
+# Subtest: intake readings automatically select the intake form
+ok 13 - intake readings automatically select the intake form
+  ---
+  duration_ms: 0.9908
+  type: 'test'
+  ...
+# Subtest: mixed vitals and intake ask which section rather than silently dropping readings
+ok 14 - mixed vitals and intake ask which section rather than silently dropping readings
+  ---
+  duration_ms: 0.89
+  type: 'test'
+  ...
+# Subtest: clinical note narrative mentioning BP does not become a vital update
+ok 15 - clinical note narrative mentioning BP does not become a vital update
+  ---
+  duration_ms: 1.2781
+  type: 'test'
+  ...
+# Subtest: one narrative field accepts free text without an extra field choice
+ok 16 - one narrative field accepts free text without an extra field choice
+  ---
+  duration_ms: 1.3529
+  type: 'test'
+  ...
+# Subtest: explicit narrative targets preserve literal wording and numbers
+ok 17 - explicit narrative targets preserve literal wording and numbers
+  ---
+  duration_ms: 0.273
+  type: 'test'
+  ...
+# Subtest: ambiguous free text asks for a field
+ok 18 - ambiguous free text asks for a field
+  ---
+  duration_ms: 1.0155
+  type: 'test'
+  ...
+# Subtest: save requests require separate confirmation and never include unreviewed values
+ok 19 - save requests require separate confirmation and never include unreviewed values
+  ---
+  duration_ms: 16.4966
+  type: 'test'
+  ...
+# Subtest: an explicit different patient cannot redirect writes
+ok 20 - an explicit different patient cannot redirect writes
+  ---
+  duration_ms: 0.4574
+  type: 'test'
+  ...
+# Subtest: empty and excessive requests return guidance
+ok 21 - empty and excessive requests return guidance
+  ---
+  duration_ms: 0.3275
+  type: 'test'
+  ...
+# Subtest: a nursing diagnosis automatically targets the plan rather than the request form
+ok 22 - a nursing diagnosis automatically targets the plan rather than the request form
+  ---
+  duration_ms: 1.2207
+  type: 'test'
+  ...
+# Subtest: explicit navigation still opens a section when a current text label overlaps
+ok 23 - explicit navigation still opens a section when a current text label overlaps
+  ---
+  duration_ms: 0.3783
+  type: 'test'
+  ...
+# Subtest: billing and discharge commands explain the excluded scope instead of navigating or filling clinical notes
+ok 24 - billing and discharge commands explain the excluded scope instead of navigating or filling clinical notes
+  ---
+  duration_ms: 3.6635
+  type: 'test'
+  ...
+# Subtest: the removed discharge route and billing/discharge panels cannot be reached from the IPD workspace
+ok 25 - the removed discharge route and billing/discharge panels cannot be reached from the IPD workspace
+  ---
+  duration_ms: 1.3769
+  type: 'test'
+  ...
+# Subtest: clinical masters accept nested lists, preserve dynamic intake IDs and reject duplicate/invalid IDs
+ok 26 - clinical masters accept nested lists, preserve dynamic intake IDs and reject duplicate/invalid IDs
+  ---
+  duration_ms: 4.0892
+  type: 'test'
+  ...
+# Subtest: master labels with units remain voice-matchable and sex-specific references require known metadata
+ok 27 - master labels with units remain voice-matchable and sex-specific references require known metadata
+  ---
+  duration_ms: 0.5229
+  type: 'test'
+  ...
+# Subtest: spoken numbers support digits, decimals, digit sequences, hundreds and thousands
+ok 28 - spoken numbers support digits, decimals, digit sequences, hundreds and thousands
+  ---
+  duration_ms: 20.8799
+  type: 'test'
+  ...
+# Subtest: ambiguous, negative, malformed and unsafe spoken numbers are not guessed
+ok 29 - ambiguous, negative, malformed and unsafe spoken numbers are not guessed
+  ---
+  duration_ms: 0.4148
+  type: 'test'
+  ...
+# Subtest: one utterance maps named vital readings and BP pairs to their configured fields
+ok 30 - one utterance maps named vital readings and BP pairs to their configured fields
+  ---
+  duration_ms: 7.4299
+  type: 'test'
+  ...
+# Subtest: all six intake/output fields map by server labels with no hard-coded IDs
+ok 31 - all six intake/output fields map by server labels with no hard-coded IDs
+  ---
+  duration_ms: 7.9115
+  type: 'test'
+  ...
+# Subtest: unlabelled reading requires a selected field and cannot fill another named field
+ok 32 - unlabelled reading requires a selected field and cannot fill another named field
+  ---
+  duration_ms: 4.7259
+  type: 'test'
+  ...
+# Subtest: label digits are not mistaken for readings and duplicate values are withheld
+ok 33 - label digits are not mistaken for readings and duplicate values are withheld
+  ---
+  duration_ms: 2.9738
+  type: 'test'
+  ...
+# Subtest: explicit incompatible clinical units are rejected without silent conversion
+ok 34 - explicit incompatible clinical units are rejected without silent conversion
+  ---
+  duration_ms: 2.2443
+  type: 'test'
+  ...
+# Subtest: blood pressure requires both configured components and two clear values
+ok 35 - blood pressure requires both configured components and two clear values
+  ---
+  duration_ms: 2.5424
+  type: 'test'
+  ...
+# Subtest: spoken collection date/time are explicit and valid
+ok 36 - spoken collection date/time are explicit and valid
+  ---
+  duration_ms: 3.1174
+  type: 'test'
+  ...
+# Subtest: dynamic date/time fields participate in named voice capture
+ok 37 - dynamic date/time fields participate in named voice capture
+  ---
+  duration_ms: 1.6184
+  type: 'test'
+  ...
+# Subtest: voice commands are explicit and never parsed as a number
+ok 38 - voice commands are explicit and never parsed as a number
+  ---
+  duration_ms: 0.5601
+  type: 'test'
+  ...
+# Subtest: vital/intake masters use the exact SmartCare endpoints
+ok 39 - vital/intake masters use the exact SmartCare endpoints
+  ---
+  duration_ms: 72.5179
+  type: 'test'
+  ...
+# Subtest: intake saves use real server IDs, exact admission spelling and selected collection time
+ok 40 - intake saves use real server IDs, exact admission spelling and selected collection time
+  ---
+  duration_ms: 4.1024
+  type: 'test'
+  ...
+# Subtest: invalid clinical context, numbers and date/time do not issue writes
+ok 41 - invalid clinical context, numbers and date/time do not issue writes
+  ---
+  duration_ms: 1.3562
+  type: 'test'
+  ...
+# Subtest: treatment history is scoped by patient, admission, dates and correct record type
+ok 42 - treatment history is scoped by patient, admission, dates and correct record type
+  ---
+  duration_ms: 2.809
+  type: 'test'
+  ...
+# Subtest: pivoted history retains header units, detects leading entry column and rejects shifted readings
+ok 43 - pivoted history retains header units, detects leading entry column and rejects shifted readings
+  ---
+  duration_ms: 0.558
+  type: 'test'
+  ...
+# Subtest: history never renders a different patient/admission or an unrecognized schema
+ok 44 - history never renders a different patient/admission or an unrecognized schema
+  ---
+  duration_ms: 7.6899
+  type: 'test'
+  ...
+# Subtest: failed clinical saves and unknown acknowledgements preserve failure semantics
+ok 45 - failed clinical saves and unknown acknowledgements preserve failure semantics
+  ---
+  duration_ms: 3.1108
+  type: 'test'
+  ...
+# Subtest: vitals and intake share a duplicate guard for the same admission
+ok 46 - vitals and intake share a duplicate guard for the same admission
+  ---
+  duration_ms: 3.0871
+  type: 'test'
+  ...
+# Subtest: late clinical response cannot complete under another account
+ok 47 - late clinical response cannot complete under another account
+  ---
+  duration_ms: 1.5117
+  type: 'test'
+  ...
+# Subtest: patient-information aliases are normalized without accepting another patient's profile
+ok 48 - patient-information aliases are normalized without accepting another patient's profile
+  ---
+  duration_ms: 1.7502
+  type: 'test'
+  ...
+# Subtest: clinical speech never commits partial results, final is delivered once and audio is not persisted
+ok 49 - clinical speech never commits partial results, final is delivered once and audio is not persisted
+  ---
+  duration_ms: 1.4292
+  type: 'test'
+  ...
+# Subtest: speech permission denial never starts native capture
+ok 50 - speech permission denial never starts native capture
+  ---
+  duration_ms: 0.5731
+  type: 'test'
+  ...
+# Subtest: new microphone owner cancels old callbacks and increments ownership epoch
+ok 51 - new microphone owner cancels old callbacks and increments ownership epoch
+  ---
+  duration_ms: 0.4503
+  type: 'test'
+  ...
+# Subtest: cancelled pending permission cannot restart microphone after route change
+ok 52 - cancelled pending permission cannot restart microphone after route change
+  ---
+  duration_ms: 53.7881
+  type: 'test'
+  ...
+# Subtest: sign-out cancels speech and ignores late recognizer callbacks
+ok 53 - sign-out cancels speech and ignores late recognizer callbacks
+  ---
+  duration_ms: 0.4775
+  type: 'test'
+  ...
+# Subtest: native end arriving just before final does not discard the confirmed reading
+ok 54 - native end arriving just before final does not discard the confirmed reading
+  ---
+  duration_ms: 0.3614
+  type: 'test'
+  ...
+# Subtest: speech errors terminate capture and report an editable fallback
+ok 55 - speech errors terminate capture and report an editable fallback
+  ---
+  duration_ms: 0.2867
+  type: 'test'
+  ...
+# Subtest: other IPD record reads require the selected admission and never fall back to patient-wide OPD vitals
+ok 56 - other IPD record reads require the selected admission and never fall back to patient-wide OPD vitals
+  ---
+  duration_ms: 0.4591
+  type: 'test'
+  ...
+# Subtest: patient metadata-only responses do not masquerade as patient details
+ok 57 - patient metadata-only responses do not masquerade as patient details
+  ---
+  duration_ms: 0.5776
+  type: 'test'
+  ...
+# Subtest: Hindi named clinical readings and spoken units map to configured fields
+ok 58 - Hindi named clinical readings and spoken units map to configured fields
+  ---
+  duration_ms: 3.3846
+  type: 'test'
+  ...
+# Subtest: server vital master identifier aliases save using the same ID shown by the form
+ok 59 - server vital master identifier aliases save using the same ID shown by the form
+  ---
+  duration_ms: 2.1416
+  type: 'test'
+  ...
+# Subtest: main and HR requests preserve distinct auth schemes and tenant headers
+ok 60 - main and HR requests preserve distinct auth schemes and tenant headers
+  ---
+  duration_ms: 2.9683
+  type: 'test'
+  ...
+# Subtest: normalizes Flutter login aliases without verifying provisional credentials
+ok 61 - normalizes Flutter login aliases without verifying provisional credentials
+  ---
+  duration_ms: 1.6834
+  type: 'test'
+  ...
+# Subtest: reads nested and flattened list responses and rejects application-level failures
+ok 62 - reads nested and flattened list responses and rejects application-level failures
+  ---
+  duration_ms: 2.6096
+  type: 'test'
+  ...
+# Subtest: credential encryption matches independent OpenSSL EVP_BytesToKey AES-256-CBC decryption
+ok 63 - credential encryption matches independent OpenSSL EVP_BytesToKey AES-256-CBC decryption
+  ---
+  duration_ms: 6.4193
+  type: 'test'
+  ...
+# Subtest: provisional session cannot load protected data or persist as verified
+ok 64 - provisional session cannot load protected data or persist as verified
+  ---
+  duration_ms: 1.5791
+  type: 'test'
+  ...
+# Subtest: secure storage failure cannot grant verified access
+ok 65 - secure storage failure cannot grant verified access
+  ---
+  duration_ms: 0.3605
+  type: 'test'
+  ...
+# Subtest: parallel refreshes share one request and preserve verified session context
+ok 66 - parallel refreshes share one request and preserve verified session context
+  ---
+  duration_ms: 107.2998
+  type: 'test'
+  ...
+# Subtest: a refresh response arriving after logout cannot restore the old session
+ok 67 - a refresh response arriving after logout cannot restore the old session
+  ---
+  duration_ms: 1.3478
+  type: 'test'
+  ...
+# Subtest: 401 refreshes once and replays the request with the new token
+ok 68 - 401 refreshes once and replays the request with the new token
+  ---
+  duration_ms: 6.6472
+  type: 'test'
+  ...
+# Subtest: HTTP exception list is confined to configured API hosts
+ok 69 - HTTP exception list is confined to configured API hosts
+  ---
+  duration_ms: 149.0938
+  type: 'test'
+  ...
+# Subtest: A01: a late valid OTP cannot replace a newer account
+ok 70 - A01: a late valid OTP cannot replace a newer account
+  ---
+  duration_ms: 2.6868
+  type: 'test'
+  ...
+# Subtest: a late login result cannot replace a newer login attempt
+ok 71 - a late login result cannot replace a newer login attempt
+  ---
+  duration_ms: 1.9884
+  type: 'test'
+  ...
+# Subtest: A02: late 401 does not replay an old operation under a newer account
+ok 72 - A02: late 401 does not replay an old operation under a newer account
+  ---
+  duration_ms: 1.6921
+  type: 'test'
+  ...
+# Subtest: late successful reads are not delivered to a newer account
+ok 73 - late successful reads are not delivered to a newer account
+  ---
+  duration_ms: 0.893
+  type: 'test'
+  ...
+# Subtest: a new account does not join the old account's refresh flight
+ok 74 - a new account does not join the old account's refresh flight
+  ---
+  duration_ms: 1.0762
+  type: 'test'
+  ...
+# Subtest: A03: mobile send retry retains tenant headers without Authorization
+ok 75 - A03: mobile send retry retains tenant headers without Authorization
+  ---
+  duration_ms: 0.707
+  type: 'test'
+  ...
+# Subtest: A03: mobile verify retry retains tenant headers without Authorization
+ok 76 - A03: mobile verify retry retains tenant headers without Authorization
+  ---
+  duration_ms: 0.4749
+  type: 'test'
+  ...
+# Subtest: A03: email send retry retains tenant headers without Authorization
+ok 77 - A03: email send retry retains tenant headers without Authorization
+  ---
+  duration_ms: 0.4529
+  type: 'test'
+  ...
+# Subtest: A03: email verify retry retains tenant headers without Authorization
+ok 78 - A03: email verify retry retains tenant headers without Authorization
+  ---
+  duration_ms: 0.5499
+  type: 'test'
+  ...
+# Subtest: contact retries stop when the originating account changes
+ok 79 - contact retries stop when the originating account changes
+  ---
+  duration_ms: 0.54
+  type: 'test'
+  ...
+# Subtest: A04: linked employee profile does not require roster access
+ok 80 - A04: linked employee profile does not require roster access
+  ---
+  duration_ms: 1.2261
+  type: 'test'
+  ...
+# Subtest: A05: roster uses the authenticated role and does not invent admin
+ok 81 - A05: roster uses the authenticated role and does not invent admin
+  ---
+  duration_ms: 2.0187
+  type: 'test'
+  ...
+# Subtest: employee lookup searches subsequent roster pages
+ok 82 - employee lookup searches subsequent roster pages
+  ---
+  duration_ms: 2.4448
+  type: 'test'
+  ...
+# Subtest: A06: relative expiry prevents repeated refreshes after renewal
+ok 83 - A06: relative expiry prevents repeated refreshes after renewal
+  ---
+  duration_ms: 1.3253
+  type: 'test'
+  ...
+# Subtest: absolute numeric expiry and malformed lifetimes are handled explicitly
+ok 84 - absolute numeric expiry and malformed lifetimes are handled explicitly
+  ---
+  duration_ms: 0.4364
+  type: 'test'
+  ...
+# Subtest: A07: password reset rejects HTTP-200 business errors
+ok 85 - A07: password reset rejects HTTP-200 business errors
+  ---
+  duration_ms: 1.3079
+  type: 'test'
+  ...
+# Subtest: A07: nested failure and string flags are rejected; valid empty errors are accepted
+ok 86 - A07: nested failure and string flags are rejected; valid empty errors are accepted
+  ---
+  duration_ms: 0.626
+  type: 'test'
+  ...
+# Subtest: A08: incompatible nonempty list data is an error rather than No records
+ok 87 - A08: incompatible nonempty list data is an error rather than No records
+  ---
+  duration_ms: 0.2565
+  type: 'test'
+  ...
+# Subtest: A09: offline restoration preserves refresh credentials and permits retry
+ok 88 - A09: offline restoration preserves refresh credentials and permits retry
+  ---
+  duration_ms: 0.9794
+  type: 'test'
+  ...
+# Subtest: confirmed revoked refresh credentials are cleared
+ok 89 - confirmed revoked refresh credentials are cleared
+  ---
+  duration_ms: 0.5823
+  type: 'test'
+  ...
+# Subtest: temporary refresh failure on a protected request retains the session
+ok 90 - temporary refresh failure on a protected request retains the session
+  ---
+  duration_ms: 0.455
+  type: 'test'
+  ...
+# Subtest: leave year-cycle selection supports dates, Indian FY labels and ambiguity
+ok 91 - leave year-cycle selection supports dates, Indian FY labels and ambiguity
+  ---
+  duration_ms: 0.8786
+  type: 'test'
+  ...
+# Subtest: leave balance sends the current year cycle
+ok 92 - leave balance sends the current year cycle
+  ---
+  duration_ms: 0.6989
+  type: 'test'
+  ...
+# Subtest: an HTTP-200 revoked-refresh envelope clears the session
+ok 93 - an HTTP-200 revoked-refresh envelope clears the session
+  ---
+  duration_ms: 0.5385
+  type: 'test'
+  ...
+# Subtest: domain record status zero is not mistaken for a nested API error
+ok 94 - domain record status zero is not mistaken for a nested API error
+  ---
+  duration_ms: 0.2143
+  type: 'test'
+  ...
+# Subtest: clinical notes validate admission context before sending
+ok 95 - clinical notes validate admission context before sending
+  ---
+  duration_ms: 0.3804
+  type: 'test'
+  ...
+# Subtest: clinical notes reject ambiguous empty save responses
+ok 96 - clinical notes reject ambiguous empty save responses
+  ---
+  duration_ms: 1.0458
+  type: 'test'
+  ...
+# Subtest: double submissions do not create duplicate clinical writes
+ok 97 - double submissions do not create duplicate clinical writes
+  ---
+  duration_ms: 0.7982
+  type: 'test'
+  ...
+# Subtest: vitals use server master IDs and preserve patient/tenant/date context
+ok 98 - vitals use server master IDs and preserve patient/tenant/date context
+  ---
+  duration_ms: 2.9064
+  type: 'test'
+  ...
+# Subtest: vital validation blocks malformed and duplicate-master submissions
+ok 99 - vital validation blocks malformed and duplicate-master submissions
+  ---
+  duration_ms: 1.3055
+  type: 'test'
+  ...
+# Subtest: native HTTP configuration keeps release scoped and adds explicit debug hosts
+ok 100 - native HTTP configuration keeps release scoped and adds explicit debug hosts
+  ---
+  duration_ms: 1.6116
+  type: 'test'
+  ...
+# Subtest: account replacement gates protected access while persistence is pending
+ok 101 - account replacement gates protected access while persistence is pending
+  ---
+  duration_ms: 0.4281
+  type: 'test'
+  ...
+# Subtest: password-reset steps require explicit server confirmation
+ok 102 - password-reset steps require explicit server confirmation
+  ---
+  duration_ms: 2.4466
+  type: 'test'
+  ...
+# Subtest: Dart login OTP: email uses the selected destination and endpoint before persisting login
+ok 103 - Dart login OTP: email uses the selected destination and endpoint before persisting login
+  ---
+  duration_ms: 1.7604
+  type: 'test'
+  ...
+# Subtest: Dart login OTP: email rejection never verifies provisional credentials
+ok 104 - Dart login OTP: email rejection never verifies provisional credentials
+  ---
+  duration_ms: 2.7753
+  type: 'test'
+  ...
+# Subtest: Dart login OTP: mobile uses the selected destination and endpoint before persisting login
+ok 105 - Dart login OTP: mobile uses the selected destination and endpoint before persisting login
+  ---
+  duration_ms: 0.8738
+  type: 'test'
+  ...
+# Subtest: Dart login OTP: mobile rejection never verifies provisional credentials
+ok 106 - Dart login OTP: mobile rejection never verifies provisional credentials
+  ---
+  duration_ms: 1.669
+  type: 'test'
+  ...
+# Subtest: login OTP validates channel, contact, code and sent challenge before any verification request
+ok 107 - login OTP validates channel, contact, code and sent challenge before any verification request
+  ---
+  duration_ms: 0.8059
+  type: 'test'
+  ...
+# Subtest: changing the selected channel retires the previous login challenge
+ok 108 - changing the selected channel retires the previous login challenge
+  ---
+  duration_ms: 1.2128
+  type: 'test'
+  ...
+# Subtest: cancelling or changing an OTP form blocks an in-flight successful verification
+ok 109 - cancelling or changing an OTP form blocks an in-flight successful verification
+  ---
+  duration_ms: 1.0213
+  type: 'test'
+  ...
+# Subtest: late OTP send cannot overwrite another account's active challenge
+ok 110 - late OTP send cannot overwrite another account's active challenge
+  ---
+  duration_ms: 1.2996
+  type: 'test'
+  ...
+# Subtest: repeated OTP send and verification taps issue one request each
+ok 111 - repeated OTP send and verification taps issue one request each
+  ---
+  duration_ms: 1.6845
+  type: 'test'
+  ...
+# Subtest: failed resend preserves the previously sent code's verification context
+ok 112 - failed resend preserves the previously sent code's verification context
+  ---
+  duration_ms: 2.9078
+  type: 'test'
+  ...
+# Subtest: Dart OTP positive message acknowledgements remain compatible without a status field
+ok 113 - Dart OTP positive message acknowledgements remain compatible without a status field
+  ---
+  duration_ms: 1.1657
+  type: 'test'
+  ...
+# Subtest: common assistant parses vital/BP values and collection date without per-field microphone
+ok 114 - common assistant parses vital/BP values and collection date without per-field microphone
+  ---
+  duration_ms: 11.3272
+  type: 'test'
+  ...
+# Subtest: assistant requires exact loaded master names and rejects ambiguous options
+ok 115 - assistant requires exact loaded master names and rejects ambiguous options
+  ---
+  duration_ms: 1.6225
+  type: 'test'
+  ...
+# Subtest: assistant preserves free clinical narrative containing another field name
+ok 116 - assistant preserves free clinical narrative containing another field name
+  ---
+  duration_ms: 1.4557
+  type: 'test'
+  ...
+# Subtest: assistant rejects repeated/ambiguous numbers, supports date/time and selected-field dictation
+ok 117 - assistant rejects repeated/ambiguous numbers, supports date/time and selected-field dictation
+  ---
+  duration_ms: 2.9862
+  type: 'test'
+  ...
+# Subtest: assistant navigation recognizes supported sections without executing clinical actions
+ok 118 - assistant navigation recognizes supported sections without executing clinical actions
+  ---
+  duration_ms: 6.8515
+  type: 'test'
+  ...
+# Subtest: IPD board preserves real branch and filter payload
+ok 119 - IPD board preserves real branch and filter payload
+  ---
+  duration_ms: 30.2331
+  type: 'test'
+  ...
+# Subtest: admission selection never guesses between patient episodes
+ok 120 - admission selection never guesses between patient episodes
+  ---
+  duration_ms: 4.2853
+  type: 'test'
+  ...
+# Subtest: bed transfer rechecks availability and sends exact scoped fields
+ok 121 - bed transfer rechecks availability and sends exact scoped fields
+  ---
+  duration_ms: 3.0529
+  type: 'test'
+  ...
+# Subtest: occupied beds never trigger a transfer
+ok 122 - occupied beds never trigger a transfer
+  ---
+  duration_ms: 1.1034
+  type: 'test'
+  ...
+# Subtest: nursing request uses actual categories, frequency and selected admission
+ok 123 - nursing request uses actual categories, frequency and selected admission
+  ---
+  duration_ms: 1.6246
+  type: 'test'
+  ...
+# Subtest: nursing plans do not overwrite IDs from dictated values
+ok 124 - nursing plans do not overwrite IDs from dictated values
+  ---
+  duration_ms: 1.7803
+  type: 'test'
+  ...
+# Subtest: administration uses schedule row ID and dose number
+ok 125 - administration uses schedule row ID and dose number
+  ---
+  duration_ms: 1.0717
+  type: 'test'
+  ...
+# Subtest: disabled or already given doses and unrelated schedule rows cannot be administered
+ok 126 - disabled or already given doses and unrelated schedule rows cannot be administered
+  ---
+  duration_ms: 0.4565
+  type: 'test'
+  ...
+# Subtest: stop prescription preserves backend misspelling and real user
+ok 127 - stop prescription preserves backend misspelling and real user
+  ---
+  duration_ms: 0.6095
+  type: 'test'
+  ...
+# Subtest: consultant request uses configured fees and patient bed context
+ok 128 - consultant request uses configured fees and patient bed context
+  ---
+  duration_ms: 0.5682
+  type: 'test'
+  ...
+# Subtest: allergy and TAT payloads match source field spelling
+ok 129 - allergy and TAT payloads match source field spelling
+  ---
+  duration_ms: 1.3008
+  type: 'test'
+  ...
+# Subtest: TAT rejects reversed timestamps before network
+ok 130 - TAT rejects reversed timestamps before network
+  ---
+  duration_ms: 0.4339
+  type: 'test'
+  ...
+# Subtest: prescription batch requires real master, doctor, dosage, quantity and pharmacy
+ok 131 - prescription batch requires real master, doctor, dosage, quantity and pharmacy
+  ---
+  duration_ms: 3.9634
+  type: 'test'
+  ...
+# Subtest: investigation request retains parameter metadata and admission scope
+ok 132 - investigation request retains parameter metadata and admission scope
+  ---
+  duration_ms: 1.6286
+  type: 'test'
+  ...
+# Subtest: package application refuses existing packages and validates date range
+ok 133 - package application refuses existing packages and validates date range
+  ---
+  duration_ms: 1.7745
+  type: 'test'
+  ...
+# Subtest: package payload uses source addmisionid spelling and configured prices
+ok 134 - package payload uses source addmisionid spelling and configured prices
+  ---
+  duration_ms: 1.3962
+  type: 'test'
+  ...
+# Subtest: charge mutation carries stable transaction header through authenticated request
+ok 135 - charge mutation carries stable transaction header through authenticated request
+  ---
+  duration_ms: 3.3521
+  type: 'test'
+  ...
+# Subtest: discharge clearance cannot skip absent or pending earlier steps
+ok 136 - discharge clearance cannot skip absent or pending earlier steps
+  ---
+  duration_ms: 2.0391
+  type: 'test'
+  ...
+# Subtest: final discharge requires all four completed steps
+ok 137 - final discharge requires all four completed steps
+  ---
+  duration_ms: 2.6007
+  type: 'test'
+  ...
+# Subtest: discharge summary preserves untouched clinical fields and medication arrays
+ok 138 - discharge summary preserves untouched clinical fields and medication arrays
+  ---
+  duration_ms: 1.166
+  type: 'test'
+  ...
+# Subtest: discharge requires diagnosis/outcome and relevant LAMA/death reason
+ok 139 - discharge requires diagnosis/outcome and relevant LAMA/death reason
+  ---
+  duration_ms: 5.3276
+  type: 'test'
+  ...
+# Subtest: admission cancellation checks permission and invoice absence before mutation
+ok 140 - admission cancellation checks permission and invoice absence before mutation
+  ---
+  duration_ms: 3.3299
+  type: 'test'
+  ...
+# Subtest: new admission blocks already-admitted patients before a bed write
+ok 141 - new admission blocks already-admitted patients before a bed write
+  ---
+  duration_ms: 1.4491
+  type: 'test'
+  ...
+# Subtest: new admission accepts explicit positive source admission-ID acknowledgements
+ok 142 - new admission accepts explicit positive source admission-ID acknowledgements
+  ---
+  duration_ms: 2.4207
+  type: 'test'
+  ...
+# Subtest: IPD writes reject duplicates and unconfirmed success
+ok 143 - IPD writes reject duplicates and unconfirmed success
+  ---
+  duration_ms: 41.0052
+  type: 'test'
+  ...
+# Subtest: late IPD responses cannot report success after account switching
+ok 144 - late IPD responses cannot report success after account switching
+  ---
+  duration_ms: 4.2744
+  type: 'test'
+  ...
+# Subtest: provisional accounts cannot fetch or mutate IPD data
+ok 145 - provisional accounts cannot fetch or mutate IPD data
+  ---
+  duration_ms: 0.4254
+  type: 'test'
+  ...
+# Subtest: new admission route is inside the authenticated route group
+ok 146 - new admission route is inside the authenticated route group
+  ---
+  duration_ms: 0.5504
+  type: 'test'
+  ...
+# Subtest: document upload preserves patient/admission/type metadata and rejects unsafe file input
+ok 147 - document upload preserves patient/admission/type metadata and rejects unsafe file input
+  ---
+  duration_ms: 0.6771
+  type: 'test'
+  ...
+# Subtest: reports escape clinical text and exclude credentials and document content
+ok 148 - reports escape clinical text and exclude credentials and document content
+  ---
+  duration_ms: 0.9414
+  type: 'test'
+  ...
+# Subtest: OT booking rechecks room availability and preserves midnight end time
+ok 149 - OT booking rechecks room availability and preserves midnight end time
+  ---
+  duration_ms: 1.0199
+  type: 'test'
+  ...
+# Subtest: conflicting or unknown OT availability never creates a booking
+ok 150 - conflicting or unknown OT availability never creates a booking
+  ---
+  duration_ms: 0.3801
+  type: 'test'
+  ...
+# Subtest: OT duration and date validation occur before network
+ok 151 - OT duration and date validation occur before network
+  ---
+  duration_ms: 0.2135
+  type: 'test'
+  ...
+# Subtest: MRD creation uses selected admission and never copies source's hardcoded specialty
+ok 152 - MRD creation uses selected admission and never copies source's hardcoded specialty
+  ---
+  duration_ms: 0.4034
+  type: 'test'
+  ...
+# Subtest: medicine returns recheck available quantity before saving
+ok 153 - medicine returns recheck available quantity before saving
+  ---
+  duration_ms: 1.3489
+  type: 'test'
+  ...
+# Subtest: admission clinical edits preserve existing arrays and context
+ok 154 - admission clinical edits preserve existing arrays and context
+  ---
+  duration_ms: 0.5252
+  type: 'test'
+  ...
+# Subtest: ward, treatment-given and discharge prescriptions retain distinct source flags
+ok 155 - ward, treatment-given and discharge prescriptions retain distinct source flags
+  ---
+  duration_ms: 0.4723
+  type: 'test'
+  ...
+# Subtest: prescription imports retain source medicine IDs and do not invent missing dose/quantity
+ok 156 - prescription imports retain source medicine IDs and do not invent missing dose/quantity
+  ---
+  duration_ms: 1.3757
+  type: 'test'
+  ...
+# Subtest: discount calculations use quantity and reject discounts beyond the subtotal
+ok 157 - discount calculations use quantity and reject discounts beyond the subtotal
+  ---
+  duration_ms: 1.6607
+  type: 'test'
+  ...
+# Subtest: discounted charges require a real team member and keep approval separate from approval completion
+ok 158 - discounted charges require a real team member and keep approval separate from approval completion
+  ---
+  duration_ms: 3.0864
+  type: 'test'
+  ...
+# Subtest: financial actions reject missing account permissions before a charge write
+ok 159 - financial actions reject missing account permissions before a charge write
+  ---
+  duration_ms: 1.1123
+  type: 'test'
+  ...
+# Subtest: server times preserve valid seconds and normalize minute-only inputs
+ok 160 - server times preserve valid seconds and normalize minute-only inputs
+  ---
+  duration_ms: 0.2993
+  type: 'test'
+  ...
+# Subtest: discharge header edits preserve untouched booleans, rich text and nested values
+ok 161 - discharge header edits preserve untouched booleans, rich text and nested values
+  ---
+  duration_ms: 0.2688
+  type: 'test'
+  ...
+# Subtest: edited discharge checkboxes retain boolean types and source aliases stay synchronized
+ok 162 - edited discharge checkboxes retain boolean types and source aliases stay synchronized
+  ---
+  duration_ms: 0.2486
+  type: 'test'
+  ...
+# Subtest: clinical prefill handles source aliases, booleans and rich text
+ok 163 - clinical prefill handles source aliases, booleans and rich text
+  ---
+  duration_ms: 0.6525
+  type: 'test'
+  ...
+# Subtest: consultant edits retain request IDs and seconds in source time format
+ok 164 - consultant edits retain request IDs and seconds in source time format
+  ---
+  duration_ms: 0.408
+  type: 'test'
+  ...
+# Subtest: allergy edits cannot be moved from another admission
+ok 165 - allergy edits cannot be moved from another admission
+  ---
+  duration_ms: 0.2132
+  type: 'test'
+  ...
+# Subtest: standard ward charges require configuration and use the refreshed admission ward
+ok 166 - standard ward charges require configuration and use the refreshed admission ward
+  ---
+  duration_ms: 1.5057
+  type: 'test'
+  ...
+# Subtest: ambiguous return batches cannot silently select the first matching product
+ok 167 - ambiguous return batches cannot silently select the first matching product
+  ---
+  duration_ms: 0.6861
+  type: 'test'
+  ...
+# Subtest: modern inventory returns preserve the selected sale and current stock fields
+ok 168 - modern inventory returns preserve the selected sale and current stock fields
+  ---
+  duration_ms: 0.7292
+  type: 'test'
+  ...
+# Subtest: admission rate category must be a loaded ward master, not an arbitrary ID
+ok 169 - admission rate category must be a loaded ward master, not an arbitrary ID
+  ---
+  duration_ms: 1.619
+  type: 'test'
+  ...
+# Subtest: Auto Care maps selectable row IDs to source problem IDs and exact admission payload
+ok 170 - Auto Care maps selectable row IDs to source problem IDs and exact admission payload
+  ---
+  duration_ms: 2.3949
+  type: 'test'
+  ...
+# Subtest: Auto Care blocks missing permission, stale diagnosis/problem and incomplete interventions
+ok 171 - Auto Care blocks missing permission, stale diagnosis/problem and incomplete interventions
+  ---
+  duration_ms: 4.7777
+  type: 'test'
+  ...
+# Subtest: Auto Care cannot write after an account switch during intervention lookup
+ok 172 - Auto Care cannot write after an account switch during intervention lookup
+  ---
+  duration_ms: 2.3436
+  type: 'test'
+  ...
+# Subtest: blank or whitespace patient search never sends a list request
+ok 173 - blank or whitespace patient search never sends a list request
+  ---
+  duration_ms: 3.312
+  type: 'test'
+  ...
+# Subtest: patient search trims the query, keeps branch/paging and rejects invalid pages
+ok 174 - patient search trims the query, keeps branch/paging and rejects invalid pages
+  ---
+  duration_ms: 51.6233
+  type: 'test'
+  ...
+# Subtest: third-party masters use source nested lists and third_party_id/company_name
+ok 175 - third-party masters use source nested lists and third_party_id/company_name
+  ---
+  duration_ms: 1.6687
+  type: 'test'
+  ...
+# Subtest: registration uses source names, location, DOB and exact payee keys
+ok 176 - registration uses source names, location, DOB and exact payee keys
+  ---
+  duration_ms: 19.6444
+  type: 'test'
+  ...
+# Subtest: registration validates source city-state relationships and demographic fields
+ok 177 - registration validates source city-state relationships and demographic fields
+  ---
+  duration_ms: 4.1342
+  type: 'test'
+  ...
+# Subtest: age calculation is visible-compatible, calendar-valid and rejects invalid years
+ok 178 - age calculation is visible-compatible, calendar-valid and rejects invalid years
+  ---
+  duration_ms: 0.9546
+  type: 'test'
+  ...
+# Subtest: configured mandatory referral, identity and postal code are enforced
+ok 179 - configured mandatory referral, identity and postal code are enforced
+  ---
+  duration_ms: 2.7345
+  type: 'test'
+  ...
+# Subtest: matching existing patients cannot be silently duplicated
+ok 180 - matching existing patients cannot be silently duplicated
+  ---
+  duration_ms: 4.1394
+  type: 'test'
+  ...
+# Subtest: a different family member requires explicit shared-mobile confirmation
+ok 181 - a different family member requires explicit shared-mobile confirmation
+  ---
+  duration_ms: 5.4329
+  type: 'test'
+  ...
+# Subtest: unsupported duplicate checks never allow patient registration
+ok 182 - unsupported duplicate checks never allow patient registration
+  ---
+  duration_ms: 3.2764
+  type: 'test'
+  ...
+# Subtest: third-party registration uses company/type IDs from the current master
+ok 183 - third-party registration uses company/type IDs from the current master
+  ---
+  duration_ms: 2.3987
+  type: 'test'
+  ...
+# Subtest: zero or unknown server acknowledgement cannot report patient creation
+ok 184 - zero or unknown server acknowledgement cannot report patient creation
+  ---
+  duration_ms: 8.0246
+  type: 'test'
+  ...
+# Subtest: successful acknowledgement without identity never invents a patient/admission ID
+ok 185 - successful acknowledgement without identity never invents a patient/admission ID
+  ---
+  duration_ms: 5.2687
+  type: 'test'
+  ...
+# Subtest: account switches during registration preflight prevent the final patient write
+ok 186 - account switches during registration preflight prevent the final patient write
+  ---
+  duration_ms: 2.7248
+  type: 'test'
+  ...
+# Subtest: task parser supports active Dart list envelopes without interpreting category IDs as task IDs
+ok 187 - task parser supports active Dart list envelopes without interpreting category IDs as task IDs
+  ---
+  duration_ms: 46.4877
+  type: 'test'
+  ...
+# Subtest: normalizes Dart spelling, assignment, comments and recurrence fields
+ok 188 - normalizes Dart spelling, assignment, comments and recurrence fields
+  ---
+  duration_ms: 1.4833
+  type: 'test'
+  ...
+# Subtest: task create and edit retain local date/time and use Dart discription payload
+ok 189 - task create and edit retain local date/time and use Dart discription payload
+  ---
+  duration_ms: 1.3832
+  type: 'test'
+  ...
+# Subtest: all Flutter repeat options map to exact type/unit/interval contracts
+ok 190 - all Flutter repeat options map to exact type/unit/interval contracts
+  ---
+  duration_ms: 12.0874
+  type: 'test'
+  ...
+# Subtest: editing can explicitly remove recurrence, assignee, reminder and subcategory
+ok 191 - editing can explicitly remove recurrence, assignee, reminder and subcategory
+  ---
+  duration_ms: 0.5122
+  type: 'test'
+  ...
+# Subtest: invalid or impossible dates and schedules cannot produce save payloads
+ok 192 - invalid or impossible dates and schedules cannot produce save payloads
+  ---
+  duration_ms: 1.4079
+  type: 'test'
+  ...
+# Subtest: recurring comments respect scheduled dates, intervals, end dates and completion
+ok 193 - recurring comments respect scheduled dates, intervals, end dates and completion
+  ---
+  duration_ms: 0.5329
+  type: 'test'
+  ...
+# Subtest: task create uses POST save, exact names and main-clinic auth; accepts server 201
+ok 194 - task create uses POST save, exact names and main-clinic auth; accepts server 201
+  ---
+  duration_ms: 52.4517
+  type: 'test'
+  ...
+# Subtest: edit uses PUT update with real task ID and no category ID substitution
+ok 195 - edit uses PUT update with real task ID and no category ID substitution
+  ---
+  duration_ms: 1.7282
+  type: 'test'
+  ...
+# Subtest: complete and reopen preserve task content, assignment, category and repeat metadata
+ok 196 - complete and reopen preserve task content, assignment, category and repeat metadata
+  ---
+  duration_ms: 2.8684
+  type: 'test'
+  ...
+# Subtest: comments use PUT update and preserve task fields with optional location
+ok 197 - comments use PUT update and preserve task fields with optional location
+  ---
+  duration_ms: 2.5245
+  type: 'test'
+  ...
+# Subtest: history uses dd-MM-yyyy path and rejects malformed dates before network
+ok 198 - history uses dd-MM-yyyy path and rejects malformed dates before network
+  ---
+  duration_ms: 1.8206
+  type: 'test'
+  ...
+# Subtest: category, subcategory and clinic-user lookup response forms match Dart
+ok 199 - category, subcategory and clinic-user lookup response forms match Dart
+  ---
+  duration_ms: 3.8177
+  type: 'test'
+  ...
+# Subtest: category and subcategory writes preserve active Dart field contracts
+ok 200 - category and subcategory writes preserve active Dart field contracts
+  ---
+  duration_ms: 2.1514
+  type: 'test'
+  ...
+# Subtest: workspace deduplicates assigned tasks and reports partial permission failures
+ok 201 - workspace deduplicates assigned tasks and reports partial permission failures
+  ---
+  duration_ms: 29.661
+  type: 'test'
+  ...
+# Subtest: 404 task/history lists are empty and malformed responses remain visible failures
+ok 202 - 404 task/history lists are empty and malformed responses remain visible failures
+  ---
+  duration_ms: 1.0958
+  type: 'test'
+  ...
+# Subtest: failed saves and unacknowledged responses never report task success
+ok 203 - failed saves and unacknowledged responses never report task success
+  ---
+  duration_ms: 7.3514
+  type: 'test'
+  ...
+# Subtest: duplicate task mutations issue only one request until completion
+ok 204 - duplicate task mutations issue only one request until completion
+  ---
+  duration_ms: 1.4842
+  type: 'test'
+  ...
+# Subtest: late responses from another account cannot return task success
+ok 205 - late responses from another account cannot return task success
+  ---
+  duration_ms: 2.2037
+  type: 'test'
+  ...
+# Subtest: provisional sessions cannot list, create or comment on protected tasks
+ok 206 - provisional sessions cannot list, create or comment on protected tasks
+  ---
+  duration_ms: 0.9229
+  type: 'test'
+  ...
+# Subtest: starred task IDs persist separately per clinic, branch and user
+ok 207 - starred task IDs persist separately per clinic, branch and user
+  ---
+  duration_ms: 1.8568
+  type: 'test'
+  ...
+# Subtest: switching away from custom repeat ignores hidden interval and old end date
+ok 208 - switching away from custom repeat ignores hidden interval and old end date
+  ---
+  duration_ms: 0.3673
+  type: 'test'
+  ...
+1..208
+# tests 208
+# suites 0
+# pass 208
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1868.3121

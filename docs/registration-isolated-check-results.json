@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-22",
+  "scope": "Current IPD source and compact registration inputs; baseline Home/scanner; concurrent OPD excluded",
+  "stage": "E:\\STAFF MATE 72026\\SmartBuddyApp\\.expo\\ipd-check-mY0lCC",
+  "results": [
+    {
+      "name": "typecheck",
+      "code": 0
+    },
+    {
+      "name": "lint",
+      "code": 0
+    },
+    {
+      "name": "export",
+      "code": 0
+    }
+  ]
+}

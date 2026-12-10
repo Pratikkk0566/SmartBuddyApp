@@ -1,0 +1,9 @@
+{
+  "apk": "E:\\STAFF MATE 72026\\SmartBuddyApp\\dist\\builds\\SmartBuddy-development-arm64.apk",
+  "stage": "E:\\sb-RivaD4",
+  "architecture": "arm64-v8a",
+  "mode": "development",
+  "size": 95729148,
+  "sha256": "8bd672575b7d3ac1332f088678fbf88263a7a8185c0d557890fb2edeb613cd1a",
+  "deviceTesting": "pending"
+}

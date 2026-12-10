@@ -1,0 +1,3349 @@
+{
+  "date": "2026-10-22",
+  "reference": "E:/SMARTCARE_UI_16102026/smartcare2-ui/",
+  "files": [
+    {
+      "file": "AdmissionCard.js",
+      "lines": 3998,
+      "calls": [
+        {
+          "function": "printLetterHeadCustomizeHandler",
+          "line": 163,
+          "target": "CUSTOMIZEPRINT + 3"
+        },
+        {
+          "function": "fetchDecelaration",
+          "line": 396,
+          "target": "DECLARATIONFORM"
+        },
+        {
+          "function": "saveLetterHeadPrintCustomizationSetting",
+          "line": 899,
+          "target": "SAVEPRINTSETTING"
+        },
+        {
+          "function": "getLetterHeadDetails",
+          "line": 989,
+          "target": "CHANGELETTERHEAD + getLetteheadId"
+        },
+        {
+          "function": "getDischargeCardRecord",
+          "line": 1013,
+          "target": "DISCHARGECARDPRINT + admissionId"
+        },
+        {
+          "function": "getPractitionerSignature",
+          "line": 1199,
+          "target": "INVESTIGATIONSIGNATURE + practId"
+        },
+        {
+          "function": "getPatientData",
+          "line": 1237,
+          "target": "IPDPATIENTDATA"
+        },
+        {
+          "function": "printCustomizeHandler",
+          "line": 1381,
+          "target": "CUSTOMIZEPRINT + admissionId"
+        },
+        {
+          "function": "savePrintCustomizationSetting",
+          "line": 1550,
+          "target": "SAVEPRINTSETTING"
+        },
+        {
+          "function": "getIpdFormFieldList",
+          "line": 1569,
+          "target": "`${IPDFORMFIELDLIST}/${1}`"
+        }
+      ]
+    },
+    {
+      "file": "AdmissionFieldNameUpdate.js",
+      "lines": 164,
+      "calls": [
+        {
+          "function": "getIpdFormFieldList",
+          "line": 23,
+          "target": "`${IPDFORMFIELDLIST}/${0}`"
+        },
+        {
+          "function": "SaveUpdateIpdformField",
+          "line": 40,
+          "target": "UPDATEIPDFORMFIELD"
+        }
+      ]
+    },
+    {
+      "file": "AdmissionFormAccess.js",
+      "lines": 1568,
+      "calls": [
+        {
+          "function": "getIpdFormFieldList",
+          "line": 51,
+          "target": "`${IPDFORMFIELDLIST}/${1}`"
+        },
+        {
+          "function": "getSpecialization",
+          "line": 99,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getDischargeFormAccess",
+          "line": 151,
+          "target": "IPDFORMACCESS + Speciality"
+        },
+        {
+          "function": "ipdEnableDisableAccess",
+          "line": 622,
+          "target": "IPDACCESSSETTING"
+        }
+      ]
+    },
+    {
+      "file": "AdmitDayCareCasualtyPatient.js",
+      "lines": 6284,
+      "calls": [
+        {
+          "function": "setStrengthTypeList",
+          "line": 216,
+          "target": "STRENGTHTYPELIST"
+        },
+        {
+          "function": "getMasterData",
+          "line": 394,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "getPractitionerList",
+          "line": 429,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getDischargeCardRecord",
+          "line": 456,
+          "target": "DISCHARGECARDPRINT + admissionId"
+        },
+        {
+          "function": "getReferralList",
+          "line": 550,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "getSpecialityList",
+          "line": 576,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getWardWiseList",
+          "line": 614,
+          "target": "WARDLIST + branch_id"
+        },
+        {
+          "function": "selectPatientHandler",
+          "line": 665,
+          "target": "PATIENTINFO + clientId"
+        },
+        {
+          "function": "getIPDAccessData",
+          "line": 762,
+          "target": "IPDFORMACCESS + getSpecializationId"
+        },
+        {
+          "function": "getAvailableBedList",
+          "line": 868,
+          "target": "BEDINFOWARDWISE + wardId"
+        },
+        {
+          "function": "dischargeTemplate",
+          "line": 942,
+          "target": "DISCHARGETEMPLATE + disTempId"
+        },
+        {
+          "function": "saveTemplate1",
+          "line": 1074,
+          "target": "SAVETEMPLATE"
+        },
+        {
+          "function": "getUpdatedMasterData",
+          "line": 1120,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "finalDiagnosisHandler",
+          "line": 1228,
+          "target": "SEARCHFINALDIAGNOSIS"
+        },
+        {
+          "function": "masterMedicineTypelistHandler",
+          "line": 1320,
+          "target": "MEDICINETYPELIST"
+        },
+        {
+          "function": "setTGRepeatPrescriptionValue",
+          "line": 1340,
+          "target": "REPEATPRESCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "repeatPrescriptions",
+          "line": 1446,
+          "target": "REPEATPRESCRIPTIONLIST"
+        },
+        {
+          "function": "getPharmacyLocation",
+          "line": 1463,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "fetchRetailerList",
+          "line": 1486,
+          "target": "FETCHRETAILER"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 1507,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "setRepeatPrescriptionValueTreatmentGiven",
+          "line": 1565,
+          "target": "REQUESTPRISCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "getMedicineNameTreatmentGiven",
+          "line": 1682,
+          "target": "MEDICINENAMELIST"
+        },
+        {
+          "function": "setMedicineNameValueTreatmentGiven",
+          "line": 1731,
+          "target": "ADDMEDICINEDETAILS"
+        },
+        {
+          "function": "saveInstructionHandler",
+          "line": 1937,
+          "target": "SAVEPRESCRIPTIONINSTRUCTION"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 2172,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "savePrescriptionMaster",
+          "line": 2509,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "handleDeleteClickTG1",
+          "line": 2567,
+          "target": "DELETEMEDICINE"
+        },
+        {
+          "function": "saveAdmitForm",
+          "line": 2805,
+          "target": "ADMITPATIENTTOIPD"
+        },
+        {
+          "function": "addNewWardChargesAftershiftBed",
+          "line": 2920,
+          "target": "SHIFTIPDBEDCHARGES"
+        },
+        {
+          "function": "saveVitalsWeight",
+          "line": 2957,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "savePrescriptionRecordTreatmentGiven",
+          "line": 3125,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "saveDiagnosisICD",
+          "line": 3172,
+          "target": "SAVEDIAGNOSISICD"
+        },
+        {
+          "function": "createOPDPlan",
+          "line": 3224,
+          "target": "CREATEOTPLAN"
+        },
+        {
+          "function": "getOtPlan",
+          "line": 3254,
+          "target": "OTPLAN"
+        },
+        {
+          "function": "getVitalsData",
+          "line": 3280,
+          "target": "PATIENTVITALS + patientid"
+        },
+        {
+          "function": "getRelationList",
+          "line": 3323,
+          "target": "GETPATIENTRELATIONS"
+        },
+        {
+          "function": "reloadOnAccess",
+          "line": 3352,
+          "target": "IPDFORMACCESS + getSpecializationId"
+        }
+      ]
+    },
+    {
+      "file": "AICourseGeneratePopup.js",
+      "lines": 732,
+      "calls": [
+        {
+          "function": "handleGenerate",
+          "line": 171,
+          "target": "AICOURSEGENERATE"
+        }
+      ]
+    },
+    {
+      "file": "AutoCare.js",
+      "lines": 569,
+      "calls": [
+        {
+          "function": "getDiagnosisData",
+          "line": 45,
+          "target": "DIAGNOSISPROBLEMLIST + item.id"
+        },
+        {
+          "function": "getProblemDetails",
+          "line": 121,
+          "target": "PROBLEMDETAILS + \"0/\" + str"
+        },
+        {
+          "function": "getSelectedProblemDetails",
+          "line": 158,
+          "target": "PROBLEMDETAILS + id + \"/0\""
+        },
+        {
+          "function": "saveIntoEmr",
+          "line": 246,
+          "target": "AUTOCAREEMRINSERT"
+        },
+        {
+          "function": "saveIntoEMR",
+          "line": 336,
+          "target": "CLINICALNOTESPRINT"
+        },
+        {
+          "function": "AutoCare",
+          "line": 422,
+          "target": "AUTOCAREDIAGNOSISLIST + admissionid"
+        }
+      ]
+    },
+    {
+      "file": "BedStatus.js",
+      "lines": 53,
+      "calls": []
+    },
+    {
+      "file": "DeclarationForm.js",
+      "lines": 2636,
+      "calls": [
+        {
+          "function": "printCustomizeHandler",
+          "line": 161,
+          "target": "CUSTOMIZEPRINT + 3"
+        },
+        {
+          "function": "savePrintCustomizationSetting",
+          "line": 741,
+          "target": "SAVEPRINTSETTING"
+        },
+        {
+          "function": "updateConcentForm",
+          "line": 801,
+          "target": "DECLARATIONFORMDATA + concentTypeValue"
+        },
+        {
+          "function": "fetchPatientData",
+          "line": 932,
+          "target": "`${PATIENTINFO}${patientId}`"
+        },
+        {
+          "function": "fetchPatientList",
+          "line": 965,
+          "target": "MAINPATIENTLIST"
+        },
+        {
+          "function": "getLetterHeadDetails",
+          "line": 987,
+          "target": "CHANGELETTERHEAD + getLetteheadId"
+        },
+        {
+          "function": "selectPatientHandler",
+          "line": 1011,
+          "target": "MAINPATIENTLIST"
+        },
+        {
+          "function": "saveReference",
+          "line": 1066,
+          "target": "SAVENEWREFERENCE"
+        },
+        {
+          "function": "getDeclarationFormData",
+          "line": 1129,
+          "target": "DECLARATIONFORMDATA + locationIdValue"
+        },
+        {
+          "function": "getDischargeCardRecord",
+          "line": 1177,
+          "target": "DISCHARGECARDPRINT + admissionId"
+        },
+        {
+          "function": "getPractitionerSignature",
+          "line": 1194,
+          "target": "INVESTIGATIONSIGNATURE + practId"
+        }
+      ]
+    },
+    {
+      "file": "DischargeCardPrint.js",
+      "lines": 21902,
+      "calls": [
+        {
+          "function": "saveAllCustomizationSettings",
+          "line": 804,
+          "target": "DISCHARGE_CUSTOMIZATION_SAVE_API"
+        },
+        {
+          "function": "saveDischargeFormSeqData",
+          "line": 839,
+          "target": "SAVEDISCHARGEFORMSEQ"
+        },
+        {
+          "function": "fetchClinicalNotesSeqData",
+          "line": 865,
+          "target": "`${FETCHDISCHARGESEQ}${docSpeciality || departmentId || deptId}`"
+        },
+        {
+          "function": "getCustomizationData",
+          "line": 885,
+          "target": "DISCHARGE_CUSTOMIZATION_GET_ALL_API"
+        },
+        {
+          "function": "fetchPatientData",
+          "line": 1064,
+          "target": "`${PATIENTINFO}${patientId}`"
+        },
+        {
+          "function": "printLetterHeadCustomizeHandler",
+          "line": 1095,
+          "target": "CUSTOMIZEPRINT + 3"
+        },
+        {
+          "function": "getLetterheadhidden",
+          "line": 1573,
+          "target": "CUSTOMIZEPRINT + 3"
+        },
+        {
+          "function": "saveLetterHeadPrintCustomizationSetting",
+          "line": 2347,
+          "target": "SAVEPRINTSETTING"
+        },
+        {
+          "function": "DischargeCardPrint",
+          "line": 2477,
+          "target": "ANESTHISIATYPELIST"
+        },
+        {
+          "function": "getIPDAccessData",
+          "line": 2502,
+          "target": "`${IPDFORMACCESS}${docSpeciality}`"
+        },
+        {
+          "function": "getLetterHeadDetails",
+          "line": 2523,
+          "target": "CHANGELETTERHEAD + getLetteheadId"
+        },
+        {
+          "function": "getDischargeCardRecord",
+          "line": 2606,
+          "target": "DISCHARGECARDPRINT + admissionId"
+        },
+        {
+          "function": "getPractitionerSignature",
+          "line": 4706,
+          "target": "INVESTIGATIONSIGNATURE + practitionerId"
+        },
+        {
+          "function": "printCustomizeHandler",
+          "line": 4898,
+          "target": "CUSTOMIZEPRINT + dischargeId"
+        },
+        {
+          "function": "savePrintCustomizationSetting",
+          "line": 5096,
+          "target": "SAVEPRINTSETTING"
+        },
+        {
+          "function": "getIpdFormFieldList",
+          "line": 5187,
+          "target": "`${IPDFORMFIELDLIST}/${1}`"
+        }
+      ]
+    },
+    {
+      "file": "DischargeDashboard.js",
+      "lines": 3769,
+      "calls": [
+        {
+          "function": "showStopDischargeDash",
+          "line": 92,
+          "target": "WARDLIST + branchID"
+        },
+        {
+          "function": "setShiftBedWardData",
+          "line": 126,
+          "target": "BEDINFOWARDWISE + value.id"
+        },
+        {
+          "function": "shiftPatientBedHandler",
+          "line": 187,
+          "target": "IPDREADDMISSION"
+        },
+        {
+          "function": "updateStepDischargeProcess",
+          "line": 267,
+          "target": "UPDATESTEPDISCHARGEPROCESS"
+        },
+        {
+          "function": "closeDischargeModal",
+          "line": 366,
+          "target": "MAINPATIENTLIST"
+        },
+        {
+          "function": "doneDischarge",
+          "line": 491,
+          "target": "DISCHARGEPATIENT"
+        },
+        {
+          "function": "getPatientData",
+          "line": 550,
+          "target": "GETMRDDETAIL"
+        },
+        {
+          "function": "createMrd",
+          "line": 598,
+          "target": "CREATENEWMRD"
+        },
+        {
+          "function": "getDischargeDashbBoardData",
+          "line": 716,
+          "target": "DISCHARGEDASHBOARD"
+        },
+        {
+          "function": "viewFilteredDischargeData",
+          "line": 770,
+          "target": "DISCHARGEDASHBOARD"
+        },
+        {
+          "function": "DischargeDashboard",
+          "line": 810,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "DischargeDashboard",
+          "line": 868,
+          "target": "DISCHARGEDASHBOARD"
+        },
+        {
+          "function": "updateMedecinegStatus",
+          "line": 910,
+          "target": "UPDATESTATUSDISCHARGEDASHBOARD"
+        },
+        {
+          "function": "updateBillingStatus",
+          "line": 944,
+          "target": "UPDATESTATUSDISCHARGEDASHBOARD"
+        },
+        {
+          "function": "updateNursingStatus",
+          "line": 1025,
+          "target": "UPDATESTATUSDISCHARGEDASHBOARD"
+        },
+        {
+          "function": "updateCheckList",
+          "line": 1067,
+          "target": "UPDATECHECKLIST"
+        },
+        {
+          "function": "showInitiateDischargeDash",
+          "line": 1228,
+          "target": "DISCHARGEPROCESSLIST + dischargeEpisodeId"
+        },
+        {
+          "function": "getStartStop",
+          "line": 1422,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "setPatientAddmissionId",
+          "line": 1572,
+          "target": "MAINPATIENTLIST"
+        },
+        {
+          "function": "dischargeFormEdit",
+          "line": 1647,
+          "target": "MAINPATIENTLIST"
+        }
+      ]
+    },
+    {
+      "file": "DischargeForm.js",
+      "lines": 49156,
+      "calls": [
+        {
+          "function": "DischargeForm",
+          "line": 615,
+          "target": "ANESTHISIATYPELIST"
+        },
+        {
+          "function": "saveComplaintRemarkGh",
+          "line": 907,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkListGh",
+          "line": 930,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "gynicHistoryHandleAddition",
+          "line": 1210,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "RemarkHandlerGynicHistory",
+          "line": 1253,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getGynicHistorySuggestionsHandler",
+          "line": 1284,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "handeleAddNewFieldGh",
+          "line": 1345,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldGh",
+          "line": 1365,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "saveComplaintRemarkFh",
+          "line": 1535,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkListFh",
+          "line": 1558,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "HandleAdditionFamilyHistory",
+          "line": 1862,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "RemarkHandlerFamilyHistory",
+          "line": 1905,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getFhSuggestionsHandler",
+          "line": 1936,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "handeleAddNewFieldFh",
+          "line": 1997,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldFh",
+          "line": 2017,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "saveComplaintRemarkPh",
+          "line": 2187,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkListPh",
+          "line": 2210,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "HandleAdditionPastHistory",
+          "line": 2509,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "RemarkHandlerPastHistory",
+          "line": 2552,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getPhSuggestionsHandler",
+          "line": 2583,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "handeleAddNewFieldPh",
+          "line": 2644,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldPh",
+          "line": 2664,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "saveComplaintRemarkOb",
+          "line": 2820,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkListOb",
+          "line": 2843,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "obstetricsHandleAddition",
+          "line": 3136,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "RemarkHandlerObstetrics",
+          "line": 3180,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getObstetricsSuggestionsHandler",
+          "line": 3211,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "handeleAddNewFieldOb",
+          "line": 3272,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldOb",
+          "line": 3292,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "saveComplaintRemarktm",
+          "line": 3461,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkListtm",
+          "line": 3485,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "handeleAddNewFieldtm",
+          "line": 3580,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldtm",
+          "line": 3600,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "treatmentHandleAddition",
+          "line": 3840,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "treatMentRemarkHandler",
+          "line": 3884,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getTreatmentmentSuggestionsHandler",
+          "line": 3915,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "saveComplaintRemarkErInv",
+          "line": 4115,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkListErInv",
+          "line": 4138,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "handeleAddNewFieldErInv",
+          "line": 4233,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldErInv",
+          "line": 4253,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "HandleAdditionErInv",
+          "line": 4501,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "RemarkHandlerErInv",
+          "line": 4547,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getSuggestionsHandlerErInv",
+          "line": 4578,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "saveComplaintRemark",
+          "line": 4846,
+          "target": "DISCHARGEFORMSAVEREMARK"
+        },
+        {
+          "function": "getRemarkList",
+          "line": 4869,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "complaintsHandleAddition",
+          "line": 4977,
+          "target": "SAVEDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "handeleAddNewFieldLE",
+          "line": 5020,
+          "target": "DISCHARGEFILDSAVEMASTER"
+        },
+        {
+          "function": "fetchDischargeFieldLE",
+          "line": 5040,
+          "target": "`${DISCHARGEFILDFETCHMASTER}${masterId}`"
+        },
+        {
+          "function": "complaintLERemarkHandler",
+          "line": 5072,
+          "target": "DISCHARGEFORMFETCHEMARK + getId"
+        },
+        {
+          "function": "getComplaintSuggestionsHandler",
+          "line": 5307,
+          "target": "SUGGDISCHARGEDATAFIELDMASTER"
+        },
+        {
+          "function": "assistingSurgeonHandler",
+          "line": 5333,
+          "target": "`${ASSISTINGSURGEONLIST}/${0}`"
+        },
+        {
+          "function": "fetchPatientInfo",
+          "line": 5359,
+          "target": "`${PATIENTINFO}${patientId}`"
+        },
+        {
+          "function": "fetchRetailerList",
+          "line": 5432,
+          "target": "FETCHRETAILER"
+        },
+        {
+          "function": "medicineTypelistHandler",
+          "line": 5460,
+          "target": "MEDICINETYPELIST"
+        },
+        {
+          "function": "getVitalsData",
+          "line": 5492,
+          "target": "PATIENTVITALS + patientid"
+        },
+        {
+          "function": "saveVitalsWeight",
+          "line": 5628,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "generateLinkTokenforVitals",
+          "line": 5686,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContextforVitals",
+          "line": 5733,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "getDischargeFormTemplate",
+          "line": 5779,
+          "target": "DISCHARGEFORMTEMPLATE + clientId"
+        },
+        {
+          "function": "getDischargeTemplateDataHandler",
+          "line": 5832,
+          "target": "IPDPATIENTDATA"
+        },
+        {
+          "function": "saveTemplatePrescTGHandler",
+          "line": 6141,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "saveTemplatePrescriptionRecord",
+          "line": 6305,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "getTemplateMasterData",
+          "line": 6367,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "getMasterPractitionerList",
+          "line": 6494,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getMasterProcedureList",
+          "line": 6658,
+          "target": "PROCEDURESLIST + 0"
+        },
+        {
+          "function": "fetchPatientData",
+          "line": 6700,
+          "target": "IPDPATIENTDATA"
+        },
+        {
+          "function": "getIPDAccessData",
+          "line": 6932,
+          "target": "IPDFORMACCESS + docSpeciality"
+        },
+        {
+          "function": "getMasterData",
+          "line": 6990,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "getProcedureList",
+          "line": 7115,
+          "target": "PROCEDURESLIST + 0"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 7157,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "getPractitionerListData",
+          "line": 7217,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getPractitionerList",
+          "line": 7257,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getPharmacyLocation",
+          "line": 7398,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "repeatPrescriptions",
+          "line": 7450,
+          "target": "REPEATPRESCRIPTIONLIST"
+        },
+        {
+          "function": "submitDischageForm",
+          "line": 9417,
+          "target": "SAVEDISCHARGEFORM"
+        },
+        {
+          "function": "generateLinkToken",
+          "line": 9465,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContext",
+          "line": 9519,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "submitHalfDischageForm",
+          "line": 11193,
+          "target": "SAVEDISCHARGEFORM"
+        },
+        {
+          "function": "finalDiagnosisHandler",
+          "line": 11264,
+          "target": "SEARCHFINALDIAGNOSIS"
+        },
+        {
+          "function": "handleAddFinalDiagnosis",
+          "line": 11326,
+          "target": "SAVEFINALDIAGNOSIS"
+        },
+        {
+          "function": "removeSelectedDiagnosisHandler",
+          "line": 11370,
+          "target": "DELETEDIAGNOSISDISCHARGEFORM"
+        },
+        {
+          "function": "dischargeTemplate",
+          "line": 11925,
+          "target": "DISCHARGETEMPLATE + disTempId"
+        },
+        {
+          "function": "saveTemplate1",
+          "line": 12151,
+          "target": "SAVETEMPLATE"
+        },
+        {
+          "function": "getUpdatedMasterData",
+          "line": 12225,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "saveDiagnosisICD",
+          "line": 12273,
+          "target": "SAVEDIAGNOSISICD"
+        },
+        {
+          "function": "getIncludeInvestigation",
+          "line": 12309,
+          "target": "INCLUDEINVESTIGATION + admissionId"
+        },
+        {
+          "function": "setTGRepeatPrescriptionValue",
+          "line": 12329,
+          "target": "REPEATPRESCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "setRepeatPrescriptionValueTreatmentGiven",
+          "line": 12520,
+          "target": "REQUESTPRISCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "getMedicineNameTreatmentGiven",
+          "line": 12635,
+          "target": "MEDICINENAMELIST"
+        },
+        {
+          "function": "setMedicineNameValueTreatmentGiven",
+          "line": 12700,
+          "target": "ADDMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 13149,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 13299,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "savePrescriptionRecordTreatmentGiven",
+          "line": 13544,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "updateOrderSequenceList",
+          "line": 13640,
+          "target": "UPDATEPRESCRIPTIONSEQUENCE"
+        },
+        {
+          "function": "featchuserdatadaytodaynotes",
+          "line": 13668,
+          "target": "FETCHNURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "handleDeleteClickTG1",
+          "line": 13709,
+          "target": "DELETEMEDICINE"
+        },
+        {
+          "function": "deleteTreatmentGivenMedicine",
+          "line": 13798,
+          "target": "DELETEMULTIPLEPRESCFROMDIS"
+        },
+        {
+          "function": "setDODRepeatPrescriptionValue",
+          "line": 13837,
+          "target": "REPEATPRESCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "setRepeatPrescriptionValue",
+          "line": 13933,
+          "target": "REQUESTPRISCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "getMedicineName",
+          "line": 14118,
+          "target": "MEDICINENAMELIST"
+        },
+        {
+          "function": "setMedicineNameValue",
+          "line": 14177,
+          "target": "ADDMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescription",
+          "line": 14599,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescription",
+          "line": 14746,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "savePrescriptionRecord",
+          "line": 14982,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "handleDeleteClick1",
+          "line": 15096,
+          "target": "DELETEMEDICINE"
+        },
+        {
+          "function": "deleteDrugOnDischargeMedicine",
+          "line": 15184,
+          "target": "DELETEMULTIPLEPRESCFROMDIS"
+        },
+        {
+          "function": "reloadOnAccess",
+          "line": 16096,
+          "target": "IPDFORMACCESS + docSpeciality"
+        },
+        {
+          "function": "saveInstructionHandler",
+          "line": 16168,
+          "target": "SAVEPRESCRIPTIONINSTRUCTION"
+        },
+        {
+          "function": "setStrengthTypeList",
+          "line": 16204,
+          "target": "STRENGTHTYPELIST"
+        },
+        {
+          "function": "rmoListData",
+          "line": 16225,
+          "target": "`${RMOLISTDATA}${branchID}`"
+        },
+        {
+          "function": "getIpdFormFieldList",
+          "line": 16286,
+          "target": "`${IPDFORMFIELDLIST}/${1}`"
+        },
+        {
+          "function": "departmentListHandler",
+          "line": 16315,
+          "target": "DEPARTMENTNAMELIST"
+        },
+        {
+          "function": "updateProcedureNameHandler",
+          "line": 16342,
+          "target": "`${PROCEDURENAMELIST}${getDepartmentId}/${isPanOpen}`"
+        },
+        {
+          "function": "saveProcedureChargesMasterhandler",
+          "line": 16457,
+          "target": "OTPROCEDURECHARGEMASTER"
+        },
+        {
+          "function": "saveDischargeFormSeqData",
+          "line": 16530,
+          "target": "SAVEDISCHARGEFORMSEQ"
+        },
+        {
+          "function": "fetchClinicalNotesSeqData",
+          "line": 16565,
+          "target": "`${FETCHDISCHARGESEQ}${docSpeciality || dischargeData.departmentId || departmentId || 0}`"
+        }
+      ]
+    },
+    {
+      "file": "DischargeFormAccess.js",
+      "lines": 3494,
+      "calls": [
+        {
+          "function": "getSpecialization",
+          "line": 55,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getDischargeFormAccess",
+          "line": 107,
+          "target": "IPDFORMACCESS + Speciality"
+        },
+        {
+          "function": "ipdEnableDisableAccess",
+          "line": 1143,
+          "target": "IPDACCESSSETTING"
+        }
+      ]
+    },
+    {
+      "file": "DischargeProcess.js",
+      "lines": 308,
+      "calls": [
+        {
+          "function": "getStart",
+          "line": 39,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "getStop",
+          "line": 70,
+          "target": "DISCHARGESTARTSTOP"
+        }
+      ]
+    },
+    {
+      "file": "DoseCalculation.js",
+      "lines": 196,
+      "calls": []
+    },
+    {
+      "file": "InHousePatients.js",
+      "lines": 703,
+      "calls": [
+        {
+          "function": "getWardList",
+          "line": 38,
+          "target": "WARDLIST + branchID"
+        },
+        {
+          "function": "getNewReferenceList",
+          "line": 136,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "InHousePatients",
+          "line": 216,
+          "target": "INHOUSEPATIENTLIST"
+        },
+        {
+          "function": "getFilteredInHousePatientList",
+          "line": 248,
+          "target": "INHOUSEPATIENTLIST"
+        },
+        {
+          "function": "updateRemark",
+          "line": 284,
+          "target": "INHOUSEREMARK"
+        }
+      ]
+    },
+    {
+      "file": "IpdAdmissionForm.js",
+      "lines": 7808,
+      "calls": [
+        {
+          "function": "fetchPevChfComp",
+          "line": 290,
+          "target": "FETCHCHIEFCOMPLAINS"
+        },
+        {
+          "function": "setStrengthTypeList",
+          "line": 317,
+          "target": "STRENGTHTYPELIST"
+        },
+        {
+          "function": "getDiscountGroupList",
+          "line": 342,
+          "target": "DISCOUNTGRPLIST"
+        },
+        {
+          "function": "getConditionList",
+          "line": 371,
+          "target": "CONDITIONLIST"
+        },
+        {
+          "function": "getOccupationList",
+          "line": 399,
+          "target": "OCCUPATIONLIST"
+        },
+        {
+          "function": "getCountryStateCity",
+          "line": 433,
+          "target": "COUNTRYSTATECITYLIST"
+        },
+        {
+          "function": "getThirdPartyTypeList",
+          "line": 459,
+          "target": "THIRDPARTYLIST"
+        },
+        {
+          "function": "getMasterData",
+          "line": 573,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "getReferralList",
+          "line": 644,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "fetchRetailerList",
+          "line": 693,
+          "target": "FETCHRETAILER"
+        },
+        {
+          "function": "getPractitionerList",
+          "line": 748,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getSpecialityDataList",
+          "line": 787,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getIPDAccessData",
+          "line": 896,
+          "target": "IPDFORMACCESS + getSpecializationId"
+        },
+        {
+          "function": "getPractitionerAccordingSpecilityList",
+          "line": 989,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getWardWiseList",
+          "line": 1038,
+          "target": "WARDLIST + branch_id"
+        },
+        {
+          "function": "getAvailableBedList",
+          "line": 1077,
+          "target": "BEDINFOWARDWISE + wardId"
+        },
+        {
+          "function": "dischargeTemplate",
+          "line": 1188,
+          "target": "DISCHARGETEMPLATE + disTempId"
+        },
+        {
+          "function": "saveTemplate1",
+          "line": 1321,
+          "target": "SAVETEMPLATE"
+        },
+        {
+          "function": "getUpdatedMasterData",
+          "line": 1367,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "getPatientDetails",
+          "line": 1395,
+          "target": "PATIENTINFO + clientId"
+        },
+        {
+          "function": "selectPatientHandler",
+          "line": 1438,
+          "target": "IPDPATIENTADMITCHECK + patientId"
+        },
+        {
+          "function": "getPatientInfoForUpdate",
+          "line": 1509,
+          "target": "EDITPATIENTINFO"
+        },
+        {
+          "function": "saveReference",
+          "line": 1705,
+          "target": "SAVENEWREFERENCE"
+        },
+        {
+          "function": "saveEditReference",
+          "line": 1757,
+          "target": "SAVENEWREFERENCE"
+        },
+        {
+          "function": "finalDiagnosisHandler",
+          "line": 1873,
+          "target": "SEARCHFINALDIAGNOSIS"
+        },
+        {
+          "function": "saveAdmitForm",
+          "line": 2203,
+          "target": "SAVEADMISSIONFORM"
+        },
+        {
+          "function": "saveVitalsWeight",
+          "line": 2250,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "generateLinkToken",
+          "line": 2305,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContext",
+          "line": 2352,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "savePrescriptionRecordTreatmentGiven",
+          "line": 2486,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 2517,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "getPharmacyLocation",
+          "line": 2567,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "setTGRepeatPrescriptionValue",
+          "line": 2598,
+          "target": "REPEATPRESCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "repeatPrescriptions",
+          "line": 2704,
+          "target": "REPEATPRESCRIPTIONLIST"
+        },
+        {
+          "function": "setRepeatPrescriptionValueTreatmentGiven",
+          "line": 2733,
+          "target": "REQUESTPRISCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "getMedicineNameTreatmentGiven",
+          "line": 2850,
+          "target": "MEDICINENAMELIST"
+        },
+        {
+          "function": "setMedicineNameValueTreatmentGiven",
+          "line": 2899,
+          "target": "ADDMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 3298,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 3424,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "masterMedicineTypelistHandler",
+          "line": 3561,
+          "target": "MEDICINETYPELIST"
+        },
+        {
+          "function": "savePrescriptionMaster",
+          "line": 3777,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "saveInstructionHandler",
+          "line": 3841,
+          "target": "SAVEPRESCRIPTIONINSTRUCTION"
+        },
+        {
+          "function": "handleDeleteClickTG1",
+          "line": 3929,
+          "target": "DELETEMEDICINE"
+        },
+        {
+          "function": "getOtPlan",
+          "line": 4027,
+          "target": "OTPLAN"
+        },
+        {
+          "function": "createOPDPlan",
+          "line": 4094,
+          "target": "CREATEOTPLAN"
+        },
+        {
+          "function": "saveDiagnosisICD",
+          "line": 4154,
+          "target": "SAVEDIAGNOSISICD"
+        },
+        {
+          "function": "getRelationList",
+          "line": 4195,
+          "target": "GETPATIENTRELATIONS"
+        },
+        {
+          "function": "reloadOnAccess",
+          "line": 4235,
+          "target": "IPDFORMACCESS + getSpecializationId"
+        },
+        {
+          "function": "addReferredDr",
+          "line": 4300,
+          "target": "CREATENEWREFERANCE"
+        },
+        {
+          "function": "getIpdFormFieldList",
+          "line": 4343,
+          "target": "`${IPDFORMFIELDLIST}/${1}`"
+        }
+      ]
+    },
+    {
+      "file": "ipdAndDischargeAccess.js",
+      "lines": 14355,
+      "calls": [
+        {
+          "function": "saveAllCustomizationSettings",
+          "line": 1185,
+          "target": "DISCHARGE_CUSTOMIZATION_SAVE_API"
+        },
+        {
+          "function": "getAllCustomizationSettings",
+          "line": 1221,
+          "target": "DISCHARGE_CUSTOMIZATION_GET_ALL_API"
+        },
+        {
+          "function": "getIpdFormFieldList",
+          "line": 1409,
+          "target": "`${IPDFORMFIELDLIST}/${0}`"
+        },
+        {
+          "function": "handleSaveRegionalName",
+          "line": 1495,
+          "target": "UPDATEIPDFORMFIELD"
+        },
+        {
+          "function": "getSpecialization",
+          "line": 1534,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getDischargeFormAccess",
+          "line": 1579,
+          "target": "IPDFORMACCESS + Speciality"
+        },
+        {
+          "function": "ipdEnableDisableAccess",
+          "line": 4543,
+          "target": "IPDACCESSSETTING"
+        },
+        {
+          "function": "translateText",
+          "line": 5340,
+          "target": "`https://api.mymemory.translated.net/get?q=${encodeURIComponent(\r\n          text,\r\n        )}&langpair=${from}|${to}`"
+        }
+      ]
+    },
+    {
+      "file": "IpdBlankLetterhead.js",
+      "lines": 2199,
+      "calls": [
+        {
+          "function": "printCustomizeHandler",
+          "line": 150,
+          "target": "CUSTOMIZEPRINT + 3"
+        },
+        {
+          "function": "savePrintCustomizationSetting",
+          "line": 697,
+          "target": "SAVEPRINTSETTING"
+        },
+        {
+          "function": "IpdBlankLetterhead",
+          "line": 797,
+          "target": "PATIENTINFO + patientid"
+        },
+        {
+          "function": "getLetterHeadDetails",
+          "line": 865,
+          "target": "CHANGELETTERHEAD + getLetteheadId"
+        },
+        {
+          "function": "IpdBlankLetterhead",
+          "line": 889,
+          "target": "PATIENTVITALS + patientid"
+        }
+      ]
+    },
+    {
+      "file": "IpdDashboard.js",
+      "lines": 27844,
+      "calls": [
+        {
+          "function": "fetchNewChargeTypeList",
+          "line": 625,
+          "target": "SEARCHCHARGETYPELIST"
+        },
+        {
+          "function": "getChargeNameList1",
+          "line": 643,
+          "target": "GETMASTERNAMELIST"
+        },
+        {
+          "function": "getWardListPrevCharges",
+          "line": 786,
+          "target": "CHARGEMASTERCHARGES"
+        },
+        {
+          "function": "getInvChargeList",
+          "line": 837,
+          "target": "SEARCHCHARGENAMEBYINV"
+        },
+        {
+          "function": "viewChargeTypeHandler",
+          "line": 871,
+          "target": "SEARCHCHARGETYPELIST"
+        },
+        {
+          "function": "saveNewProductsHandler",
+          "line": 969,
+          "target": "SAVECATALOUGE"
+        },
+        {
+          "function": "getIntakeAssessment",
+          "line": 1020,
+          "target": "GETINTAKE"
+        },
+        {
+          "function": "fetchCategoryList",
+          "line": 1053,
+          "target": "FETCHINVENTORYCATEGORY"
+        },
+        {
+          "function": "IpdDashboard",
+          "line": 1079,
+          "target": "DEPARTMENTLOCATION"
+        },
+        {
+          "function": "getPatientDetails",
+          "line": 1208,
+          "target": "PATIENTINFO + patientid"
+        },
+        {
+          "function": "fetchUserWiseList",
+          "line": 1256,
+          "target": "USERWISELOCATION"
+        },
+        {
+          "function": "fetchShelfList",
+          "line": 1288,
+          "target": "FETCHSHELF"
+        },
+        {
+          "function": "fetchMfgList",
+          "line": 1299,
+          "target": "MFGLISTDATA"
+        },
+        {
+          "function": "fetchBrandList",
+          "line": 1316,
+          "target": "BRANDNAMELIST"
+        },
+        {
+          "function": "fetchProductTypeList",
+          "line": 1333,
+          "target": "EDITPRODUCTTYPE"
+        },
+        {
+          "function": "Genericname",
+          "line": 1354,
+          "target": "GENERICNAMELIST"
+        },
+        {
+          "function": "selectLocation",
+          "line": 1379,
+          "target": "USERWISELOCATION"
+        },
+        {
+          "function": "getCategoryValue",
+          "line": 1399,
+          "target": "`${FETCHINVENTORYSUBCATEGORYLIST}${isEdit ? value.categoryId : value.id\r\n          }`"
+        },
+        {
+          "function": "getPatientData",
+          "line": 1434,
+          "target": "GETMRDDETAIL"
+        },
+        {
+          "function": "createMrd",
+          "line": 1481,
+          "target": "CREATENEWMRD"
+        },
+        {
+          "function": "getNursingPlanCategroy",
+          "line": 1496,
+          "target": "NURSINGPLANCATEGOARY"
+        },
+        {
+          "function": "getVitals",
+          "line": 1532,
+          "target": "GETVITALS"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 1573,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "getWardList",
+          "line": 1588,
+          "target": "WARDLIST + branchID"
+        },
+        {
+          "function": "getThirdPartyTypeList",
+          "line": 1629,
+          "target": "THIRDPARTYLIST"
+        },
+        {
+          "function": "Productunit",
+          "line": 1641,
+          "target": "GETPREUNIT"
+        },
+        {
+          "function": "getCountryStateCity",
+          "line": 1662,
+          "target": "COUNTRYSTATECITYLIST"
+        },
+        {
+          "function": "getConditionList",
+          "line": 1681,
+          "target": "CONDITIONLIST"
+        },
+        {
+          "function": "getOccupationList",
+          "line": 1708,
+          "target": "OCCUPATIONLIST"
+        },
+        {
+          "function": "getDiscountGroupList",
+          "line": 1735,
+          "target": "DISCOUNTGRPLIST"
+        },
+        {
+          "function": "getDiscountTeamList",
+          "line": 1763,
+          "target": "DISCOUNTTEAMLIST"
+        },
+        {
+          "function": "getDiscountTeamUserList",
+          "line": 1794,
+          "target": "DISCOUNTTEAMUSERLIST + item.id"
+        },
+        {
+          "function": "getPractitionerList",
+          "line": 1831,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "initiateDischarge1",
+          "line": 1903,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "stopDischarge1",
+          "line": 1962,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "handelAllreadyProductExist",
+          "line": 2107,
+          "target": "PRODUCTALLREADYEXIST"
+        },
+        {
+          "function": "getStartStop",
+          "line": 2431,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "getUpdatedIPDBed",
+          "line": 2463,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "getIPDBed",
+          "line": 2616,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "underCleaningFunctionHandler",
+          "line": 3033,
+          "target": "`${UNDERCLEANINGSTATUSUPDATE}${item.bedid}`"
+        },
+        {
+          "function": "getVitalsData",
+          "line": 3058,
+          "target": "PATIENTVITALS + patientid"
+        },
+        {
+          "function": "doneDischarge",
+          "line": 3293,
+          "target": "DISCHARGEPATIENT"
+        },
+        {
+          "function": "searchBedPatient",
+          "line": 3360,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "viewAllBedPatient",
+          "line": 3499,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "clearFilterBed",
+          "line": 3615,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "saveMasterAllergies",
+          "line": 3796,
+          "target": "SAVEALLERGIESMASTER"
+        },
+        {
+          "function": "allergiesListHandler",
+          "line": 3838,
+          "target": "ALLERGIESLIST"
+        },
+        {
+          "function": "getNewUpdatedIPDBed",
+          "line": 3872,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "updateCheckList",
+          "line": 4160,
+          "target": "UPDATECHECKLIST"
+        },
+        {
+          "function": "getUpdatedIPDBedWardWise",
+          "line": 4243,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "packageListHandler",
+          "line": 4412,
+          "target": "`${PACKAGELISTIPD}${wardID}`"
+        },
+        {
+          "function": "setPackageData",
+          "line": 4541,
+          "target": "PACKAGECHILDLIST + value.id"
+        },
+        {
+          "function": "applyPackageHandler",
+          "line": 4602,
+          "target": "PACKAGEEXIST"
+        },
+        {
+          "function": "applyChargePackages",
+          "line": 4705,
+          "target": "APPLYPACKAGE"
+        },
+        {
+          "function": "getPackageList",
+          "line": 4781,
+          "target": "`${PACKAGELISTIPD}${0}`"
+        },
+        {
+          "function": "getPayeeCheck",
+          "line": 4858,
+          "target": "PACKAGEEXIST"
+        },
+        {
+          "function": "handleAddNewHSN",
+          "line": 4925,
+          "target": "SAVEHSNNOCATALOG"
+        },
+        {
+          "function": "fetchHsnList",
+          "line": 4965,
+          "target": "GETHSNNOCATALOG"
+        },
+        {
+          "function": "getDepartmentLocation",
+          "line": 4991,
+          "target": "DEPARTMENTLOCATION"
+        },
+        {
+          "function": "getChargeTypeList",
+          "line": 5075,
+          "target": "CHARGETYPELIST"
+        },
+        {
+          "function": "getChargeNameListAccChargeType",
+          "line": 5184,
+          "target": "DETAILEDCHARGENAMELIST"
+        },
+        {
+          "function": "getChargeNameList",
+          "line": 5276,
+          "target": "DETAILEDCHARGENAMELIST"
+        },
+        {
+          "function": "addIPDCharges",
+          "line": 5393,
+          "target": "FINDDISCGRPPERCENT + chargeDiscountGrpId"
+        },
+        {
+          "function": "addChargesHandler",
+          "line": 5455,
+          "target": "CHECKIFCHARGETYPEIDEXIST"
+        },
+        {
+          "function": "addChargesHandler",
+          "line": 5504,
+          "target": "CHECKIDCHARGEIDEXIST"
+        },
+        {
+          "function": "createChargeListHandler",
+          "line": 6914,
+          "target": "NEWCREATECHARGE"
+        },
+        {
+          "function": "createChargeListWithDiscountHandler",
+          "line": 7218,
+          "target": "NEWCREATECHARGE"
+        },
+        {
+          "function": "getPatientWardData",
+          "line": 7316,
+          "target": "WARDLIST + branchID"
+        },
+        {
+          "function": "getPatientWardData",
+          "line": 7343,
+          "target": "BEDINFOWARDWISE + item.wardid"
+        },
+        {
+          "function": "setShiftBedWardData",
+          "line": 7377,
+          "target": "BEDINFOWARDWISE + value.id"
+        },
+        {
+          "function": "shiftPatientBedHandler",
+          "line": 7434,
+          "target": "SHIFTIPDBED"
+        },
+        {
+          "function": "addNewWardChargesAftershiftBed",
+          "line": 7538,
+          "target": "SHIFTIPDBEDCHARGES"
+        },
+        {
+          "function": "dischargeProcessStatusHandler",
+          "line": 7721,
+          "target": "DISCHARGEPROCESSLIST + dischargeId"
+        },
+        {
+          "function": "initiateDischargeProcessHandler",
+          "line": 7846,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "updateStepDischargeProcess",
+          "line": 8009,
+          "target": "UPDATESTEPDISCHARGEPROCESS"
+        },
+        {
+          "function": "cancelAddmissionHandler",
+          "line": 8072,
+          "target": "CHECKINVOICECREATED + addmissionID"
+        },
+        {
+          "function": "cancelIPDAddmisson",
+          "line": 8118,
+          "target": "CANCELADDMISSION"
+        },
+        {
+          "function": "saveAllergiesHandler",
+          "line": 8269,
+          "target": "SAVEALLERGIES"
+        },
+        {
+          "function": "patientAllergiesHandler",
+          "line": 8292,
+          "target": "PATIENTALLERGIESLIST + patientId"
+        },
+        {
+          "function": "getPatientInfoForUpdate",
+          "line": 8313,
+          "target": "EDITPATIENTINFO"
+        },
+        {
+          "function": "fetchDayToDayNotesData",
+          "line": 8797,
+          "target": "FETCHNURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "departmentListHandler",
+          "line": 8885,
+          "target": "DEPARTMENTNAMELIST"
+        },
+        {
+          "function": "procedureNameHandler",
+          "line": 8906,
+          "target": "`${PROCEDURENAMELIST}${0}/${flag}`"
+        },
+        {
+          "function": "surgeonHandler",
+          "line": 8926,
+          "target": "`${SURGEONNAMELIST}/${flag}`"
+        },
+        {
+          "function": "otRoomListHandler",
+          "line": 9009,
+          "target": "`${OTROOMLIST}/${flag}`"
+        },
+        {
+          "function": "assistingSurgeonHandler",
+          "line": 9029,
+          "target": "`${ASSISTINGSURGEONLIST}/${flag}`"
+        },
+        {
+          "function": "AnesthesiologistPractitionerHandler",
+          "line": 9049,
+          "target": "`${ANESTHISIALOGIESTLIST}/${flag}`"
+        },
+        {
+          "function": "setOtRoomHandler",
+          "line": 9087,
+          "target": "OTAVAILABLESLOT"
+        },
+        {
+          "function": "calculateAptTime",
+          "line": 9212,
+          "target": "CHECKOTSLOT"
+        },
+        {
+          "function": "updateProcedureNameHandler",
+          "line": 9257,
+          "target": "`${PROCEDURENAMELIST}${getDepartmentId}/${isPanchakarma}`"
+        },
+        {
+          "function": "saveOtHandler",
+          "line": 9564,
+          "target": "SAVEOTRECORD"
+        },
+        {
+          "function": "saveDayToDayNotes",
+          "line": 9693,
+          "target": "SAVENURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "updateDayToDayNoteStatus",
+          "line": 9761,
+          "target": "SAVENURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "saveEditedDayToDayNote",
+          "line": 9812,
+          "target": "SAVENURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "getUpdatedFetchDayToDayNotesData",
+          "line": 9859,
+          "target": "FETCHNURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "saveVitalsWeight",
+          "line": 10039,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "saveIntakeData",
+          "line": 10133,
+          "target": "SAVEVITALS"
+        },
+        {
+          "function": "generateLinkToken",
+          "line": 10173,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContext",
+          "line": 10220,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "saveVitals",
+          "line": 10338,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "getRateWardListHandler",
+          "line": 10400,
+          "target": "RATEWARDLIST + RATEWARDDATA.admissionid + \"/\" + RATELISTWARDID"
+        },
+        {
+          "function": "getNursingCareData",
+          "line": 10439,
+          "target": "FETCHNURSINGCARE + item.clientid"
+        },
+        {
+          "function": "setNursingCategoryValue",
+          "line": 10478,
+          "target": "NURSINGPLANTASK + value.id"
+        },
+        {
+          "function": "setNurseingCareTemplateValue",
+          "line": 10523,
+          "target": "FETCHNURSINGCAREDATA + value.id"
+        },
+        {
+          "function": "saveNursingCareRequest",
+          "line": 10670,
+          "target": "SAVENURSINGCAREPLAN"
+        },
+        {
+          "function": "getNewReferenceList",
+          "line": 10765,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "saveReference",
+          "line": 10809,
+          "target": "SAVENEWREFERENCE"
+        },
+        {
+          "function": "saveEditReference",
+          "line": 10872,
+          "target": "SAVENEWREFERENCE"
+        },
+        {
+          "function": "getOtherReferralListold",
+          "line": 10933,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "getOtherReferralList",
+          "line": 10992,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "setPatientReferralListValue",
+          "line": 11049,
+          "target": "UPDATEREFFRAL + value.id + \"/\" + patientId"
+        },
+        {
+          "function": "saveVitalsData",
+          "line": 11102,
+          "target": "SAVEVITALS"
+        },
+        {
+          "function": "generateLinkTokenForVitals",
+          "line": 11146,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContextForVitals",
+          "line": 11193,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "getPatientNotificationData",
+          "line": 11440,
+          "target": "GETIPDPATIENTNOTIFICATONDATA + item.admissionid"
+        },
+        {
+          "function": "updateDosageTime",
+          "line": 11518,
+          "target": "UPDATEIPDPATIENTPRESCRIPTIONTIME"
+        },
+        {
+          "function": "stopPrescriptionHandler",
+          "line": 11562,
+          "target": "STOPPRESCRIPTION"
+        },
+        {
+          "function": "getUpdatedPatientNotificationData",
+          "line": 11606,
+          "target": "GETIPDPATIENTNOTIFICATONDATA + admissionId"
+        },
+        {
+          "function": "getPatientNursingCareData",
+          "line": 11660,
+          "target": "GETIPDPATIENTNURSINGDATA + admissionId"
+        },
+        {
+          "function": "updateNursingFrequencyTime",
+          "line": 11697,
+          "target": "UPDATEIPDPATIENTNURSINGFREQUENCYTIME"
+        },
+        {
+          "function": "getPatientInvestigationData",
+          "line": 11744,
+          "target": "GETIPDPATIENTINVESTIGATIONDATA + admissionId"
+        },
+        {
+          "function": "uploadDocument",
+          "line": 11797,
+          "target": "UPLOADPATIENTDOCUMENT"
+        },
+        {
+          "function": "generateLinkTokenforDocupload",
+          "line": 11841,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContextforDocUpload",
+          "line": 11889,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "saveInstructionHandler",
+          "line": 12006,
+          "target": "SAVEPRESCRIPTIONINSTRUCTION"
+        },
+        {
+          "function": "getDataForTreatmentLog",
+          "line": 12081,
+          "target": "`${IPDASSESSMENTSLOG}/${item.admissionid}`"
+        },
+        {
+          "function": "saveIpdAssementsLogsHandler",
+          "line": 12275,
+          "target": "IPDASSESSMENTSLOG"
+        },
+        {
+          "function": "getIpdIdList",
+          "line": 12305,
+          "target": "`${IPDHISTORICDATA}${clientId}`"
+        },
+        {
+          "function": "viewChargesData",
+          "line": 12453,
+          "target": "GETALLCHARGES"
+        },
+        {
+          "function": "fetchSpecialityList",
+          "line": 12545,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getPrescriptionMasterData1",
+          "line": 12599,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "setStrengthTypeList",
+          "line": 12685,
+          "target": "STRENGTHTYPELIST"
+        },
+        {
+          "function": "fetchDrugInfoData",
+          "line": 12736,
+          "target": "MIMSDRUGINFO"
+        },
+        {
+          "function": "fetchMimsCheckActive",
+          "line": 12878,
+          "target": "MIMSACTIVECHECK"
+        },
+        {
+          "function": "fetchHealthIcdCodes",
+          "line": 13006,
+          "target": "HEALTHICDCODES"
+        },
+        {
+          "function": "fetchPrescriptionMasterData",
+          "line": 13176,
+          "target": "PRISCRIPTIONMASTERDATA"
+        },
+        {
+          "function": "medicineTypelistHandler",
+          "line": 13419,
+          "target": "MEDICINETYPELIST"
+        },
+        {
+          "function": "getPharmacyLocation",
+          "line": 14582,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "fetchRetailerList",
+          "line": 14616,
+          "target": "FETCHRETAILER"
+        },
+        {
+          "function": "saveIpdNotes",
+          "line": 14657,
+          "target": "IPDNOTESSAVE"
+        }
+      ]
+    },
+    {
+      "file": "IpdItem.js",
+      "lines": 75,
+      "calls": [
+        {
+          "function": "getIpdData",
+          "line": 31,
+          "target": "IPDALL"
+        }
+      ]
+    },
+    {
+      "file": "IpdMenu.js",
+      "lines": 58,
+      "calls": []
+    },
+    {
+      "file": "IpdNurseReturn.js",
+      "lines": 877,
+      "calls": [
+        {
+          "function": "fetchRetailerList",
+          "line": 65,
+          "target": "FETCHRETAILER"
+        },
+        {
+          "function": "getWareHouseList",
+          "line": 85,
+          "target": "WAREHOUSELIST"
+        },
+        {
+          "function": "patientdata",
+          "line": 133,
+          "target": "PATIENTINFO + clientId"
+        },
+        {
+          "function": "getNewMedicineName",
+          "line": 160,
+          "target": "NEWRETURNMEDICINELIST"
+        },
+        {
+          "function": "getMedicineName",
+          "line": 223,
+          "target": "`${RETURNMEDICINELIST}${ipdId}/${clientId}`"
+        },
+        {
+          "function": "newReturnMedicineHandler",
+          "line": 368,
+          "target": "NEWRETURNMEDICINE"
+        },
+        {
+          "function": "returnMedicineHandler",
+          "line": 425,
+          "target": "RETURNMEDICINE"
+        }
+      ]
+    },
+    {
+      "file": "IpdNursingCarePlan.js",
+      "lines": 407,
+      "calls": [
+        {
+          "function": "setDiagnosisValue",
+          "line": 39,
+          "target": "NURSEPLANNINGLIST + value.id"
+        },
+        {
+          "function": "setPlanningValueValue",
+          "line": 73,
+          "target": "NURSEINTERVATIONLIST + value.id"
+        },
+        {
+          "function": "IpdNursingCarePlan",
+          "line": 108,
+          "target": "NURSEDIAGNOSISLIST"
+        },
+        {
+          "function": "saveNursingPlanHandler",
+          "line": 148,
+          "target": "SAVENURSEPLANDATA"
+        }
+      ]
+    },
+    {
+      "file": "IpdOldNurseReturn.js",
+      "lines": 473,
+      "calls": [
+        {
+          "function": "getWareHouseList",
+          "line": 48,
+          "target": "WAREHOUSELIST"
+        },
+        {
+          "function": "getMedicineName",
+          "line": 81,
+          "target": "`${RETURNMEDICINELIST}${ipdId}/${clientId}`"
+        },
+        {
+          "function": "returnMedicineHandler",
+          "line": 179,
+          "target": "RETURNMEDICINE"
+        }
+      ]
+    },
+    {
+      "file": "IpdPageTitle.js",
+      "lines": 1111,
+      "calls": [
+        {
+          "function": "getDepartmentLocation",
+          "line": 65,
+          "target": "DEPARTMENTLOCATION"
+        },
+        {
+          "function": "getBedValue",
+          "line": 107,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "getWardList",
+          "line": 448,
+          "target": "WARDLIST + ipdBranchId"
+        }
+      ]
+    },
+    {
+      "file": "IpdProperties.js",
+      "lines": 232,
+      "calls": []
+    },
+    {
+      "file": "IpdTitle.js",
+      "lines": 163,
+      "calls": []
+    },
+    {
+      "file": "newIpdDashboard.js",
+      "lines": 22662,
+      "calls": [
+        {
+          "function": "getPatientData",
+          "line": 526,
+          "target": "GETMRDDETAIL"
+        },
+        {
+          "function": "createMrd",
+          "line": 573,
+          "target": "CREATENEWMRD"
+        },
+        {
+          "function": "getNursingPlanCategroy",
+          "line": 588,
+          "target": "NURSINGPLANCATEGOARY"
+        },
+        {
+          "function": "getVitals",
+          "line": 624,
+          "target": "GETVITALS"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 665,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "getWardList",
+          "line": 680,
+          "target": "WARDLIST + branchID"
+        },
+        {
+          "function": "getThirdPartyTypeList",
+          "line": 713,
+          "target": "THIRDPARTYLIST"
+        },
+        {
+          "function": "getCountryStateCity",
+          "line": 735,
+          "target": "COUNTRYSTATECITYLIST"
+        },
+        {
+          "function": "getConditionList",
+          "line": 754,
+          "target": "CONDITIONLIST"
+        },
+        {
+          "function": "getOccupationList",
+          "line": 781,
+          "target": "OCCUPATIONLIST"
+        },
+        {
+          "function": "getDiscountGroupList",
+          "line": 808,
+          "target": "DISCOUNTGRPLIST"
+        },
+        {
+          "function": "getDiscountTeamList",
+          "line": 836,
+          "target": "DISCOUNTTEAMLIST"
+        },
+        {
+          "function": "getDiscountTeamUserList",
+          "line": 867,
+          "target": "DISCOUNTTEAMUSERLIST + item.id"
+        },
+        {
+          "function": "getPractitionerList",
+          "line": 904,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "initiateDischarge1",
+          "line": 971,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "stopDischarge1",
+          "line": 1030,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "getStartStop",
+          "line": 1104,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "getUpdatedIPDBed",
+          "line": 1136,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "getIPDBed",
+          "line": 1289,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "underCleaningFunctionHandler",
+          "line": 1703,
+          "target": "`${UNDERCLEANINGSTATUSUPDATE}${item.bedid}`"
+        },
+        {
+          "function": "getVitalsData",
+          "line": 1728,
+          "target": "PATIENTVITALS + patientid"
+        },
+        {
+          "function": "doneDischarge",
+          "line": 1963,
+          "target": "DISCHARGEPATIENT"
+        },
+        {
+          "function": "searchBedPatient",
+          "line": 2030,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "viewAllBedPatient",
+          "line": 2169,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "clearFilterBed",
+          "line": 2285,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "saveMasterAllergies",
+          "line": 2466,
+          "target": "SAVEALLERGIESMASTER"
+        },
+        {
+          "function": "allergiesListHandler",
+          "line": 2508,
+          "target": "ALLERGIESLIST"
+        },
+        {
+          "function": "getNewUpdatedIPDBed",
+          "line": 2543,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "updateCheckList",
+          "line": 2831,
+          "target": "UPDATECHECKLIST"
+        },
+        {
+          "function": "getUpdatedIPDBedWardWise",
+          "line": 2914,
+          "target": "IPDWARDBED"
+        },
+        {
+          "function": "packageListHandler",
+          "line": 3083,
+          "target": "`${PACKAGELISTIPD}${wardID}`"
+        },
+        {
+          "function": "setPackageData",
+          "line": 3212,
+          "target": "PACKAGECHILDLIST + value.id"
+        },
+        {
+          "function": "applyPackageHandler",
+          "line": 3273,
+          "target": "PACKAGEEXIST"
+        },
+        {
+          "function": "applyChargePackages",
+          "line": 3376,
+          "target": "APPLYPACKAGE"
+        },
+        {
+          "function": "getPackageList",
+          "line": 3452,
+          "target": "`${PACKAGELISTIPD}${0}`"
+        },
+        {
+          "function": "getPayeeCheck",
+          "line": 3529,
+          "target": "PACKAGEEXIST"
+        },
+        {
+          "function": "getDepartmentLocation",
+          "line": 3594,
+          "target": "DEPARTMENTLOCATION"
+        },
+        {
+          "function": "getChargeTypeList",
+          "line": 3678,
+          "target": "CHARGETYPELIST"
+        },
+        {
+          "function": "getChargeNameListAccChargeType",
+          "line": 3783,
+          "target": "DETAILEDCHARGENAMELIST"
+        },
+        {
+          "function": "getChargeNameList",
+          "line": 3870,
+          "target": "DETAILEDCHARGENAMELIST"
+        },
+        {
+          "function": "addIPDCharges",
+          "line": 3978,
+          "target": "FINDDISCGRPPERCENT + chargeDiscountGrpId"
+        },
+        {
+          "function": "addChargesHandler",
+          "line": 4040,
+          "target": "CHECKIFCHARGETYPEIDEXIST"
+        },
+        {
+          "function": "addChargesHandler",
+          "line": 4089,
+          "target": "CHECKIDCHARGEIDEXIST"
+        },
+        {
+          "function": "createChargeListHandler",
+          "line": 5416,
+          "target": "NEWCREATECHARGE"
+        },
+        {
+          "function": "createChargeListWithDiscountHandler",
+          "line": 5709,
+          "target": "NEWCREATECHARGE"
+        },
+        {
+          "function": "getPatientWardData",
+          "line": 5807,
+          "target": "WARDLIST + branchID"
+        },
+        {
+          "function": "getPatientWardData",
+          "line": 5834,
+          "target": "BEDINFOWARDWISE + item.wardid"
+        },
+        {
+          "function": "setShiftBedWardData",
+          "line": 5868,
+          "target": "BEDINFOWARDWISE + value.id"
+        },
+        {
+          "function": "shiftPatientBedHandler",
+          "line": 5925,
+          "target": "SHIFTIPDBED"
+        },
+        {
+          "function": "addNewWardChargesAftershiftBed",
+          "line": 6029,
+          "target": "SHIFTIPDBEDCHARGES"
+        },
+        {
+          "function": "dischargeProcessStatusHandler",
+          "line": 6212,
+          "target": "DISCHARGEPROCESSLIST + dischargeId"
+        },
+        {
+          "function": "initiateDischargeProcessHandler",
+          "line": 6337,
+          "target": "DISCHARGESTARTSTOP"
+        },
+        {
+          "function": "updateStepDischargeProcess",
+          "line": 6499,
+          "target": "UPDATESTEPDISCHARGEPROCESS"
+        },
+        {
+          "function": "cancelAddmissionHandler",
+          "line": 6562,
+          "target": "CHECKINVOICECREATED + addmissionID"
+        },
+        {
+          "function": "cancelIPDAddmisson",
+          "line": 6608,
+          "target": "CANCELADDMISSION"
+        },
+        {
+          "function": "saveAllergiesHandler",
+          "line": 6760,
+          "target": "SAVEALLERGIES"
+        },
+        {
+          "function": "patientAllergiesHandler",
+          "line": 6785,
+          "target": "PATIENTALLERGIESLIST + patientId"
+        },
+        {
+          "function": "getPatientInfoForUpdate",
+          "line": 6806,
+          "target": "EDITPATIENTINFO"
+        },
+        {
+          "function": "fetchDayToDayNotesData",
+          "line": 7092,
+          "target": "FETCHNURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "departmentListHandler",
+          "line": 7167,
+          "target": "DEPARTMENTNAMELIST"
+        },
+        {
+          "function": "procedureNameHandler",
+          "line": 7188,
+          "target": "`${PROCEDURENAMELIST}${0}/${flag}`"
+        },
+        {
+          "function": "surgeonHandler",
+          "line": 7208,
+          "target": "`${SURGEONNAMELIST}/${flag}`"
+        },
+        {
+          "function": "otRoomListHandler",
+          "line": 7291,
+          "target": "`${OTROOMLIST}/${flag}`"
+        },
+        {
+          "function": "assistingSurgeonHandler",
+          "line": 7311,
+          "target": "`${ASSISTINGSURGEONLIST}/${flag}`"
+        },
+        {
+          "function": "AnesthesiologistPractitionerHandler",
+          "line": 7331,
+          "target": "`${ANESTHISIALOGIESTLIST}/${flag}`"
+        },
+        {
+          "function": "setOtRoomHandler",
+          "line": 7369,
+          "target": "OTAVAILABLESLOT"
+        },
+        {
+          "function": "calculateAptTime",
+          "line": 7494,
+          "target": "CHECKOTSLOT"
+        },
+        {
+          "function": "updateProcedureNameHandler",
+          "line": 7539,
+          "target": "`${PROCEDURENAMELIST}${getDepartmentId}/${isPanchakarma}`"
+        },
+        {
+          "function": "saveOtHandler",
+          "line": 7846,
+          "target": "SAVEOTRECORD"
+        },
+        {
+          "function": "saveDayToDayNotes",
+          "line": 7954,
+          "target": "SAVENURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "getUpdatedFetchDayToDayNotesData",
+          "line": 7998,
+          "target": "FETCHNURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "saveVitalsWeight",
+          "line": 8177,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "saveVitals",
+          "line": 8334,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "getRateWardListHandler",
+          "line": 8393,
+          "target": "RATEWARDLIST + RATEWARDDATA.admissionid + \"/\" + RATELISTWARDID"
+        },
+        {
+          "function": "getNursingCareData",
+          "line": 8432,
+          "target": "FETCHNURSINGCARE + item.clientid"
+        },
+        {
+          "function": "setNursingCategoryValue",
+          "line": 8471,
+          "target": "NURSINGPLANTASK + value.id"
+        },
+        {
+          "function": "setNurseingCareTemplateValue",
+          "line": 8516,
+          "target": "FETCHNURSINGCAREDATA + value.id"
+        },
+        {
+          "function": "saveNursingCareRequest",
+          "line": 8663,
+          "target": "SAVENURSINGCAREPLAN"
+        },
+        {
+          "function": "getNewReferenceList",
+          "line": 8758,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "saveReference",
+          "line": 8802,
+          "target": "SAVENEWREFERENCE"
+        },
+        {
+          "function": "getOtherReferralList",
+          "line": 8865,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "setPatientReferralListValue",
+          "line": 8919,
+          "target": "UPDATEREFFRAL + value.id + \"/\" + patientId"
+        },
+        {
+          "function": "saveVitalsData",
+          "line": 8972,
+          "target": "SAVEVITALS"
+        },
+        {
+          "function": "getPatientNotificationData",
+          "line": 9104,
+          "target": "GETIPDPATIENTNOTIFICATONDATA + item.admissionid"
+        },
+        {
+          "function": "updateDosageTime",
+          "line": 9177,
+          "target": "UPDATEIPDPATIENTPRESCRIPTIONTIME"
+        },
+        {
+          "function": "stopPrescriptionHandler",
+          "line": 9221,
+          "target": "STOPPRESCRIPTION"
+        },
+        {
+          "function": "getUpdatedPatientNotificationData",
+          "line": 9265,
+          "target": "GETIPDPATIENTNOTIFICATONDATA + admissionId"
+        },
+        {
+          "function": "getPatientNursingCareData",
+          "line": 9319,
+          "target": "GETIPDPATIENTNURSINGDATA + admissionId"
+        },
+        {
+          "function": "updateNursingFrequencyTime",
+          "line": 9356,
+          "target": "UPDATEIPDPATIENTNURSINGFREQUENCYTIME"
+        },
+        {
+          "function": "getPatientInvestigationData",
+          "line": 9403,
+          "target": "GETIPDPATIENTINVESTIGATIONDATA + admissionId"
+        },
+        {
+          "function": "uploadDocument",
+          "line": 9482,
+          "target": "UPLOADPATIENTDOCUMENT"
+        },
+        {
+          "function": "saveInstructionHandler",
+          "line": 9613,
+          "target": "SAVEPRESCRIPTIONINSTRUCTION"
+        },
+        {
+          "function": "getDataForTreatmentLog",
+          "line": 9688,
+          "target": "`${IPDASSESSMENTSLOG}/${item.admissionid}`"
+        },
+        {
+          "function": "saveIpdAssementsLogsHandler",
+          "line": 9881,
+          "target": "IPDASSESSMENTSLOG"
+        },
+        {
+          "function": "getIpdIdList",
+          "line": 9911,
+          "target": "`${IPDHISTORICDATA}${clientId}`"
+        },
+        {
+          "function": "viewChargesData",
+          "line": 10059,
+          "target": "GETALLCHARGES"
+        },
+        {
+          "function": "fetchSpecialityList",
+          "line": 10127,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getPrescriptionMasterData1",
+          "line": 10253,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "setStrengthTypeList",
+          "line": 10336,
+          "target": "STRENGTHTYPELIST"
+        },
+        {
+          "function": "fetchDrugInfoData",
+          "line": 10388,
+          "target": "MIMSDRUGINFO"
+        },
+        {
+          "function": "fetchMimsCheckActive",
+          "line": 10524,
+          "target": "MIMSACTIVECHECK"
+        },
+        {
+          "function": "fetchHealthIcdCodes",
+          "line": 10634,
+          "target": "HEALTHICDCODES"
+        },
+        {
+          "function": "fetchPrescriptionMasterData",
+          "line": 10804,
+          "target": "PRISCRIPTIONMASTERDATA"
+        },
+        {
+          "function": "medicineTypelistHandler",
+          "line": 11041,
+          "target": "MEDICINETYPELIST"
+        },
+        {
+          "function": "generateLinkToken",
+          "line": 12215,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContext",
+          "line": 12261,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "getPharmacyLocation",
+          "line": 12271,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "fetchRetailerList",
+          "line": 12305,
+          "target": "FETCHRETAILER"
+        }
+      ]
+    },
+    {
+      "file": "NursingcarePlan.js",
+      "lines": 8,
+      "calls": []
+    },
+    {
+      "file": "PatientTreatmentRecords.js",
+      "lines": 1030,
+      "calls": [
+        {
+          "function": "getTreactmentSheet",
+          "line": 112,
+          "target": "GETTREATMENTRECORD"
+        }
+      ]
+    },
+    {
+      "file": "PatientTreatmentRecordsNew.js",
+      "lines": 2914,
+      "calls": [
+        {
+          "function": "fetchPharmacyLocation",
+          "line": 269,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "fetchRepeatPrescriptionList",
+          "line": 282,
+          "target": "REPEATPRESCRIPTIONLIST"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 294,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "fetchMedicineNameList",
+          "line": 311,
+          "target": "MEDICINENAMELIST"
+        },
+        {
+          "function": "getVitals",
+          "line": 329,
+          "target": "GETVITALS"
+        },
+        {
+          "function": "getIntakeAssessment",
+          "line": 369,
+          "target": "GETINTAKE"
+        },
+        {
+          "function": "saveVitalsData",
+          "line": 515,
+          "target": "SAVEVITALS"
+        },
+        {
+          "function": "saveDayToDayNotes",
+          "line": 565,
+          "target": "SAVENURSEDAYTODAYNOTES"
+        },
+        {
+          "function": "repeatPrescriptionsHandler",
+          "line": 647,
+          "target": "REPEATPRESCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "setMedicineTempNameValue",
+          "line": 689,
+          "target": "REQUESTPRISCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "savePrescriptionTemplate",
+          "line": 760,
+          "target": "SAVEPRESCRIPTIONTEMPLATE"
+        },
+        {
+          "function": "getTreactmentSheet",
+          "line": 861,
+          "target": "GETTREATMENTRECORD"
+        },
+        {
+          "function": "saveIntakeData",
+          "line": 1108,
+          "target": "SAVEVITALS"
+        },
+        {
+          "function": "savePrescription",
+          "line": 1346,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        }
+      ]
+    },
+    {
+      "file": "UpdateIpdAdmissionForm.js",
+      "lines": 7469,
+      "calls": [
+        {
+          "function": "fetchPevChfComp",
+          "line": 242,
+          "target": "FETCHCHIEFCOMPLAINS"
+        },
+        {
+          "function": "setStrengthTypeList",
+          "line": 276,
+          "target": "STRENGTHTYPELIST"
+        },
+        {
+          "function": "fetchRetailerList",
+          "line": 297,
+          "target": "FETCHRETAILER"
+        },
+        {
+          "function": "getMasterData",
+          "line": 463,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "getPractitionerList",
+          "line": 499,
+          "target": "PRACTITIONERLIST"
+        },
+        {
+          "function": "getDischargeCardRecord",
+          "line": 542,
+          "target": "DISCHARGECARDPRINT + admissionId"
+        },
+        {
+          "function": "getReferralList",
+          "line": 670,
+          "target": "REFERRALLIST"
+        },
+        {
+          "function": "getSpecialityList",
+          "line": 745,
+          "target": "SPECIALIZATIONLIST"
+        },
+        {
+          "function": "getWardWiseList",
+          "line": 785,
+          "target": "WARDLIST + branch_id"
+        },
+        {
+          "function": "selectPatientHandler",
+          "line": 854,
+          "target": "PATIENTINFO + clientId"
+        },
+        {
+          "function": "getIPDAccessData",
+          "line": 969,
+          "target": "IPDFORMACCESS + getSpecializationId"
+        },
+        {
+          "function": "getAvailableBedList",
+          "line": 1101,
+          "target": "AVAILABLEBED"
+        },
+        {
+          "function": "dischargeTemplate",
+          "line": 1204,
+          "target": "DISCHARGETEMPLATE + disTempId"
+        },
+        {
+          "function": "saveTemplate1",
+          "line": 1337,
+          "target": "SAVETEMPLATE"
+        },
+        {
+          "function": "getUpdatedMasterData",
+          "line": 1383,
+          "target": "MASTERDATA + createdByUserId"
+        },
+        {
+          "function": "finalDiagnosisHandler",
+          "line": 1502,
+          "target": "SEARCHFINALDIAGNOSIS"
+        },
+        {
+          "function": "removeProvisionalDiagnosis",
+          "line": 1587,
+          "target": "DELETEPROVISIONALDIAGNOSIS"
+        },
+        {
+          "function": "removeSelectedDiagnosisHandler",
+          "line": 1643,
+          "target": "DELETEDIAGNOSISDISCHARGEFORM"
+        },
+        {
+          "function": "masterMedicineTypelistHandler",
+          "line": 1682,
+          "target": "MEDICINETYPELIST"
+        },
+        {
+          "function": "setTGRepeatPrescriptionValue",
+          "line": 1702,
+          "target": "REPEATPRESCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "repeatPrescriptions",
+          "line": 1809,
+          "target": "REPEATPRESCRIPTIONLIST"
+        },
+        {
+          "function": "getPharmacyLocation",
+          "line": 1826,
+          "target": "PHARMACYLOCATION"
+        },
+        {
+          "function": "getPrescriptionMasterData",
+          "line": 1853,
+          "target": "PRESCRIPTIONMASTERLIST"
+        },
+        {
+          "function": "setRepeatPrescriptionValueTreatmentGiven",
+          "line": 1918,
+          "target": "REQUESTPRISCRIPTIONDATA + value.id"
+        },
+        {
+          "function": "getMedicineNameTreatmentGiven",
+          "line": 2042,
+          "target": "MEDICINENAMELIST"
+        },
+        {
+          "function": "setMedicineNameValueTreatmentGiven",
+          "line": 2101,
+          "target": "ADDMEDICINEDETAILS"
+        },
+        {
+          "function": "saveInstructionHandler",
+          "line": 2309,
+          "target": "SAVEPRESCRIPTIONINSTRUCTION"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 2545,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "addPrescriptionTreatmentGiven",
+          "line": 2671,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "savePrescriptionMaster",
+          "line": 3009,
+          "target": "SAVEMEDICINEDETAILS"
+        },
+        {
+          "function": "handleDeleteClickTG1",
+          "line": 3068,
+          "target": "DELETEMEDICINE"
+        },
+        {
+          "function": "updateAdmitForm",
+          "line": 3408,
+          "target": "ADMISSIONFORMUPDATE"
+        },
+        {
+          "function": "saveVitalsWeight",
+          "line": 3448,
+          "target": "SAVEPATIENTVITALS"
+        },
+        {
+          "function": "generateLinkTokenforVitals",
+          "line": 3503,
+          "target": "GENERATELINKTOKEN"
+        },
+        {
+          "function": "fetchLinkCareContextforVitals",
+          "line": 3551,
+          "target": "GETLINKCARECONTEXT"
+        },
+        {
+          "function": "savePrescriptionRecordTreatmentGiven",
+          "line": 3690,
+          "target": "SAVEPRESCRIPTIONRECORD"
+        },
+        {
+          "function": "saveDiagnosisICD",
+          "line": 3760,
+          "target": "SAVEDIAGNOSISICD"
+        },
+        {
+          "function": "createOPDPlan",
+          "line": 3812,
+          "target": "CREATEOTPLAN"
+        },
+        {
+          "function": "getOtPlan",
+          "line": 3842,
+          "target": "OTPLAN"
+        },
+        {
+          "function": "getVitalsData",
+          "line": 3880,
+          "target": "PATIENTVITALS + patientid"
+        },
+        {
+          "function": "getRelationList",
+          "line": 3923,
+          "target": "GETPATIENTRELATIONS"
+        },
+        {
+          "function": "reloadOnAccess",
+          "line": 3964,
+          "target": "IPDFORMACCESS + getSpecializationId"
+        },
+        {
+          "function": "getIpdFormFieldList",
+          "line": 4049,
+          "target": "`${IPDFORMFIELDLIST}/${1}`"
+        }
+      ]
+    },
+    {
+      "file": "VisitingConsultant.js",
+      "lines": 1011,
+      "calls": [
+        {
+          "function": "VisitingConsultant",
+          "line": 95,
+          "target": "VISITINGCONSULTANT"
+        },
+        {
+          "function": "getVisitingConsultantDashboardList",
+          "line": 179,
+          "target": "VISITINGCONSULTANTDASHBOARDLIST"
+        },
+        {
+          "function": "getVisitingConsultantDashboardListOnUpdate",
+          "line": 254,
+          "target": "VISITINGCONSULTANTDASHBOARDLIST"
+        },
+        {
+          "function": "requestVisitingConsultantHandler",
+          "line": 358,
+          "target": "REQUESTVISITINGCONSULTANT"
+        },
+        {
+          "function": "AddChargesToAcc",
+          "line": 502,
+          "target": "NEWCREATECHARGE"
+        },
+        {
+          "function": "updateStatusHandler",
+          "line": 518,
+          "target": "UPDATECONSULTANTREQUEST + item.id"
+        },
+        {
+          "function": "updateCancelStatusHandler",
+          "line": 578,
+          "target": "UPDATECONSULTANTCANCELSTATUS + item.id"
+        }
+      ]
+    },
+    {
+      "file": "VitalStatistics.js",
+      "lines": 375,
+      "calls": [
+        {
+          "function": "fetchPatientData",
+          "line": 66,
+          "target": "`${PATIENTINFO}${clientId}`"
+        },
+        {
+          "function": "getVitalsStatics",
+          "line": 102,
+          "target": "GETVITALSSTATICS"
+        }
+      ]
+    }
+  ]
+}

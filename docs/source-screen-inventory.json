@@ -1,0 +1,270 @@
+[
+  {
+    "source": "my_hr/screens/hr_approvals_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_assets_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_attendance_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_calendar_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_dashboard_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_documents_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_expenses_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_leave_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_loan_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_notifications_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_payroll_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_performance_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_policies_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_profile_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_requests_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_settings_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_shift_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "my_hr/screens/hr_training_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/add_charge.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/approval_queue.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/attendance_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/auth_options.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/barcode_scanner_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/bed_list_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/biometric_lock_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/biometric_setup_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/changepasswordscreen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/create_bed_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/create_patient_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/dashboard_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/day_to_day_notes.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/event_management_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/forget_password.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/ipd_dashboard_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/login_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/mytasks.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/my_hr_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/notification_details.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/nurse_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/ocr_scanner_screen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/otp_email_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/patient_request_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/profile_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/register_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/req_consultant.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/req_inve.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/req_pres.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/rota.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/services.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/session_checker.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/session_gate.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/settings.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/shift_patient.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/smartcarehomescreen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/splashscreen.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/submit_ticket_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/training_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/treatmentrecordwebviewpage.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/treatment_record.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/treatment_record_pdf.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/upload_doc.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/view_charge.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/view_vitals_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/vitals_detail_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/vitals_page copy.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/vitals_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  },
+  {
+    "source": "pages/welcome_page.dart",
+    "status": "Review feature parity against MIGRATION_STATUS.md"
+  }
+]
