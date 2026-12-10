@@ -9,6 +9,7 @@ import {
   StyleSheet,
   Text,
   TextInput,
+  useWindowDimensions,
   View,
 } from "react-native";
 import { Stack, router } from "expo-router";
@@ -16,6 +17,7 @@ import Ionicons from "@expo/vector-icons/Ionicons";
 import { useAppTheme } from "../../core/theme-preferences";
 import { fonts, type AppThemeName, colors as baseColors } from "../../theme";
 import { swal } from "../../components/swal";
+import { ConfiguredBottomNav } from "../../components/bottom-nav";
 import {
   loadOpdAppointments,
   loadOpdLocations,
@@ -497,18 +499,30 @@ export function OpdQueueScreen() {
     );
   }, [doctors, doctorSearchQuery]);
 
+  const { width } = useWindowDimensions();
+  const compactHeader = width < 380;
+  const headerBtnSize = compactHeader ? 32 : 35;
+  const headerIconSize = compactHeader ? 16 : 18;
+
   return (
     <View style={s.container}>
       <Stack.Screen
         options={{
-          title: "Appointment Dashboard",
+          title: "OPD Queue",
+          headerTitleAlign: "left",
+          headerShadowVisible: false,
           headerStyle: { backgroundColor: colors.white },
           headerTintColor: colors.ink,
+          headerTitleStyle: {
+            fontFamily: fonts.semibold,
+            fontSize: compactHeader ? 16 : 17,
+            color: colors.ink,
+          },
           headerLeft: () => (
             <Pressable
               onPress={() => (router.canGoBack() ? router.back() : router.replace("/(tabs)"))}
               hitSlop={10}
-              style={{ marginRight: 12, padding: 4 }}
+              style={{ marginRight: compactHeader ? 8 : 12, padding: 4 }}
               accessibilityRole="button"
               accessibilityLabel="Go back"
             >
@@ -516,27 +530,51 @@ export function OpdQueueScreen() {
             </Pressable>
           ),
           headerRight: () => (
-            <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
+            <View
+              style={{
+                flexDirection: "row",
+                alignItems: "center",
+                gap: compactHeader ? 5 : 7,
+              }}
+            >
               <Pressable
                 onPress={() => setRegistrationModalVisible(true)}
-                style={s.headerActionBtn}
+                hitSlop={4}
+                style={({ pressed }) => [
+                  s.headerActionBtn,
+                  { width: headerBtnSize, height: headerBtnSize },
+                  pressed && { opacity: 0.72 },
+                ]}
+                accessibilityRole="button"
                 accessibilityLabel="Register new patient"
               >
-                <Ionicons name="person-add-outline" size={18} color={colors.primary} />
+                <Ionicons name="person-add-outline" size={headerIconSize} color={colors.primary} />
               </Pressable>
               <Pressable
                 onPress={() => setDiaryModalVisible(true)}
-                style={s.headerActionBtn}
+                hitSlop={4}
+                style={({ pressed }) => [
+                  s.headerActionBtn,
+                  { width: headerBtnSize, height: headerBtnSize },
+                  pressed && { opacity: 0.72 },
+                ]}
+                accessibilityRole="button"
                 accessibilityLabel="Set doctor diary"
               >
-                <Ionicons name="calendar-outline" size={18} color={colors.primary} />
+                <Ionicons name="calendar-outline" size={headerIconSize} color={colors.primary} />
               </Pressable>
               <Pressable
                 onPress={() => setLookupModalVisible(true)}
-                style={s.headerActionBtn}
+                hitSlop={4}
+                style={({ pressed }) => [
+                  s.headerActionBtn,
+                  { width: headerBtnSize, height: headerBtnSize },
+                  pressed && { opacity: 0.72 },
+                ]}
+                accessibilityRole="button"
                 accessibilityLabel="Find Patient"
               >
-                <Ionicons name="search" size={18} color={colors.primary} />
+                <Ionicons name="search" size={headerIconSize} color={colors.primary} />
               </Pressable>
               <Pressable
                 onPress={() => {
@@ -545,10 +583,21 @@ export function OpdQueueScreen() {
                   setBookingPreselectedDoctorId("");
                   setBookingModalVisible(true);
                 }}
-                style={[s.headerActionBtn, { backgroundColor: colors.primary }]}
+                hitSlop={4}
+                style={({ pressed }) => [
+                  s.headerActionBtn,
+                  {
+                    width: headerBtnSize,
+                    height: headerBtnSize,
+                    backgroundColor: colors.primary,
+                    borderColor: colors.primary,
+                  },
+                  pressed && { opacity: 0.8 },
+                ]}
+                accessibilityRole="button"
                 accessibilityLabel="Book Consultation"
               >
-                <Ionicons name="add" size={20} color="#FFFFFF" />
+                <Ionicons name="add" size={headerIconSize + 2} color="#FFFFFF" />
               </Pressable>
             </View>
           ),
@@ -1595,6 +1644,7 @@ export function OpdQueueScreen() {
           </View>
         </Pressable>
       </Modal>
+      <ConfiguredBottomNav activeKey="opd" />
     </View>
   );
 }
@@ -1606,9 +1656,10 @@ function createOpdStyles(c: ThemeColors, isDark: boolean, theme: AppThemeName) {
       backgroundColor: c.background,
     },
     headerActionBtn: {
-      padding: 6,
-      borderRadius: 8,
-      backgroundColor: isDark ? c.soft : "#F1F5F9",
+      borderRadius: 11,
+      backgroundColor: c.white,
+      borderColor: c.line,
+      borderWidth: 1,
       alignItems: "center",
       justifyContent: "center",
     },

@@ -11,14 +11,10 @@ import { useFonts } from "expo-font";
 import { Poppins_600SemiBold } from "@expo-google-fonts/poppins/600SemiBold";
 import { AuthProvider, useAuth } from "../core/auth";
 import { ThemeProvider, useAppTheme } from "../core/theme-preferences";
-import {
-  Button,
-  ErrorNotice,
-  Heading,
-  Screen,
-  Loading,
-} from "../components/ui";
+import { Loading } from "../components/ui";
+import { ReconnectScreen } from "../components/reconnect-screen";
 import { colors } from "../theme";
+import { isBottomNavEnabled } from "../config/modules";
 function Routes() {
   const { ready, session, error, retry, logout } = useAuth();
   const reducedMotion = useReducedMotion();
@@ -26,26 +22,11 @@ function Routes() {
   if (!ready) return <Loading />;
   if (error)
     return (
-      <Screen>
-        <Heading
-          title="Reconnect to continue"
-          subtitle="Your saved sign-in is kept while the server is unavailable."
-        />
-        <ErrorNotice message={error} />
-        <Button
-          title="Retry connection"
-          onPress={() => {
-            void retry();
-          }}
-        />
-        <Button
-          title="Sign out"
-          secondary
-          onPress={() => {
-            void logout().catch(() => {});
-          }}
-        />
-      </Screen>
+      <ReconnectScreen
+        error={error}
+        onRetry={retry}
+        onLogout={logout}
+      />
     );
   return (
     <Stack
@@ -89,7 +70,14 @@ function Routes() {
         />
         <Stack.Screen
           name="opd/index"
-          options={{ title: "OPD Consultations & Queue" }}
+          options={{
+            title: "OPD Consultations & Queue",
+            animation: reducedMotion
+              ? "none"
+              : isBottomNavEnabled("opd")
+                ? "fade"
+                : "slide_from_right",
+          }}
         />
         <Stack.Screen
           name="ipd/admit"

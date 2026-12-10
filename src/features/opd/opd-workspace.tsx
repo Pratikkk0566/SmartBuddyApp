@@ -1101,9 +1101,17 @@ export function OpdWorkspace({
                         patientId: patient.patientId,
                         practitionerId: clinicianId,
                         appointmentId: slot?.appointmentId,
+                        specializationId: Number(
+                          slot?.raw?.parctitionerSpecId ||
+                            slot?.raw?.specialization_id ||
+                            slot?.raw?.condition_id ||
+                            0,
+                        ),
+                        specialization: text(slot?.raw ?? {}, "parctitionerSpec", "specialization"),
                         patientName: patient.name,
                         practitionerName: clinicianName,
                         payee: patient.whoPay,
+                        thirdPartyId: Number(patient.thirdPartyId || slot?.raw?.thirdpartyid || 0),
                         followUpDate: clinical.followUpDate,
                       }),
                     "Follow-up booked successfully.",

@@ -37,7 +37,9 @@ import { fetchDischargeCount } from "../../services/discharge";
 import { localDate, text } from "../../core/contracts";
 import { colors as c, elevation, fonts, radius } from "../../theme";
 import { useAppTheme } from "../../core/theme-preferences";
+import { type AppModuleKey, isModuleEnabled } from "../../config/modules";
 const shortcuts: {
+  module: AppModuleKey;
   title: string;
   detail: string;
   href: Href;
@@ -45,6 +47,7 @@ const shortcuts: {
   tone: "indigo" | "teal" | "amber";
 }[] = [
   {
+    module: "opd",
     title: "OPD patients",
     detail: "Daily clinic, queue & vitals",
     href: "/opd",
@@ -52,6 +55,7 @@ const shortcuts: {
     tone: "teal",
   },
   {
+    module: "ipd",
     title: "IPD patients",
     detail: "Care & clinical records",
     href: "/(tabs)/ipd",
@@ -59,6 +63,7 @@ const shortcuts: {
     tone: "indigo",
   },
   {
+    module: "discharge",
     title: "Discharges",
     detail: "Discharge & clearance",
     href: "/ipd/discharge",
@@ -66,6 +71,7 @@ const shortcuts: {
     tone: "indigo",
   },
   {
+    module: "indent",
     title: "Indent Dashboard",
     detail: "Requisitions & stock transfers",
     href: "/inventory/indent",
@@ -73,6 +79,7 @@ const shortcuts: {
     tone: "teal",
   },
   {
+    module: "hr",
     title: "My HR",
     detail: "Your people workspace",
     href: "/(tabs)/hr",
@@ -80,6 +87,7 @@ const shortcuts: {
     tone: "teal",
   },
   {
+    module: "tasks",
     title: "My tasks",
     detail: "Make room for priorities",
     href: "/(tabs)/tasks",
@@ -90,6 +98,7 @@ const shortcuts: {
 
 type WorkspaceSlide = {
   id: string;
+  module: AppModuleKey;
   bgColor: string;
   borderColor: string;
   accentColor: string;
@@ -139,6 +148,7 @@ export default function Home() {
   const workspaceSlides: WorkspaceSlide[] = [
     {
       id: "opd",
+      module: "opd",
       bgColor: "#0C4A6E",
       borderColor: "#0284C7",
       accentColor: "#38BDF8",
@@ -158,6 +168,7 @@ export default function Home() {
     },
     {
       id: "ipd",
+      module: "ipd",
       bgColor: "#0F1A3A",
       borderColor: "#22356B",
       accentColor: "#38BDF8",
@@ -174,15 +185,20 @@ export default function Home() {
           icon: "bed-outline",
           label: patientsCount != null ? `${patientsCount} In-House` : "Patients",
         },
-        {
-          icon: "log-out-outline",
-          label: `${todayDischargeCount} Discharges`,
-        },
+        ...(isModuleEnabled("discharge")
+          ? [
+              {
+                icon: "log-out-outline" as const,
+                label: `${todayDischargeCount} Discharges`,
+              },
+            ]
+          : []),
         { icon: "fitness-outline", label: "Vitals & Rounds" },
       ],
     },
     {
       id: "hr",
+      module: "hr",
       bgColor: "#064E3B",
       borderColor: "#0E7055",
       accentColor: "#34D399",
@@ -202,6 +218,7 @@ export default function Home() {
     },
     {
       id: "indent",
+      module: "indent",
       bgColor: "#042F2E",
       borderColor: "#0D9488",
       accentColor: "#2DD4BF",
@@ -221,6 +238,7 @@ export default function Home() {
     },
     {
       id: "tasks",
+      module: "tasks",
       bgColor: "#2E1065",
       borderColor: "#581C87",
       accentColor: "#FBBF24",
@@ -242,6 +260,73 @@ export default function Home() {
       ],
     },
   ];
+
+  const visibleSlides = workspaceSlides.filter((slide) =>
+    isModuleEnabled(slide.module),
+  );
+  const safeActiveSlide = Math.min(
+    activeSlide,
+    Math.max(0, visibleSlides.length - 1),
+  );
+  const visibleShortcuts = shortcuts.filter((item) =>
+    isModuleEnabled(item.module),
+  );
+  const showEventsModule = isModuleEnabled("events");
+  const showDischargeModule = isModuleEnabled("discharge");
+  const showHrModule = isModuleEnabled("hr");
+  const hasAnyEventCard =
+    showEventsModule || showDischargeModule || showHrModule;
+  const stayConnectedLinks: {
+    module: AppModuleKey;
+    title: string;
+    detail: string;
+    icon: keyof typeof Ionicons.glyphMap;
+    tone?: "indigo" | "teal" | "amber";
+    href: Href;
+  }[] = [
+    {
+      module: "opd",
+      title: "OPD Patients & Queue",
+      detail: "Today's consultations, tokens & waiting list",
+      icon: "medkit-outline",
+      tone: "teal",
+      href: "/opd",
+    },
+    {
+      module: "events",
+      title: "Events",
+      detail: "What's happening at your workplace",
+      icon: "calendar-outline",
+      tone: "amber",
+      href: "/events",
+    },
+    {
+      module: "profile",
+      title: "My profile",
+      detail: "A little more about you",
+      icon: "person-outline",
+      tone: "teal",
+      href: "/profile",
+    },
+    {
+      module: "support",
+      title: "Help & Support Chat",
+      detail: "Raise a support ticket via chat assistant",
+      icon: "headset-outline",
+      tone: "teal",
+      href: "/support",
+    },
+    {
+      module: "settings",
+      title: "Settings",
+      detail: "Your account and security",
+      icon: "settings-outline",
+      href: "/settings",
+    },
+  ];
+  const visibleStayConnected = stayConnectedLinks.filter((item) =>
+    isModuleEnabled(item.module),
+  );
 
   const handleWish = (staff: StaffBirthday) => {
     setWishedStaffIds((prev) => ({ ...prev, [staff.id]: true }));
@@ -296,24 +381,25 @@ export default function Home() {
           />
         </>
       ) : null}
-      <MotionView delay={50}>
-        <ScrollView
-          horizontal
-          pagingEnabled
-          showsHorizontalScrollIndicator={false}
-          snapToInterval={slideWidth}
-          decelerationRate="fast"
-          onMomentumScrollEnd={(event) =>
-            setActiveSlide(
-              Math.min(
-                workspaceSlides.length - 1,
-                Math.max(0, Math.round(event.nativeEvent.contentOffset.x / slideWidth)),
-              ),
-            )
-          }
-          contentContainerStyle={s.heroSliderContent}
-        >
-          {workspaceSlides.map((slide) => (
+      {visibleSlides.length > 0 ? (
+        <MotionView delay={50}>
+          <ScrollView
+            horizontal
+            pagingEnabled
+            showsHorizontalScrollIndicator={false}
+            snapToInterval={slideWidth}
+            decelerationRate="fast"
+            onMomentumScrollEnd={(event) =>
+              setActiveSlide(
+                Math.min(
+                  visibleSlides.length - 1,
+                  Math.max(0, Math.round(event.nativeEvent.contentOffset.x / slideWidth)),
+                ),
+              )
+            }
+            contentContainerStyle={s.heroSliderContent}
+          >
+            {visibleSlides.map((slide) => (
             <View
               key={slide.id}
               style={[
@@ -411,161 +497,185 @@ export default function Home() {
             </View>
           ))}
         </ScrollView>
-        <View style={s.heroDots}>
-          {workspaceSlides.map((slide, index) => {
-            const isActive = index === activeSlide;
-            return (
-              <View
-                key={slide.id}
-                style={[
-                  s.heroDot,
-                  isActive && [
-                    s.heroDotActive,
-                    { backgroundColor: workspaceSlides[activeSlide]?.accentColor || c.primary },
-                  ],
-                ]}
-              />
-            );
-          })}
-        </View>
+        {visibleSlides.length > 1 ? (
+          <View style={s.heroDots}>
+            {visibleSlides.map((slide, index) => {
+              const isActive = index === safeActiveSlide;
+              return (
+                <View
+                  key={slide.id}
+                  style={[
+                    s.heroDot,
+                    isActive && [
+                      s.heroDotActive,
+                      {
+                        backgroundColor:
+                          visibleSlides[safeActiveSlide]?.accentColor || c.primary,
+                      },
+                    ],
+                  ]}
+                />
+              );
+            })}
+          </View>
+        ) : (
+          <View style={{ height: 20 }} />
+        )}
       </MotionView>
+      ) : null}
 
       {/* Today's Events Section (Matching Flutter smartcarehomescreen) */}
-      <View style={s.eventsHeaderRow}>
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 7 }}>
-          <View style={s.eventsIconBox}>
-            <Ionicons name="calendar" size={15} color={c.primary} />
-          </View>
-          <View>
-            <Text style={s.eventsSectionTitle}>Today{"'"}s Events</Text>
-            <Text style={s.eventsSectionCaption}>WHAT{"'"}S HAPPENING</Text>
-          </View>
-        </View>
-        <Pressable
-          accessibilityRole="button"
-          onPress={() => router.push("/events")}
-          hitSlop={6}
-          style={s.eventsViewAllBtn}
-        >
-          <Text style={s.eventsViewAllText}>View all</Text>
-          <Ionicons name="arrow-forward" size={12} color={c.primary} />
-        </Pressable>
-      </View>
-
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={s.eventsScrollContent}
-      >
-        {/* Birthdays Card */}
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Today's Birthdays"
-          onPress={() => setBirthdayModalVisible(true)}
-          style={[s.eventCard, s.birthdayEventCard]}
-        >
-          <View style={s.eventCardTop}>
-            <View style={[s.eventCardIconBox, { backgroundColor: "#FCE7F3" }]}>
-              <Ionicons name="gift" size={17} color="#EC4899" />
+      {hasAnyEventCard ? (
+        <>
+          <View style={s.eventsHeaderRow}>
+            <View style={{ flexDirection: "row", alignItems: "center", gap: 7 }}>
+              <View style={s.eventsIconBox}>
+                <Ionicons name="calendar" size={15} color={c.primary} />
+              </View>
+              <View>
+                <Text style={s.eventsSectionTitle}>Today{"'"}s Events</Text>
+                <Text style={s.eventsSectionCaption}>WHAT{"'"}S HAPPENING</Text>
+              </View>
             </View>
-            <Text style={[s.eventCardCount, { color: "#EC4899" }]}>
-              {birthdays.length}
-            </Text>
+            {showEventsModule ? (
+              <Pressable
+                accessibilityRole="button"
+                onPress={() => router.push("/events")}
+                hitSlop={6}
+                style={s.eventsViewAllBtn}
+              >
+                <Text style={s.eventsViewAllText}>View all</Text>
+                <Ionicons name="arrow-forward" size={12} color={c.primary} />
+              </Pressable>
+            ) : null}
           </View>
-          <Text style={s.eventCardTitle}>Birthdays</Text>
-          <View style={s.eventCardFooter}>
-            <Text style={s.eventCardAction}>View Details</Text>
-            <Ionicons name="arrow-forward" size={11} color={c.muted} />
-          </View>
-        </Pressable>
 
-        {/* Today Discharge Card */}
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Today Discharge"
-          onPress={() => router.push("/ipd/discharge")}
-          style={[s.eventCard, s.dischargeEventCard]}
-        >
-          <View style={s.eventCardTop}>
-            <View style={[s.eventCardIconBox, { backgroundColor: isDark ? "rgba(244, 63, 94, 0.2)" : "#FFE4E6" }]}>
-              <Ionicons name="log-out" size={17} color="#E11D48" />
-            </View>
-            <Text style={[s.eventCardCount, { color: "#E11D48" }]}>
-              {todayDischargeCount}
-            </Text>
-          </View>
-          <Text style={s.eventCardTitle}>Discharge</Text>
-          <View style={s.eventCardFooter}>
-            <Text style={s.eventCardAction}>Dashboard</Text>
-            <Ionicons name="arrow-forward" size={11} color={c.muted} />
-          </View>
-        </Pressable>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={s.eventsScrollContent}
+          >
+            {/* Birthdays Card */}
+            {showEventsModule ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Today's Birthdays"
+                onPress={() => setBirthdayModalVisible(true)}
+                style={[s.eventCard, s.birthdayEventCard]}
+              >
+                <View style={s.eventCardTop}>
+                  <View style={[s.eventCardIconBox, { backgroundColor: "#FCE7F3" }]}>
+                    <Ionicons name="gift" size={17} color="#EC4899" />
+                  </View>
+                  <Text style={[s.eventCardCount, { color: "#EC4899" }]}>
+                    {birthdays.length}
+                  </Text>
+                </View>
+                <Text style={s.eventCardTitle}>Birthdays</Text>
+                <View style={s.eventCardFooter}>
+                  <Text style={s.eventCardAction}>View Details</Text>
+                  <Ionicons name="arrow-forward" size={11} color={c.muted} />
+                </View>
+              </Pressable>
+            ) : null}
 
-        {/* Attendance Card */}
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Attendance"
-          onPress={() => router.push("/(tabs)/hr")}
-          style={[s.eventCard, s.attendanceEventCard]}
-        >
-          <View style={s.eventCardTop}>
-            <View style={[s.eventCardIconBox, { backgroundColor: "#D1FAE5" }]}>
-              <Ionicons name="finger-print" size={17} color="#10B981" />
-            </View>
-            <Text style={[s.eventCardCount, { color: "#10B981" }]}>Active</Text>
-          </View>
-          <Text style={s.eventCardTitle}>Attendance</Text>
-          <View style={s.eventCardFooter}>
-            <Text style={s.eventCardAction}>Log Punch</Text>
-            <Ionicons name="arrow-forward" size={11} color={c.muted} />
-          </View>
-        </Pressable>
+            {/* Today Discharge Card */}
+            {showDischargeModule ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Today Discharge"
+                onPress={() => router.push("/ipd/discharge")}
+                style={[s.eventCard, s.dischargeEventCard]}
+              >
+                <View style={s.eventCardTop}>
+                  <View style={[s.eventCardIconBox, { backgroundColor: isDark ? "rgba(244, 63, 94, 0.2)" : "#FFE4E6" }]}>
+                    <Ionicons name="log-out" size={17} color="#E11D48" />
+                  </View>
+                  <Text style={[s.eventCardCount, { color: "#E11D48" }]}>
+                    {todayDischargeCount}
+                  </Text>
+                </View>
+                <Text style={s.eventCardTitle}>Discharge</Text>
+                <View style={s.eventCardFooter}>
+                  <Text style={s.eventCardAction}>Dashboard</Text>
+                  <Ionicons name="arrow-forward" size={11} color={c.muted} />
+                </View>
+              </Pressable>
+            ) : null}
 
-        {/* My Shift Card */}
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="My Shift"
-          onPress={() => router.push("/(tabs)/hr")}
-          style={[s.eventCard, s.shiftEventCard]}
-        >
-          <View style={s.eventCardTop}>
-            <View style={[s.eventCardIconBox, { backgroundColor: "#EEF2FF" }]}>
-              <Ionicons name="time" size={17} color="#6366F1" />
-            </View>
-            <Text style={[s.eventCardCount, { color: "#6366F1" }]}>Roster</Text>
-          </View>
-          <Text style={s.eventCardTitle}>My Shift</Text>
-          <View style={s.eventCardFooter}>
-            <Text style={s.eventCardAction}>View Shift</Text>
-            <Ionicons name="arrow-forward" size={11} color={c.muted} />
-          </View>
-        </Pressable>
+            {/* Attendance Card */}
+            {showHrModule ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Attendance"
+                onPress={() => router.push("/(tabs)/hr")}
+                style={[s.eventCard, s.attendanceEventCard]}
+              >
+                <View style={s.eventCardTop}>
+                  <View style={[s.eventCardIconBox, { backgroundColor: "#D1FAE5" }]}>
+                    <Ionicons name="finger-print" size={17} color="#10B981" />
+                  </View>
+                  <Text style={[s.eventCardCount, { color: "#10B981" }]}>Active</Text>
+                </View>
+                <Text style={s.eventCardTitle}>Attendance</Text>
+                <View style={s.eventCardFooter}>
+                  <Text style={s.eventCardAction}>Log Punch</Text>
+                  <Ionicons name="arrow-forward" size={11} color={c.muted} />
+                </View>
+              </Pressable>
+            ) : null}
 
-        {/* Workplace Events Card */}
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Workplace Events"
-          onPress={() => router.push("/events")}
-          style={[s.eventCard, s.workplaceEventCard]}
-        >
-          <View style={s.eventCardTop}>
-            <View style={[s.eventCardIconBox, { backgroundColor: "#FEF3C7" }]}>
-              <Ionicons name="sparkles" size={17} color="#F59E0B" />
-            </View>
-            <Text style={[s.eventCardCount, { color: "#F59E0B" }]}>
-              {events.length}
-            </Text>
-          </View>
-          <Text style={s.eventCardTitle}>Events</Text>
-          <View style={s.eventCardFooter}>
-            <Text style={s.eventCardAction}>Explore</Text>
-            <Ionicons name="arrow-forward" size={11} color={c.muted} />
-          </View>
-        </Pressable>
-      </ScrollView>
+            {/* My Shift Card */}
+            {showHrModule ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="My Shift"
+                onPress={() => router.push("/(tabs)/hr")}
+                style={[s.eventCard, s.shiftEventCard]}
+              >
+                <View style={s.eventCardTop}>
+                  <View style={[s.eventCardIconBox, { backgroundColor: "#EEF2FF" }]}>
+                    <Ionicons name="time" size={17} color="#6366F1" />
+                  </View>
+                  <Text style={[s.eventCardCount, { color: "#6366F1" }]}>Roster</Text>
+                </View>
+                <Text style={s.eventCardTitle}>My Shift</Text>
+                <View style={s.eventCardFooter}>
+                  <Text style={s.eventCardAction}>View Shift</Text>
+                  <Ionicons name="arrow-forward" size={11} color={c.muted} />
+                </View>
+              </Pressable>
+            ) : null}
+
+            {/* Workplace Events Card */}
+            {showEventsModule ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Workplace Events"
+                onPress={() => router.push("/events")}
+                style={[s.eventCard, s.workplaceEventCard]}
+              >
+                <View style={s.eventCardTop}>
+                  <View style={[s.eventCardIconBox, { backgroundColor: "#FEF3C7" }]}>
+                    <Ionicons name="sparkles" size={17} color="#F59E0B" />
+                  </View>
+                  <Text style={[s.eventCardCount, { color: "#F59E0B" }]}>
+                    {events.length}
+                  </Text>
+                </View>
+                <Text style={s.eventCardTitle}>Events</Text>
+                <View style={s.eventCardFooter}>
+                  <Text style={s.eventCardAction}>Explore</Text>
+                  <Ionicons name="arrow-forward" size={11} color={c.muted} />
+                </View>
+              </Pressable>
+            ) : null}
+          </ScrollView>
+        </>
+      ) : null}
 
       {/* Birthday Celebration Callout if birthdays > 0 */}
-      {birthdays.length > 0 ? (
+      {showEventsModule && birthdays.length > 0 ? (
         <Pressable
           accessibilityRole="button"
           onPress={() => setBirthdayModalVisible(true)}
@@ -588,81 +698,65 @@ export default function Home() {
         </Pressable>
       ) : null}
 
-      <Heading
-        title="Made for your workday"
-        subtitle="Your everyday essentials, one tap away"
-        eyebrow="QUICK ACCESS"
-      />
-      <View style={s.grid}>
-        {shortcuts.map((item, index) => (
-          <MotionView
-            key={item.title}
-            delay={90 + index * 45}
-            style={s.tileWrap}
-          >
-            <MotionPressable
-              accessibilityRole="button"
-              accessibilityLabel={item.title}
-              onPress={() => router.push(item.href)}
-              style={({ pressed }) => [
-                s.shortcut,
-                pressed && { borderColor: "#C6CEEE" },
-              ]}
-            >
-              <View style={s.tileTop}>
-                <IconBadge name={item.icon} tone={item.tone} />
-                <Ionicons
-                  name="arrow-up-right-box-outline"
-                  size={17}
-                  color="#A6AFC0"
-                />
-              </View>
-              <Text style={s.tileTitle}>{item.title}</Text>
-              <Text style={s.tileDetail}>{item.detail}</Text>
-            </MotionPressable>
-          </MotionView>
-        ))}
-      </View>
-      <View style={s.sectionTitle}>
-        <Text style={s.sectionLabel}>Stay connected</Text>
-        <Text style={s.sectionCaption}>YOUR SMARTBUDDY</Text>
-      </View>
-      <Card>
-        <RowLink
-          title="OPD Patients & Queue"
-          detail="Today's consultations, tokens & waiting list"
-          icon="medkit-outline"
-          tone="teal"
-          onPress={() => router.push("/opd")}
-        />
-        <RowLink
-          title="Events"
-          detail="What's happening at your workplace"
-          icon="calendar-outline"
-          tone="amber"
-          onPress={() => router.push("/events")}
-        />
-        <RowLink
-          title="My profile"
-          detail="A little more about you"
-          icon="person-outline"
-          tone="teal"
-          onPress={() => router.push("/profile")}
-        />
-        <RowLink
-          title="Help & Support Chat"
-          detail="Raise a support ticket via chat assistant"
-          icon="headset-outline"
-          tone="teal"
-          onPress={() => router.push("/support")}
-        />
-        <RowLink
-          title="Settings"
-          detail="Your account and security"
-          icon="settings-outline"
-          onPress={() => router.push("/settings")}
-        />
-      </Card>
+      {visibleShortcuts.length > 0 ? (
+        <>
+          <Heading
+            title="Made for your workday"
+            subtitle="Your everyday essentials, one tap away"
+            eyebrow="QUICK ACCESS"
+          />
+          <View style={s.grid}>
+            {visibleShortcuts.map((item, index) => (
+              <MotionView
+                key={item.title}
+                delay={90 + index * 45}
+                style={s.tileWrap}
+              >
+                <MotionPressable
+                  accessibilityRole="button"
+                  accessibilityLabel={item.title}
+                  onPress={() => router.push(item.href)}
+                  style={({ pressed }) => [
+                    s.shortcut,
+                    pressed && { borderColor: "#C6CEEE" },
+                  ]}
+                >
+                  <View style={s.tileTop}>
+                    <IconBadge name={item.icon} tone={item.tone} />
+                    <Ionicons
+                      name="arrow-up-right-box-outline"
+                      size={17}
+                      color="#A6AFC0"
+                    />
+                  </View>
+                  <Text style={s.tileTitle}>{item.title}</Text>
+                  <Text style={s.tileDetail}>{item.detail}</Text>
+                </MotionPressable>
+              </MotionView>
+            ))}
+          </View>
+        </>
+      ) : null}
+      {visibleStayConnected.length > 0 ? (
+        <>
+          <View style={s.sectionTitle}>
+            <Text style={s.sectionLabel}>Stay connected</Text>
+            <Text style={s.sectionCaption}>YOUR SMARTBUDDY</Text>
+          </View>
+          <Card>
+            {visibleStayConnected.map((item) => (
+              <RowLink
+                key={item.module}
+                title={item.title}
+                detail={item.detail}
+                icon={item.icon}
+                tone={item.tone}
+                onPress={() => router.push(item.href)}
+              />
+            ))}
+          </Card>
+        </>
+      ) : null}
       <View style={s.footer}>
         <Ionicons name="heart" size={12} color={c.accent} />
         <Text style={s.footerText}>Here for the people who care.</Text>

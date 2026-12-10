@@ -28,6 +28,7 @@ import { loadIpdSettings } from "../../services/ipd-admission";
 import { useIpdAction } from "../../features/ipd/panel-kit";
 import { IpdNotificationSheet } from "../../features/ipd/notification-sheet";
 import { request } from "../../core/client";
+import { isModuleEnabled } from "../../config/modules";
 import { ipdUrl } from "../../config/ipd-api";
 import { text, type RecordData } from "../../core/contracts";
 import { colors as c, elevation, fonts } from "../../theme";
@@ -511,14 +512,16 @@ function DetailRow({
               // eyebrow="PATIENT CARE"
             />
             <View style={s.topActionsBar}>
-              <View style={{ flex: 1 }}>
-                <Button
-                  title="Discharges"
-                  secondary
-                  icon="log-out-outline"
-                  onPress={() => router.push("/ipd/discharge")}
-                />
-              </View>
+              {isModuleEnabled("discharge") ? (
+                <View style={{ flex: 1 }}>
+                  <Button
+                    title="Discharges"
+                    secondary
+                    icon="log-out-outline"
+                    onPress={() => router.push("/ipd/discharge")}
+                  />
+                </View>
+              ) : null}
               <View style={{ flex: 1 }}>
                 <Button
                   title="New admission"
